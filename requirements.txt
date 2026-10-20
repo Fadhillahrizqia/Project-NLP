@@ -1,0 +1,6 @@
+langchain==0.3.7
+langchain-community==0.3.7
+pypdf==5.1.0
+google-genai
+streamlit==1.40.1
+python-dotenv==1.0.1

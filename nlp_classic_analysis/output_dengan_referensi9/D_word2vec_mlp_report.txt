@@ -1,0 +1,37 @@
+Word2Vec + MLP Neural Network (Deep Learning)
+=============================================
+Dimensi embedding: 100
+Arsitektur MLP: input(100) -> Dense(128, ReLU) -> Dense(64, ReLU) -> Softmax
+Train/Val/Test: 250/54/54
+
+--- Hasil pada data VALIDATION ---
+Accuracy : 0.8704
+Macro F1 : 0.7990
+
+              precision    recall  f1-score   support
+
+     Topik 2       0.67      0.29      0.40         7
+     Topik 3       0.67      1.00      0.80         6
+     Topik 4       1.00      0.86      0.92         7
+     Topik 5       0.87      0.93      0.90        14
+ referensi 9       0.95      1.00      0.98        20
+
+    accuracy                           0.87        54
+   macro avg       0.83      0.81      0.80        54
+weighted avg       0.87      0.87      0.85        54
+
+--- Hasil pada data TEST ---
+Accuracy : 0.9444
+Macro F1 : 0.9263
+
+              precision    recall  f1-score   support
+
+     Topik 2       1.00      0.57      0.73         7
+     Topik 3       1.00      1.00      1.00         7
+     Topik 4       1.00      1.00      1.00         7
+     Topik 5       0.87      1.00      0.93        13
+ referensi 9       0.95      1.00      0.98        20
+
+    accuracy                           0.94        54
+   macro avg       0.96      0.91      0.93        54
+weighted avg       0.95      0.94      0.94        54

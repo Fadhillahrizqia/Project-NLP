@@ -1,0 +1,36 @@
+TF-IDF + Logistic Regression (Machine Learning)
+===============================================
+Jumlah fitur TF-IDF: 1000
+Train/Val/Test: 250/54/54
+
+--- Hasil pada data VALIDATION ---
+Accuracy : 0.8704
+Macro F1 : 0.8175
+
+              precision    recall  f1-score   support
+
+     Topik 2       0.67      0.57      0.62         7
+     Topik 3       0.75      0.50      0.60         6
+     Topik 4       1.00      1.00      1.00         7
+     Topik 5       1.00      0.93      0.96        14
+ referensi 9       0.83      1.00      0.91        20
+
+    accuracy                           0.87        54
+   macro avg       0.85      0.80      0.82        54
+weighted avg       0.87      0.87      0.86        54
+
+--- Hasil pada data TEST ---
+Accuracy : 0.9630
+Macro F1 : 0.9510
+
+              precision    recall  f1-score   support
+
+     Topik 2       1.00      0.86      0.92         7
+     Topik 3       1.00      0.86      0.92         7
+     Topik 4       0.88      1.00      0.93         7
+     Topik 5       1.00      1.00      1.00        13
+ referensi 9       0.95      1.00      0.98        20
+
+    accuracy                           0.96        54
+   macro avg       0.97      0.94      0.95        54
+weighted avg       0.97      0.96      0.96        54

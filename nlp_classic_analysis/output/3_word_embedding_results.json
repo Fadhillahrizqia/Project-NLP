@@ -1,0 +1,134 @@
+{
+  "bert": [
+    {
+      "word": "encoder",
+      "similarity": 0.9532
+    },
+    {
+      "word": "transformers",
+      "similarity": 0.9474
+    },
+    {
+      "word": "bidirectional",
+      "similarity": 0.9417
+    },
+    {
+      "word": "website",
+      "similarity": 0.941
+    },
+    {
+      "word": "corpus",
+      "similarity": 0.9406
+    }
+  ],
+  "sentiment": [
+    {
+      "word": "approach",
+      "similarity": 0.9191
+    },
+    {
+      "word": "enhances",
+      "similarity": 0.9072
+    },
+    {
+      "word": "nuanced",
+      "similarity": 0.9049
+    },
+    {
+      "word": "enables",
+      "similarity": 0.8943
+    },
+    {
+      "word": "aspect",
+      "similarity": 0.8881
+    }
+  ],
+  "model": [
+    {
+      "word": "distilbert",
+      "similarity": 0.9278
+    },
+    {
+      "word": "train",
+      "similarity": 0.9237
+    },
+    {
+      "word": "website",
+      "similarity": 0.9222
+    },
+    {
+      "word": "roberta",
+      "similarity": 0.9205
+    },
+    {
+      "word": "size",
+      "similarity": 0.9203
+    }
+  ],
+  "embedding": [
+    {
+      "word": "vector",
+      "similarity": 0.9432
+    },
+    {
+      "word": "token",
+      "similarity": 0.9375
+    },
+    {
+      "word": "one",
+      "similarity": 0.9373
+    },
+    {
+      "word": "goal",
+      "similarity": 0.9368
+    },
+    {
+      "word": "embeddings",
+      "similarity": 0.9332
+    }
+  ],
+  "indobert": [
+    {
+      "word": "multilingual",
+      "similarity": 0.9272
+    },
+    {
+      "word": "demonstrate",
+      "similarity": 0.9077
+    },
+    {
+      "word": "leveraging",
+      "similarity": 0.9057
+    },
+    {
+      "word": "indonesian",
+      "similarity": 0.905
+    },
+    {
+      "word": "evaluating",
+      "similarity": 0.9042
+    }
+  ],
+  "analysis": [
+    {
+      "word": "aspect",
+      "similarity": 0.868
+    },
+    {
+      "word": "introduction",
+      "similarity": 0.8078
+    },
+    {
+      "word": "timent",
+      "similarity": 0.7991
+    },
+    {
+      "word": "sentiment",
+      "similarity": 0.7826
+    },
+    {
+      "word": "pipeline",
+      "similarity": 0.7809
+    }
+  ]
+}
