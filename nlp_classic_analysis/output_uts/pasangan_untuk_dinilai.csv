@@ -1,0 +1,121 @@
+﻿id,istilah_a,istilah_b,label
+1,hyperparameter,hyperparameters,1
+2,relationship extraction,Removal of usernames,0
+3,algorithmic estimation,sigmoid function,0
+4,Deep learning methods,fine-tune,0
+5,NSP,Regional language text sentiment analysis,0
+6,Deep learning methods,deep learning techniques,0
+7,self-attention heads,Sonar Glass,0
+8,advanced navigation algorithms,PRISMA methodology,0
+9,BERT parameter model,RGB-D sensors,0
+10,Boolean operators,optimization methods,0
+11,feedback mechanisms,sensory feedback mechanisms,0
+12,ultrasonic sensor,ultrasonic transceivers,0
+13,Light Detection and Ranging Technology (LiDAR),quantiﬁcation,0
+14,fine-grained sentiment categories,fine-grained sentiment classification,0
+15,self-attention mechanism,self-attention mechanisms,1
+16,Fine-tune threshold,Threshold fine-tuning,0
+17,Raspberry Pi,self-attention mechanisms,0
+18,preprocessing phase,Pseudo-Algorithm to Fine-Grained Labeling Each Sentence,0
+19,IndoBERT-Sentiment,IndoBERT-Sentiment-SmSA,0
+20,path generation,pembuatan lintasan,1
+21,sentiment lexicon -based labeling,Sentiment Lexicon-based labeling,1
+22,IndoBERT-Sentiment-SmSA,IndoBERT-SmSA,0
+23,text classification,vision sensors,0
+24,Fine-Grained Sentiment Analysis,Guide Dog Robot (GDR),0
+25,Naive Bayes,Naïve Bayes,1
+26,Bidirectional Encoder Representations from Transformer,Bidirectional Encoder Representations from Transformers,1
+27,Electronic Travel Aids,electronic travel aids (ETAs),1
+28,intelligent navigation systems,navigation systems,0
+29,vibrotactile and audio feedback,Vibrotactile and auditory feedback,0
+30,Multilayer Perceptron (MLP),systematic articles,0
+31,Epoch,Epochs,1
+32,Quantification,quantiﬁcation,1
+33,Object detection,object recognition,0
+34,IoT,IoT integration,0
+35,advanced navigation algorithms,navigation algorithms,0
+36,convolutional neural networks,convolutional neural networks (CNNs),1
+37,augmented reality,virtual reality,0
+38,algorithmic estimation,estimation algorithms,0
+39,IoT,IoT Solution,0
+40,obstacle detection,pendeteksian rintangan,1
+41,IndoBERT,IndoBERT Large,0
+42,Big Data,data besar,1
+43,stratified validation,stratified validation set,0
+44,kamera RGB-D,RGB-D cameras,1
+45,False Negative (FN),False Positive (FP),0
+46,BERT-Indo-SmSA,IndoBERT-SmSA,0
+47,deep learning,Deep-Learning,1
+48,f1 score,F1-score,1
+49,alternative word detection,Feed-Forward Neural Networks,0
+50,Name Entity Recognition,object,0
+51,kamera stereo,stereo cameras,1
+52,Lexicon-based sentiment labeling,sentiment lexicon -based labeling,0
+53,self-excited electrostatic actuator,self-excited electrostatic actuator (SEEA),1
+54,Android Studio,class imbalance,0
+55,fine-tune,fine-tuned,0
+56,spatialized audio,Spatialized Sound,0
+57,Multilayer Perceptron (MLP),sistem haptik,0
+58,artificial intelligence (AI),sistem kecerdasan buatan (AI),0
+59,early stop,early stopping,0
+60,Naïve Bayes,Removal of URLs,0
+61,BERTBASE,BERTLARGE,0
+62,lexicon-based labeling strategy,sentiment lexicon -based labeling,0
+63,Transformer,transformers,1
+64,Pseudo-Algorithm to Fine-Grained Labeling Each Sentence,Pseudo-Algorithm to Label Each Word,0
+65,guidance algorithms,navigation algorithms,0
+66,deep learning,pembelajaran mendalam,1
+67,Support Vector Machine (SVM),SVM,1
+68,smartphone technologies,smartphone-based technologies,0
+69,IndoBERT,IndoBERT Base,0
+70,accuracy,precision,0
+71,Arduino,Arduino UNO,0
+72,algoritma navigasi,navigation algorithms,1
+73,convolutional neural networks,recurrent neural networks,0
+74,GPS presisi tinggi,high-precision GPS,1
+75,artificial intelligence,artificial intelligence (AI),1
+76,IndoBERT-SmSA,pembelajaran mendalam,0
+77,autonomous spatial navigation,RoBERTa-Indo,0
+78,sentiment classification,systematic articles,0
+79,BERT-based transformer models,Dijkstra’s algorithm,0
+80,prediksi lintasan,trajectory prediction,1
+81,context-dependent sentiment,Train Loss,0
+82,Internet of Things (IoT),IoT,1
+83,RGB-D cameras,Web of Science (WoS),0
+84,BERT Model,BERT models,1
+85,dataset SST2,SST2 dataset,0
+86,RFID,Smart Static and Dynamic Obstacle Walking Stick,0
+87,Performance Metrics,spatialized audio,0
+88,Deep-Learning,pembelajaran mendalam,1
+89,Naive Bayes Classifier,three-class model,0
+90,ultrasonic sensors,ultrasonic transceivers,0
+91,Deep learning methods,ERNIE,0
+92,Arduino nano-microcontroller-embedded system,Bidirectional Encoder Representations from Transformer,0
+93,lexicon-based labeling strategy,Next Sentence Prediction,0
+94,context-conditioning,Logistic Regression,0
+95,Convolutional Neural Network,convolutional neural networks,1
+96,PRISMA 2020,PRISMA 2020 guidelines,0
+97,algoritma navigasi,SiTAKA,0
+98,Twitter Sentiment Analysis,Twitter sentiment classification,0
+99,BERT Model,BERT parameter model,0
+100,sensor ultrasonik,ultrasonic sensors,1
+101,artificial intelligence (AI),Kecerdasan Buatan (AI),1
+102,Pose Estimation,wearable ATSs,0
+103,natural language processing,Removal of usernames,0
+104,kamera RGB-D,RGB-D camera,1
+105,Haptic feedback,Tactile feedback,0
+106,BERT-Indo-SmSA,BERT-Indonesian-SmSA,1
+107,path planning,perencanaan jalur,1
+108,Aspect-based sentiment analysis,Targeted sentiment analysis,0
+109,fine-grained sentiment categories,Smart Glove for Navigation,0
+110,hyperparameter,Natural language processing (NLP),0
+111,RGB-D camera,RGB-D cameras,1
+112,feedback mechanisms,SLAM,0
+113,sensor ultrasonik,ultrasonic sensor,1
+114,haptic systems,sistem haptik,1
+115,analisis sentimen,Sentiment Analysis,1
+116,assistive technologies,Assistive Technology,1
+117,advanced navigation algorithms,Performance Metrics,0
+118,Lexicon-based sentiment labeling,Sentiment Lexicon-based labeling,0
+119,ultrasonic sensor,ultrasonic sensors,1
+120,Force feedback,Logistic Regression,0

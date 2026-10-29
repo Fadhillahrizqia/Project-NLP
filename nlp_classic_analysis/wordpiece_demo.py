@@ -15,23 +15,27 @@ Cara pakai:
 import os
 
 try:
-    from transformers import BertTokenizer
+    from transformers import AutoTokenizer
 except ImportError:
     raise SystemExit("Library 'transformers' belum terpasang. Jalankan: pip install transformers")
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
-OUTPUT_DIR = os.path.join(SCRIPT_DIR, "output_dengan_referensi9")
+OUTPUT_DIR = os.path.join(SCRIPT_DIR, "output_uts")
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
-print("Memuat tokenizer BERT (bert-base-uncased)... (butuh internet saat pertama kali)")
-tokenizer = BertTokenizer.from_pretrained("bert-base-uncased")
+MODEL_NAME = "sentence-transformers/LaBSE"
+print(f"Memuat tokenizer {MODEL_NAME}... (butuh internet saat pertama kali)")
+tokenizer = AutoTokenizer.from_pretrained(MODEL_NAME)
+print("Kelas tokenizer :", type(tokenizer).__name__)
+print("Ukuran kosakata :", tokenizer.vocab_size)
 
 # Kalimat contoh dari domain paper kita
 SENTENCES = [
-    "Fine-tuning IndoBERT improves sentiment classification.",
-    "Tokenization handles rare and unseen words effectively.",
-    "Bidirectional transformers capture context from both directions.",
-    "Lemmatization and stopword removal reduce vocabulary size.",
+    "Sentiment Analysis",
+    "analisis sentimen",
+    "BERT",
+    "BERT Model",
+    "Sentiment analysis on big data across multiple platforms in Indonesia presents significant challenges",
 ]
 
 lines = []

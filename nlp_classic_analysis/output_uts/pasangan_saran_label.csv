@@ -1,0 +1,121 @@
+﻿id,istilah_a,istilah_b,label_awal_kamu,label_saran,berubah,kategori_alasan
+1,hyperparameter,hyperparameters,1,1,,tunggal-jamak
+2,relationship extraction,Removal of usernames,0,0,,tidak berhubungan (label awal 0 dipertahankan)
+3,algorithmic estimation,sigmoid function,0,0,,tidak berhubungan (label awal 0 dipertahankan)
+4,Deep learning methods,fine-tune,0,0,,tidak berhubungan (label awal 0 dipertahankan)
+5,NSP,Regional language text sentiment analysis,0,0,,tidak berhubungan (label awal 0 dipertahankan)
+6,Deep learning methods,deep learning techniques,1,0,YA,RAGU (sinonim/urutan kata/bentuk kata) -> 0 sesuai aturan
+7,self-attention heads,Sonar Glass,0,0,,tidak berhubungan (label awal 0 dipertahankan)
+8,advanced navigation algorithms,PRISMA methodology,0,0,,tidak berhubungan (label awal 0 dipertahankan)
+9,BERT parameter model,RGB-D sensors,0,0,,tidak berhubungan (label awal 0 dipertahankan)
+10,Boolean operators,optimization methods,0,0,,tidak berhubungan (label awal 0 dipertahankan)
+11,feedback mechanisms,sensory feedback mechanisms,1,0,YA,konsep/cakupan berbeda
+12,ultrasonic sensor,ultrasonic transceivers,1,0,YA,konsep/cakupan berbeda
+13,Light Detection and Ranging Technology (LiDAR),quantiﬁcation,0,0,,tidak berhubungan (label awal 0 dipertahankan)
+14,fine-grained sentiment categories,fine-grained sentiment classification,1,0,YA,konsep/cakupan berbeda
+15,self-attention mechanism,self-attention mechanisms,1,1,,tunggal-jamak
+16,Fine-tune threshold,Threshold fine-tuning,1,0,YA,RAGU (sinonim/urutan kata/bentuk kata) -> 0 sesuai aturan
+17,Raspberry Pi,self-attention mechanisms,0,0,,tidak berhubungan (label awal 0 dipertahankan)
+18,preprocessing phase,Pseudo-Algorithm to Fine-Grained Labeling Each Sentence,0,0,,tidak berhubungan (label awal 0 dipertahankan)
+19,IndoBERT-Sentiment,IndoBERT-Sentiment-SmSA,1,0,YA,konsep/cakupan berbeda
+20,path generation,pembuatan lintasan,1,1,,beda bahasa
+21,sentiment lexicon -based labeling,Sentiment Lexicon-based labeling,1,1,,huruf besar-kecil/tanda hubung/spasi/ejaan
+22,IndoBERT-Sentiment-SmSA,IndoBERT-SmSA,1,0,YA,RAGU (sinonim/urutan kata/bentuk kata) -> 0 sesuai aturan
+23,text classification,vision sensors,0,0,,tidak berhubungan (label awal 0 dipertahankan)
+24,Fine-Grained Sentiment Analysis,Guide Dog Robot (GDR),0,0,,tidak berhubungan (label awal 0 dipertahankan)
+25,Naive Bayes,Naïve Bayes,1,1,,huruf besar-kecil/tanda hubung/spasi/ejaan
+26,Bidirectional Encoder Representations from Transformer,Bidirectional Encoder Representations from Transformers,1,1,,tunggal-jamak
+27,Electronic Travel Aids,electronic travel aids (ETAs),1,1,,singkatan vs bentuk lengkap
+28,intelligent navigation systems,navigation systems,1,0,YA,konsep/cakupan berbeda
+29,vibrotactile and audio feedback,Vibrotactile and auditory feedback,1,0,YA,RAGU (sinonim/urutan kata/bentuk kata) -> 0 sesuai aturan
+30,Multilayer Perceptron (MLP),systematic articles,0,0,,tidak berhubungan (label awal 0 dipertahankan)
+31,Epoch,Epochs,1,1,,tunggal-jamak
+32,Quantification,quantiﬁcation,1,1,,huruf besar-kecil/tanda hubung/spasi/ejaan
+33,Object detection,object recognition,1,0,YA,konsep/cakupan berbeda
+34,IoT,IoT integration,1,0,YA,konsep/cakupan berbeda
+35,advanced navigation algorithms,navigation algorithms,1,0,YA,konsep/cakupan berbeda
+36,convolutional neural networks,convolutional neural networks (CNNs),1,1,,singkatan vs bentuk lengkap
+37,augmented reality,virtual reality,1,0,YA,konsep/cakupan berbeda
+38,algorithmic estimation,estimation algorithms,1,0,YA,konsep/cakupan berbeda
+39,IoT,IoT Solution,1,0,YA,konsep/cakupan berbeda
+40,obstacle detection,pendeteksian rintangan,1,1,,beda bahasa
+41,IndoBERT,IndoBERT Large,1,0,YA,konsep/cakupan berbeda
+42,Big Data,data besar,1,1,,beda bahasa
+43,stratified validation,stratified validation set,1,0,YA,RAGU (sinonim/urutan kata/bentuk kata) -> 0 sesuai aturan
+44,kamera RGB-D,RGB-D cameras,1,1,,beda bahasa
+45,False Negative (FN),False Positive (FP),1,0,YA,konsep/cakupan berbeda
+46,BERT-Indo-SmSA,IndoBERT-SmSA,1,0,YA,konsep/cakupan berbeda
+47,deep learning,Deep-Learning,1,1,,huruf besar-kecil/tanda hubung/spasi/ejaan
+48,f1 score,F1-score,1,1,,huruf besar-kecil/tanda hubung/spasi/ejaan
+49,alternative word detection,Feed-Forward Neural Networks,0,0,,tidak berhubungan (label awal 0 dipertahankan)
+50,Name Entity Recognition,object,0,0,,tidak berhubungan (label awal 0 dipertahankan)
+51,kamera stereo,stereo cameras,1,1,,beda bahasa
+52,Lexicon-based sentiment labeling,sentiment lexicon -based labeling,1,0,YA,RAGU (sinonim/urutan kata/bentuk kata) -> 0 sesuai aturan
+53,self-excited electrostatic actuator,self-excited electrostatic actuator (SEEA),1,1,,singkatan vs bentuk lengkap
+54,Android Studio,class imbalance,0,0,,tidak berhubungan (label awal 0 dipertahankan)
+55,fine-tune,fine-tuned,1,0,YA,RAGU (sinonim/urutan kata/bentuk kata) -> 0 sesuai aturan
+56,spatialized audio,Spatialized Sound,1,0,YA,RAGU (sinonim/urutan kata/bentuk kata) -> 0 sesuai aturan
+57,Multilayer Perceptron (MLP),sistem haptik,0,0,,tidak berhubungan (label awal 0 dipertahankan)
+58,artificial intelligence (AI),sistem kecerdasan buatan (AI),1,0,YA,RAGU (sinonim/urutan kata/bentuk kata) -> 0 sesuai aturan
+59,early stop,early stopping,1,0,YA,RAGU (sinonim/urutan kata/bentuk kata) -> 0 sesuai aturan
+60,Naïve Bayes,Removal of URLs,0,0,,tidak berhubungan (label awal 0 dipertahankan)
+61,BERTBASE,BERTLARGE,1,0,YA,konsep/cakupan berbeda
+62,lexicon-based labeling strategy,sentiment lexicon -based labeling,1,0,YA,konsep/cakupan berbeda
+63,Transformer,transformers,1,1,,tunggal-jamak
+64,Pseudo-Algorithm to Fine-Grained Labeling Each Sentence,Pseudo-Algorithm to Label Each Word,1,0,YA,konsep/cakupan berbeda
+65,guidance algorithms,navigation algorithms,1,0,YA,konsep/cakupan berbeda
+66,deep learning,pembelajaran mendalam,1,1,,beda bahasa
+67,Support Vector Machine (SVM),SVM,1,1,,singkatan vs bentuk lengkap
+68,smartphone technologies,smartphone-based technologies,1,0,YA,RAGU (sinonim/urutan kata/bentuk kata) -> 0 sesuai aturan
+69,IndoBERT,IndoBERT Base,1,0,YA,konsep/cakupan berbeda
+70,accuracy,precision,1,0,YA,konsep/cakupan berbeda
+71,Arduino,Arduino UNO,1,0,YA,konsep/cakupan berbeda
+72,algoritma navigasi,navigation algorithms,1,1,,beda bahasa
+73,convolutional neural networks,recurrent neural networks,1,0,YA,konsep/cakupan berbeda
+74,GPS presisi tinggi,high-precision GPS,1,1,,beda bahasa
+75,artificial intelligence,artificial intelligence (AI),1,1,,singkatan vs bentuk lengkap
+76,IndoBERT-SmSA,pembelajaran mendalam,0,0,,tidak berhubungan (label awal 0 dipertahankan)
+77,autonomous spatial navigation,RoBERTa-Indo,0,0,,tidak berhubungan (label awal 0 dipertahankan)
+78,sentiment classification,systematic articles,0,0,,tidak berhubungan (label awal 0 dipertahankan)
+79,BERT-based transformer models,Dijkstra’s algorithm,0,0,,tidak berhubungan (label awal 0 dipertahankan)
+80,prediksi lintasan,trajectory prediction,1,1,,beda bahasa
+81,context-dependent sentiment,Train Loss,0,0,,tidak berhubungan (label awal 0 dipertahankan)
+82,Internet of Things (IoT),IoT,1,1,,singkatan vs bentuk lengkap
+83,RGB-D cameras,Web of Science (WoS),0,0,,tidak berhubungan (label awal 0 dipertahankan)
+84,BERT Model,BERT models,1,1,,tunggal-jamak
+85,dataset SST2,SST2 dataset,1,0,YA,RAGU (sinonim/urutan kata/bentuk kata) -> 0 sesuai aturan
+86,RFID,Smart Static and Dynamic Obstacle Walking Stick,0,0,,tidak berhubungan (label awal 0 dipertahankan)
+87,Performance Metrics,spatialized audio,0,0,,tidak berhubungan (label awal 0 dipertahankan)
+88,Deep-Learning,pembelajaran mendalam,1,1,,beda bahasa
+89,Naive Bayes Classifier,three-class model,0,0,,tidak berhubungan (label awal 0 dipertahankan)
+90,ultrasonic sensors,ultrasonic transceivers,1,0,YA,konsep/cakupan berbeda
+91,Deep learning methods,ERNIE,0,0,,tidak berhubungan (label awal 0 dipertahankan)
+92,Arduino nano-microcontroller-embedded system,Bidirectional Encoder Representations from Transformer,0,0,,tidak berhubungan (label awal 0 dipertahankan)
+93,lexicon-based labeling strategy,Next Sentence Prediction,0,0,,tidak berhubungan (label awal 0 dipertahankan)
+94,context-conditioning,Logistic Regression,0,0,,tidak berhubungan (label awal 0 dipertahankan)
+95,Convolutional Neural Network,convolutional neural networks,1,1,,tunggal-jamak
+96,PRISMA 2020,PRISMA 2020 guidelines,1,0,YA,RAGU (sinonim/urutan kata/bentuk kata) -> 0 sesuai aturan
+97,algoritma navigasi,SiTAKA,0,0,,tidak berhubungan (label awal 0 dipertahankan)
+98,Twitter Sentiment Analysis,Twitter sentiment classification,1,0,YA,konsep/cakupan berbeda
+99,BERT Model,BERT parameter model,1,0,YA,konsep/cakupan berbeda
+100,sensor ultrasonik,ultrasonic sensors,1,1,,beda bahasa
+101,artificial intelligence (AI),Kecerdasan Buatan (AI),1,1,,beda bahasa
+102,Pose Estimation,wearable ATSs,0,0,,tidak berhubungan (label awal 0 dipertahankan)
+103,natural language processing,Removal of usernames,0,0,,tidak berhubungan (label awal 0 dipertahankan)
+104,kamera RGB-D,RGB-D camera,1,1,,beda bahasa
+105,Haptic feedback,Tactile feedback,1,0,YA,RAGU (sinonim/urutan kata/bentuk kata) -> 0 sesuai aturan
+106,BERT-Indo-SmSA,BERT-Indonesian-SmSA,1,1,,singkatan vs bentuk lengkap
+107,path planning,perencanaan jalur,1,1,,beda bahasa
+108,Aspect-based sentiment analysis,Targeted sentiment analysis,1,0,YA,konsep/cakupan berbeda
+109,fine-grained sentiment categories,Smart Glove for Navigation,0,0,,tidak berhubungan (label awal 0 dipertahankan)
+110,hyperparameter,Natural language processing (NLP),0,0,,tidak berhubungan (label awal 0 dipertahankan)
+111,RGB-D camera,RGB-D cameras,1,1,,tunggal-jamak
+112,feedback mechanisms,SLAM,0,0,,tidak berhubungan (label awal 0 dipertahankan)
+113,sensor ultrasonik,ultrasonic sensor,1,1,,beda bahasa
+114,haptic systems,sistem haptik,1,1,,beda bahasa
+115,analisis sentimen,Sentiment Analysis,1,1,,beda bahasa
+116,assistive technologies,Assistive Technology,1,1,,tunggal-jamak
+117,advanced navigation algorithms,Performance Metrics,0,0,,tidak berhubungan (label awal 0 dipertahankan)
+118,Lexicon-based sentiment labeling,Sentiment Lexicon-based labeling,1,0,YA,RAGU (sinonim/urutan kata/bentuk kata) -> 0 sesuai aturan
+119,ultrasonic sensor,ultrasonic sensors,1,1,,tunggal-jamak
+120,Force feedback,Logistic Regression,0,0,,tidak berhubungan (label awal 0 dipertahankan)

@@ -1,0 +1,30 @@
+﻿jenis,id,istilah_a,istilah_b,similarity,label_kamu
+salah gabung (FP),85,dataset SST2,SST2 dataset,0.9841,0
+salah gabung (FP),59,early stop,early stopping,0.9786,0
+salah gabung (FP),118,Lexicon-based sentiment labeling,Sentiment Lexicon-based labeling,0.9786,0
+salah gabung (FP),70,accuracy,precision,0.9714,0
+salah gabung (FP),52,Lexicon-based sentiment labeling,sentiment lexicon -based labeling,0.9667,0
+salah gabung (FP),68,smartphone technologies,smartphone-based technologies,0.9385,0
+salah gabung (FP),55,fine-tune,fine-tuned,0.9291,0
+salah gabung (FP),29,vibrotactile and audio feedback,Vibrotactile and auditory feedback,0.9071,0
+salah gabung (FP),6,Deep learning methods,deep learning techniques,0.8957,0
+salah gabung (FP),14,fine-grained sentiment categories,fine-grained sentiment classification,0.895,0
+salah gabung (FP),71,Arduino,Arduino UNO,0.8884,0
+salah gabung (FP),38,algorithmic estimation,estimation algorithms,0.887,0
+salah gabung (FP),65,guidance algorithms,navigation algorithms,0.8826,0
+salah gabung (FP),33,Object detection,object recognition,0.8669,0
+salah gabung (FP),58,artificial intelligence (AI),sistem kecerdasan buatan (AI),0.8616,0
+salah gabung (FP),73,convolutional neural networks,recurrent neural networks,0.8581,0
+salah gabung (FP),64,Pseudo-Algorithm to Fine-Grained Labeling Each Sentence,Pseudo-Algorithm to Label Each Word,0.8557,0
+salah gabung (FP),11,feedback mechanisms,sensory feedback mechanisms,0.8553,0
+salah gabung (FP),34,IoT,IoT integration,0.8517,0
+salah gabung (FP),56,spatialized audio,Spatialized Sound,0.8517,0
+salah gabung (FP),19,IndoBERT-Sentiment,IndoBERT-Sentiment-SmSA,0.8515,0
+terlewat (FN),32,Quantification,quantiﬁcation,0.8453,1
+terlewat (FN),42,Big Data,data besar,0.8439,1
+terlewat (FN),53,self-excited electrostatic actuator,self-excited electrostatic actuator (SEEA),0.8369,1
+terlewat (FN),88,Deep-Learning,pembelajaran mendalam,0.8331,1
+terlewat (FN),20,path generation,pembuatan lintasan,0.8172,1
+terlewat (FN),67,Support Vector Machine (SVM),SVM,0.8065,1
+terlewat (FN),106,BERT-Indo-SmSA,BERT-Indonesian-SmSA,0.8062,1
+terlewat (FN),27,Electronic Travel Aids,electronic travel aids (ETAs),0.8049,1

@@ -1,0 +1,54 @@
+=== 1. WordPiece: teks -> token -> ID ===
+
+Teks asli      : Sentiment Analysis
+Token WordPiece: ['Sent', '##iment', 'Analysis']
+Token ID       : [133304, 75011, 75155]
+Pemecahan per kata:
+   'Sentiment' -> ['Sent', '##iment']
+   'Analysis' -> ['Analysis']
+
+Teks asli      : analisis sentimen
+Token WordPiece: ['analisis', 'sentimen']
+Token ID       : [50796, 323639]
+Pemecahan per kata:
+   'analisis' -> ['analisis']
+   'sentimen' -> ['sentimen']
+
+Teks asli      : BERT
+Token WordPiece: ['BER', '##T']
+Token ID       : [394807, 15814]
+Pemecahan per kata:
+   'BERT' -> ['BER', '##T']
+
+Teks asli      : BERT Model
+Token WordPiece: ['BER', '##T', 'Model']
+Token ID       : [394807, 15814, 23170]
+Pemecahan per kata:
+   'BERT' -> ['BER', '##T']
+   'Model' -> ['Model']
+
+Teks asli      : Sentiment analysis on big data across multiple platforms in Indonesia presents significant challenges
+Token WordPiece: ['Sent', '##iment', 'analysis', 'on', 'big', 'data', 'across', 'multiple', 'platforms', 'in', 'Indonesia', 'presents', 'significant', 'challenges']
+Token ID       : [133304, 75011, 33326, 15009, 20644, 15695, 23887, 31231, 77469, 14981, 17483, 66420, 39641, 49955]
+Pemecahan per kata:
+   'Sentiment' -> ['Sent', '##iment']
+   'analysis' -> ['analysis']
+   'on' -> ['on']
+   'big' -> ['big']
+   'data' -> ['data']
+   'across' -> ['across']
+   'multiple' -> ['multiple']
+   'platforms' -> ['platforms']
+   'in' -> ['in']
+   'Indonesia' -> ['Indonesia']
+   'presents' -> ['presents']
+   'significant' -> ['significant']
+   'challenges' -> ['challenges']
+
+=== 2. Perbandingan WordPiece vs tokenisasi per-kata ===
+Token unik WordPiece : 20
+Token unik per-kata  : 17
+Total token WordPiece: 24
+Total token per-kata : 20
+Catatan: WordPiece memecah kata langka menjadi sub-kata (ditandai awalan '##'),
+sehingga kata baru/jarang tetap bisa direpresentasikan tanpa jadi token 'unknown'.
