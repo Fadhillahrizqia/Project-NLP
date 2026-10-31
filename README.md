@@ -1,4 +1,4 @@
-# Agent Ekstraksi Glosarium Otomatis (Ai Agent — Bidang Penelitian)
+# Agent Ekstraksi Glosarium Otomatis (NLP Agent — Bidang Penelitian)
 
 Versi ini menggunakan **Google Gemini API (Free Tier)** sebagai "otak" agent.
 Alur kerja & struktur project  API di dalam `glossary_extractor.py`.
