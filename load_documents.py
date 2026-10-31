@@ -1,14 +1,3 @@
-"""
-load_documents.py
-Tahap 1: Membaca semua PDF jurnal dan memecahnya jadi chunk.
-
-Catatan: berbeda dari project "Agent Peringkas Jurnal" sebelumnya, di sini
-kita TIDAK butuh vector database. Karena tujuannya bukan mencari jawaban
-atas pertanyaan tertentu (retrieval by query), melainkan memproses SEMUA
-chunk secara menyeluruh untuk ekstraksi istilah. Jadi struktur datanya
-lebih sederhana: cukup list dokumen biasa.
-"""
-
 import os
 from langchain_community.document_loaders import PyPDFLoader
 from langchain.text_splitter import RecursiveCharacterTextSplitter

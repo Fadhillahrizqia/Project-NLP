@@ -14,9 +14,9 @@ st.set_page_config(
         "Report a bug": None,
         "About": (
             "### 📖 Agent Ekstraksi Glosarium Otomatis\n"
-            "Project UAS — AI Agent NLP Bidang Penelitian\n\n"
+            "AI Agent NLP Bidang Penelitian\n\n"
             "Dibangun dengan Python, LangChain, dan Google Gemini API (Free Tier).\n\n"
-            "Dibuat oleh: *(isi nama kamu di sini)*"
+
         ),
     },
 )
@@ -80,7 +80,7 @@ st.markdown("""
 st.markdown("""
 <div class="app-header">
     <h1>📖 Glosarium Riset Otomatis</h1>
-    <p>NLP Agent — mengekstrak istilah teknis &amp; definisi dari kumpulan paper jurnal (Gemini API)</p>
+    <p>AI Agent — mengekstrak istilah teknis &amp; definisi dari kumpulan paper jurnal (Gemini API)</p>
 </div>
 """, unsafe_allow_html=True)
 
