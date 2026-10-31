@@ -47,8 +47,6 @@ Pemecahan per kata:
 
 === 2. Perbandingan WordPiece vs tokenisasi per-kata ===
 Token unik WordPiece : 20
-Token unik per-kata  : 17
+Token unik per-kata  : 18
 Total token WordPiece: 24
 Total token per-kata : 20
-Catatan: WordPiece memecah kata langka menjadi sub-kata (ditandai awalan '##'),
-sehingga kata baru/jarang tetap bisa direpresentasikan tanpa jadi token 'unknown'.

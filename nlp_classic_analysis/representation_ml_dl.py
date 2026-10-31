@@ -1,31 +1,3 @@
-"""
-representation_ml_dl.py
-
-Lanjutan dari preprocessing_tfidf_embedding.py, untuk memenuhi instruksi
-tambahan dosen:
-    3. Representasi Terstruktur TF-IDF + 1 Algoritma Machine Learning
-    4. Representasi Word Embedding + 1 Algoritma Deep Learning
-
-Pendekatan yang dipakai:
-- TF-IDF + K-Means Clustering (ML klasik, unsupervised): mengelompokkan
-  paper berdasarkan vektor TF-IDF-nya, tanpa label manual.
-- Word Embedding (Word2Vec) + Neural Network / MLPClassifier (representasi
-  deep learning paling dasar, multi-layer perceptron): dilatih memprediksi
-  label cluster hasil K-Means, berdasarkan rata-rata vektor embedding tiap
-  paper. Ini menunjukkan representasi dense (embedding) juga bisa memisahkan
-  dokumen topik berbeda, selaras dengan hasil representasi sparse (TF-IDF).
-
-PENTING - keterbatasan yang harus disebutkan jujur di laporan: dataset cuma
-5 paper, jadi ini DEMONSTRASI KONSEP, bukan model yang divalidasi secara
-statistik (train/test split pada 5 data tidak bermakna secara ilmiah, jadi
-akurasi yang dilaporkan adalah akurasi pada data latih itu sendiri).
-
-Cara pakai:
-    python representation_ml_dl.py
-(WAJIB jalankan preprocessing_tfidf_embedding.py dulu minimal sekali sebelumnya,
-karena script ini memakai word2vec_model.bin yang dihasilkan dari situ)
-"""
-
 import os
 import numpy as np
 import pandas as pd
