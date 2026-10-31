@@ -1,0 +1,55 @@
+Pasangan: 120 | label 1: 39
+
+=== SALAH GABUNG (FP) pada ambang 0.85: 21 pasangan ===
+  85 0.984 | dataset SST2  <->  SST2 dataset  [RAGU]
+  59 0.979 | early stop  <->  early stopping  [RAGU]
+ 118 0.979 | Lexicon-based sentiment labeling  <->  Sentiment Lexicon-based labeling  [RAGU]
+  70 0.971 | accuracy  <->  precision  [konsep/cakupan berbeda]
+  52 0.967 | Lexicon-based sentiment labeling  <->  sentiment lexicon -based labeling  [RAGU]
+  68 0.939 | smartphone technologies  <->  smartphone-based technologies  [RAGU]
+  55 0.929 | fine-tune  <->  fine-tuned  [RAGU]
+  29 0.907 | vibrotactile and audio feedback  <->  Vibrotactile and auditory feedback  [RAGU]
+   6 0.896 | Deep learning methods  <->  deep learning techniques  [RAGU]
+  14 0.895 | fine-grained sentiment categories  <->  fine-grained sentiment classification  [konsep/cakupan berbeda]
+  71 0.888 | Arduino  <->  Arduino UNO  [konsep/cakupan berbeda]
+  38 0.887 | algorithmic estimation  <->  estimation algorithms  [konsep/cakupan berbeda]
+  65 0.883 | guidance algorithms  <->  navigation algorithms  [konsep/cakupan berbeda]
+  33 0.867 | Object detection  <->  object recognition  [konsep/cakupan berbeda]
+  58 0.862 | artificial intelligence (AI)  <->  sistem kecerdasan buatan (AI)  [RAGU]
+  73 0.858 | convolutional neural networks  <->  recurrent neural networks  [konsep/cakupan berbeda]
+  64 0.856 | Pseudo-Algorithm to Fine-Grained Labeling Each Sentence  <->  Pseudo-Algorithm to Label Each Word  [konsep/cakupan berbeda]
+  11 0.855 | feedback mechanisms  <->  sensory feedback mechanisms  [konsep/cakupan berbeda]
+  34 0.852 | IoT  <->  IoT integration  [konsep/cakupan berbeda]
+  56 0.852 | spatialized audio  <->  Spatialized Sound  [RAGU]
+  19 0.852 | IndoBERT-Sentiment  <->  IndoBERT-Sentiment-SmSA  [konsep/cakupan berbeda]
+Per kelompok: {'RAGU': 10, 'konsep/cakupan berbeda': 11}
+
+=== TERLEWAT (FN) pada ambang 0.85: 8 pasangan ===
+  27 0.805 | Electronic Travel Aids  <->  electronic travel aids (ETAs)  [singkatan vs bentuk lengkap]
+ 106 0.806 | BERT-Indo-SmSA  <->  BERT-Indonesian-SmSA  [singkatan vs bentuk lengkap]
+  67 0.806 | Support Vector Machine (SVM)  <->  SVM  [singkatan vs bentuk lengkap]
+  20 0.817 | path generation  <->  pembuatan lintasan  [beda bahasa]
+  88 0.833 | Deep-Learning  <->  pembelajaran mendalam  [beda bahasa]
+  53 0.837 | self-excited electrostatic actuator  <->  self-excited electrostatic actuator (SEEA)  [singkatan vs bentuk lengkap]
+  42 0.844 | Big Data  <->  data besar  [beda bahasa]
+  32 0.845 | Quantification  <->  quantiﬁcation  [huruf besar-kecil/tanda hubung/spasi/ejaan]
+Per jenis: {'singkatan vs bentuk lengkap': 4, 'beda bahasa': 3, 'huruf besar-kecil/tanda hubung/spasi/ejaan': 1}
+
+=== KEMIRIPAN PER JENIS PASANGAN ===
+kelompok                                         n  rata2    min   maks  >= 0.85
+DUPLIKAT: tunggal-jamak                         10  0.929  0.883  0.984  10/10
+BUKAN DUPLIKAT (80 teratas): RAGU               15  0.894  0.806  0.984  10/15
+BUKAN DUPLIKAT (80 teratas): konsep/cakupan be  26  0.844  0.804  0.971  11/26
+DUPLIKAT: beda bahasa                           17  0.902  0.817  0.974  14/17
+DUPLIKAT: huruf besar-kecil/tanda hubung/spasi   5  0.909  0.845  0.958  4/5
+DUPLIKAT: singkatan vs bentuk lengkap            7  0.835  0.805  0.872  3/7
+
+=== SENSITIVITAS: bagaimana jika pasangan RAGU dianggap duplikat ===
+label akhir (ragu = 0) | positif: 39
+   0.85: TP 31 FP 21 FN 8 TN 60 | precision 0.596 recall 0.795 F1 0.681
+   0.90: TP 20 FP 8 FN 19 TN 73 | precision 0.714 recall 0.513 F1 0.597
+   0.95: TP 5 FP 5 FN 34 TN 76 | precision 0.500 recall 0.128 F1 0.204
+ragu dianggap duplikat (1) | positif: 54
+   0.85: TP 41 FP 11 FN 13 TN 55 | precision 0.788 recall 0.759 F1 0.774
+   0.90: TP 27 FP 1 FN 27 TN 65 | precision 0.964 recall 0.500 F1 0.659
+   0.95: TP 9 FP 1 FN 45 TN 65 | precision 0.900 recall 0.167 F1 0.281
