@@ -15,7 +15,7 @@ from gensim.models import Word2Vec
 
 # Hitung path berdasarkan LOKASI FILE SCRIPT INI, bukan posisi terminal saat ini.
 # Ini supaya script tetap bisa menemukan folder papers/ dengan benar,
-# tidak peduli dari folder mana kamu menjalankan perintah python-nya.
+# tidak peduli dari folder mana menjalankan perintah python-nya.
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 PAPERS_DIR = os.path.join(SCRIPT_DIR, "..", "papers")   # folder PDF yang sama dengan agent utama
 OUTPUT_DIR = os.path.join(SCRIPT_DIR, "output")
