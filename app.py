@@ -22,7 +22,7 @@ st.set_page_config(
 )
 
 # ---------------------------------------------------------------------------
-# CSS kustom - supaya tidak terlihat template Streamlit bawaan
+# CSS kustom - menghilangkan logo streamlit bawaan
 # ---------------------------------------------------------------------------
 st.markdown("""
 <style>
