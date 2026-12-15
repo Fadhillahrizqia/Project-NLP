@@ -1,0 +1,167 @@
+[
+  {
+    "id": 1,
+    "a": "Masked Language Modeling (MLM)",
+    "b": "MLM (Masked Language Modeling)",
+    "key_a": "masked language modeling (mlm)",
+    "key_b": "mlm (masked language modeling)",
+    "sim": 0.9716,
+    "kategori": "singkatan",
+    "alasan_agent": "Pasangan singkatan dan bentuk lengkapnya yang merepresentasikan konsep yang sama.",
+    "keputusan": "gabung"
+  },
+  {
+    "id": 2,
+    "a": "Artificial Intelligence (AI)",
+    "b": "Kecerdasan Buatan (AI)",
+    "key_a": "artificial intelligence (ai)",
+    "key_b": "kecerdasan buatan (ai)",
+    "sim": 0.9181,
+    "kategori": "lain",
+    "alasan_agent": "Pasangan singkatan dan bentuk lengkapnya yang merepresentasikan konsep yang sama.",
+    "keputusan": "gabung"
+  },
+  {
+    "id": 3,
+    "a": "Internet of Things (IoT)",
+    "b": "IoT",
+    "key_a": "internet of things (iot)",
+    "key_b": "iot",
+    "sim": 0.8611,
+    "kategori": "singkatan",
+    "alasan_agent": "Pasangan singkatan dan bentuk lengkapnya yang merepresentasikan konsep yang sama.",
+    "keputusan": "gabung"
+  },
+  {
+    "id": 4,
+    "a": "Support Vector Machine (SVM)",
+    "b": "SVM",
+    "key_a": "support vector machine (svm)",
+    "key_b": "svm",
+    "sim": 0.8065,
+    "kategori": "singkatan",
+    "alasan_agent": "Pasangan singkatan dan bentuk lengkapnya yang merepresentasikan konsep yang sama.",
+    "keputusan": "gabung"
+  },
+  {
+    "id": 5,
+    "a": "analisis sentimen",
+    "b": "Sentiment Analysis",
+    "key_a": "analisis sentimen",
+    "key_b": "sentiment analysis",
+    "sim": 0.8955,
+    "kategori": "lain",
+    "alasan_agent": "Pasangan terjemahan lintas bahasa (Bahasa Indonesia dan Bahasa Inggris) untuk konsep yang sama.",
+    "keputusan": "gabung"
+  },
+  {
+    "id": 6,
+    "a": "Big Data",
+    "b": "data besar",
+    "key_a": "big data",
+    "key_b": "data besar",
+    "sim": 0.8439,
+    "kategori": "lain",
+    "alasan_agent": "Pasangan terjemahan lintas bahasa (Bahasa Indonesia dan Bahasa Inggris) untuk konsep yang sama.",
+    "keputusan": "gabung"
+  },
+  {
+    "id": 7,
+    "a": "early stop",
+    "b": "early stopping",
+    "key_a": "early stop",
+    "key_b": "early stopping",
+    "sim": 0.9786,
+    "kategori": "lain",
+    "alasan_agent": "Variasi frasa atau penulisan yang merujuk pada konsep pelabelan sentimen atau penghentian dini yang sama.",
+    "keputusan": "gabung"
+  },
+  {
+    "id": 8,
+    "a": "Lexicon-based sentiment labeling",
+    "b": "Sentiment Lexicon-based Labeling",
+    "key_a": "lexicon-based sentiment labeling",
+    "key_b": "sentiment lexicon-based labeling",
+    "sim": 0.9759,
+    "kategori": "lain",
+    "alasan_agent": "Variasi frasa atau penulisan yang merujuk pada konsep pelabelan sentimen atau penghentian dini yang sama.",
+    "keputusan": "usang (istilah sudah digabung)"
+  },
+  {
+    "id": 9,
+    "a": "Lexicon-based sentiment labeling",
+    "b": "sentiment lexicon -based labeling",
+    "key_a": "lexicon-based sentiment labeling",
+    "key_b": "sentiment lexicon -based labeling",
+    "sim": 0.9667,
+    "kategori": "lain",
+    "alasan_agent": "Variasi frasa atau penulisan yang merujuk pada konsep pelabelan sentimen atau penghentian dini yang sama.",
+    "keputusan": "gabung"
+  },
+  {
+    "id": 10,
+    "a": "Fine-Grained Sentiment Label",
+    "b": "fine-grained sentiment labeling",
+    "key_a": "fine-grained sentiment label",
+    "key_b": "fine-grained sentiment labeling",
+    "sim": 0.8436,
+    "kategori": "lain",
+    "alasan_agent": "Variasi frasa atau penulisan yang merujuk pada konsep pelabelan sentimen atau penghentian dini yang sama.",
+    "keputusan": "bukan duplikat"
+  },
+  {
+    "id": 11,
+    "a": "lexicon-based labeling strategy",
+    "b": "sentiment lexicon -based labeling",
+    "key_a": "lexicon-based labeling strategy",
+    "key_b": "sentiment lexicon -based labeling",
+    "sim": 0.8069,
+    "kategori": "lain",
+    "alasan_agent": "Variasi frasa atau penulisan yang merujuk pada konsep pelabelan sentimen atau penghentian dini yang sama.",
+    "keputusan": "bukan duplikat"
+  },
+  {
+    "id": 12,
+    "a": "IndoBERT-Sentiment-SmSA",
+    "b": "IndoBERT-SmSA",
+    "key_a": "indobert-sentiment-smsa",
+    "key_b": "indobert-smsa",
+    "sim": 0.8257,
+    "kategori": "lain",
+    "alasan_agent": "Variasi penulisan atau singkatan nama model IndoBERT / BERT-Indo-SmSA yang merujuk pada entitas yang sama.",
+    "keputusan": "bukan duplikat"
+  },
+  {
+    "id": 13,
+    "a": "BERT-Indo-SmSA",
+    "b": "IndoBERT-SmSA",
+    "key_a": "bert-indo-smsa",
+    "key_b": "indobert-smsa",
+    "sim": 0.819,
+    "kategori": "lain",
+    "alasan_agent": "Variasi penulisan atau singkatan nama model IndoBERT / BERT-Indo-SmSA yang merujuk pada entitas yang sama.",
+    "keputusan": "bukan duplikat"
+  },
+  {
+    "id": 14,
+    "a": "BERT-Indo-SmSA",
+    "b": "BERT-Indonesian-SmSA",
+    "key_a": "bert-indo-smsa",
+    "key_b": "bert-indonesian-smsa",
+    "sim": 0.8062,
+    "kategori": "lain",
+    "alasan_agent": "Variasi penulisan atau singkatan nama model IndoBERT / BERT-Indo-SmSA yang merujuk pada entitas yang sama.",
+    "keputusan": "gabung"
+  },
+  {
+    "id": 15,
+    "a": "Fine-tune threshold",
+    "b": "Threshold fine-tuning",
+    "key_a": "fine-tune threshold",
+    "key_b": "threshold fine-tuning",
+    "sim": 0.8251,
+    "kategori": "lain",
+    "alasan_agent": "Variasi urutan kata (frasa sinonim) untuk konsep penyetelan ambang batas.",
+    "keputusan": "gabung"
+  }
+]

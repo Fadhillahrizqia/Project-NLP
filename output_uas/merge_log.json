@@ -1,0 +1,433 @@
+{
+  "digabung": [
+    {
+      "dipertahankan": "Naive Bayes",
+      "digabung": "Naïve Bayes",
+      "modus": "otomatis",
+      "similarity": 0.958,
+      "alasan": "bentuk sama setelah normalisasi"
+    },
+    {
+      "dipertahankan": "SemEval 2017",
+      "digabung": "SemEval-2017",
+      "modus": "otomatis",
+      "similarity": 0.9523,
+      "alasan": "bentuk sama setelah normalisasi"
+    },
+    {
+      "dipertahankan": "sentiment lexicon -based labeling",
+      "digabung": "Sentiment Lexicon-based Labeling",
+      "modus": "otomatis",
+      "similarity": 0.9488,
+      "alasan": "bentuk sama setelah normalisasi"
+    },
+    {
+      "dipertahankan": "RGB-D cameras",
+      "digabung": "RGB-D camera",
+      "modus": "otomatis",
+      "similarity": 0.9419,
+      "alasan": "bentuk sama setelah normalisasi"
+    },
+    {
+      "dipertahankan": "ultrasonic sensors",
+      "digabung": "ultrasonic sensor",
+      "modus": "otomatis",
+      "similarity": 0.9408,
+      "alasan": "bentuk sama setelah normalisasi"
+    },
+    {
+      "dipertahankan": "BERT Model",
+      "digabung": "BERT models",
+      "modus": "otomatis",
+      "similarity": 0.927,
+      "alasan": "bentuk sama setelah normalisasi"
+    },
+    {
+      "dipertahankan": "Epochs",
+      "digabung": "Epoch",
+      "modus": "otomatis",
+      "similarity": 0.924,
+      "alasan": "bentuk sama setelah normalisasi"
+    },
+    {
+      "dipertahankan": "F1-score",
+      "digabung": "F1 Scores",
+      "modus": "otomatis",
+      "similarity": 0.9208,
+      "alasan": "bentuk sama setelah normalisasi"
+    },
+    {
+      "dipertahankan": "tokens",
+      "digabung": "token",
+      "modus": "otomatis",
+      "similarity": 0.9147,
+      "alasan": "bentuk sama setelah normalisasi"
+    },
+    {
+      "dipertahankan": "convolutional neural networks",
+      "digabung": "Convolutional Neural Network",
+      "modus": "otomatis",
+      "similarity": 0.9107,
+      "alasan": "bentuk sama setelah normalisasi"
+    },
+    {
+      "dipertahankan": "self-attention mechanisms",
+      "digabung": "Self-attention mechanism",
+      "modus": "otomatis",
+      "similarity": 0.8971,
+      "alasan": "bentuk sama setelah normalisasi"
+    },
+    {
+      "dipertahankan": "convolutional neural networks",
+      "digabung": "convolutional neural networks (CNNs)",
+      "modus": "otomatis",
+      "similarity": 0.8719,
+      "alasan": "bentuk sama setelah normalisasi"
+    },
+    {
+      "dipertahankan": "f1 score",
+      "digabung": "F1-score",
+      "modus": "otomatis",
+      "similarity": 0.8696,
+      "alasan": "bentuk sama setelah normalisasi"
+    },
+    {
+      "dipertahankan": "Self-excited electrostatic actuator (SEEA)",
+      "digabung": "self-excited electrostatic actuator",
+      "modus": "otomatis",
+      "similarity": 0.8175,
+      "alasan": "bentuk sama setelah normalisasi"
+    },
+    {
+      "dipertahankan": "Next Sentence Prediction",
+      "digabung": "Next Sentence Prediction (NSP)",
+      "modus": "otomatis",
+      "similarity": 0.8035,
+      "alasan": "bentuk sama setelah normalisasi"
+    },
+    {
+      "dipertahankan": "Masked Language Modeling (MLM)",
+      "digabung": "MLM (Masked Language Modeling)",
+      "modus": "manusia",
+      "similarity": 0.9716,
+      "alasan": "diputuskan peninjau"
+    },
+    {
+      "dipertahankan": "Artificial Intelligence (AI)",
+      "digabung": "Kecerdasan Buatan (AI)",
+      "modus": "manusia",
+      "similarity": 0.9181,
+      "alasan": "diputuskan peninjau"
+    },
+    {
+      "dipertahankan": "Internet of Things (IoT)",
+      "digabung": "IoT",
+      "modus": "manusia",
+      "similarity": 0.8611,
+      "alasan": "diputuskan peninjau"
+    },
+    {
+      "dipertahankan": "Support Vector Machine (SVM)",
+      "digabung": "SVM",
+      "modus": "manusia",
+      "similarity": 0.8065,
+      "alasan": "diputuskan peninjau"
+    },
+    {
+      "dipertahankan": "Sentiment Analysis",
+      "digabung": "analisis sentimen",
+      "modus": "manusia",
+      "similarity": 0.8955,
+      "alasan": "diputuskan peninjau"
+    },
+    {
+      "dipertahankan": "Big Data",
+      "digabung": "data besar",
+      "modus": "manusia",
+      "similarity": 0.8439,
+      "alasan": "diputuskan peninjau"
+    },
+    {
+      "dipertahankan": "early stopping",
+      "digabung": "early stop",
+      "modus": "manusia",
+      "similarity": 0.9786,
+      "alasan": "diputuskan peninjau"
+    },
+    {
+      "dipertahankan": "Lexicon-based sentiment labeling",
+      "digabung": "sentiment lexicon -based labeling",
+      "modus": "manusia",
+      "similarity": 0.9667,
+      "alasan": "diputuskan peninjau"
+    },
+    {
+      "dipertahankan": "BERT-Indonesian-SmSA",
+      "digabung": "BERT-Indo-SmSA",
+      "modus": "manusia",
+      "similarity": 0.8062,
+      "alasan": "diputuskan peninjau"
+    },
+    {
+      "dipertahankan": "Fine-tune threshold",
+      "digabung": "Threshold fine-tuning",
+      "modus": "manusia",
+      "similarity": 0.8251,
+      "alasan": "diputuskan peninjau"
+    }
+  ],
+  "ditolak_agent": [
+    {
+      "a": "[CLS] token",
+      "b": "token",
+      "sim": 0.9862,
+      "alasan": "Pasangan memiliki konsep, model, komponen, metrik, atau cakupan spesifik yang berbeda (bukan sekadar variasi penulisan atau singkatan)."
+    },
+    {
+      "a": "noise reduction autoencoder",
+      "b": "Noised reduction autoencoder",
+      "sim": 0.9422,
+      "alasan": "Pasangan memiliki konsep, model, komponen, metrik, atau cakupan spesifik yang berbeda (bukan sekadar variasi penulisan atau singkatan)."
+    },
+    {
+      "a": "ultrasonic detectors",
+      "b": "ultrasonic sensors",
+      "sim": 0.9396,
+      "alasan": "Pasangan memiliki konsep, model, komponen, metrik, atau cakupan spesifik yang berbeda (bukan sekadar variasi penulisan atau singkatan)."
+    },
+    {
+      "a": "smartphone technologies",
+      "b": "smartphone-based technologies",
+      "sim": 0.9385,
+      "alasan": "Pasangan memiliki konsep, model, komponen, metrik, atau cakupan spesifik yang berbeda (bukan sekadar variasi penulisan atau singkatan)."
+    },
+    {
+      "a": "Accuracy",
+      "b": "Precision",
+      "sim": 0.9109,
+      "alasan": "Pasangan memiliki konsep, model, komponen, metrik, atau cakupan spesifik yang berbeda (bukan sekadar variasi penulisan atau singkatan)."
+    },
+    {
+      "a": "[CLS] token",
+      "b": "tokens",
+      "sim": 0.9039,
+      "alasan": "Pasangan memiliki konsep, model, komponen, metrik, atau cakupan spesifik yang berbeda (bukan sekadar variasi penulisan atau singkatan)."
+    },
+    {
+      "a": "object detection",
+      "b": "object recognition",
+      "sim": 0.8954,
+      "alasan": "Pasangan memiliki konsep, model, komponen, metrik, atau cakupan spesifik yang berbeda (bukan sekadar variasi penulisan atau singkatan)."
+    },
+    {
+      "a": "Arduino",
+      "b": "Arduino UNO",
+      "sim": 0.8884,
+      "alasan": "Pasangan memiliki konsep, model, komponen, metrik, atau cakupan spesifik yang berbeda (bukan sekadar variasi penulisan atau singkatan)."
+    },
+    {
+      "a": "algorithmic estimation",
+      "b": "estimation algorithms",
+      "sim": 0.887,
+      "alasan": "Pasangan memiliki konsep, model, komponen, metrik, atau cakupan spesifik yang berbeda (bukan sekadar variasi penulisan atau singkatan)."
+    },
+    {
+      "a": "guidance algorithms",
+      "b": "navigation algorithms",
+      "sim": 0.8826,
+      "alasan": "Pasangan memiliki konsep, model, komponen, metrik, atau cakupan spesifik yang berbeda (bukan sekadar variasi penulisan atau singkatan)."
+    },
+    {
+      "a": "computational algorithms",
+      "b": "estimation algorithms",
+      "sim": 0.8776,
+      "alasan": "Pasangan memiliki konsep, model, komponen, metrik, atau cakupan spesifik yang berbeda (bukan sekadar variasi penulisan atau singkatan)."
+    },
+    {
+      "a": "ultrasonic detectors",
+      "b": "ultrasonic sensor",
+      "sim": 0.8772,
+      "alasan": "Pasangan memiliki konsep, model, komponen, metrik, atau cakupan spesifik yang berbeda (bukan sekadar variasi penulisan atau singkatan)."
+    },
+    {
+      "a": "convolutional neural networks",
+      "b": "neural networks",
+      "sim": 0.8682,
+      "alasan": "Pasangan memiliki konsep, model, komponen, metrik, atau cakupan spesifik yang berbeda (bukan sekadar variasi penulisan atau singkatan)."
+    },
+    {
+      "a": "spatialized audio",
+      "b": "Spatialized sound",
+      "sim": 0.8633,
+      "alasan": "Pasangan memiliki konsep, model, komponen, metrik, atau cakupan spesifik yang berbeda (bukan sekadar variasi penulisan atau singkatan)."
+    },
+    {
+      "a": "convolutional neural networks",
+      "b": "recurrent neural networks",
+      "sim": 0.8581,
+      "alasan": "Pasangan memiliki konsep, model, komponen, metrik, atau cakupan spesifik yang berbeda (bukan sekadar variasi penulisan atau singkatan)."
+    },
+    {
+      "a": "feedback mechanisms",
+      "b": "sensory feedback mechanisms",
+      "sim": 0.8553,
+      "alasan": "Pasangan memiliki konsep, model, komponen, metrik, atau cakupan spesifik yang berbeda (bukan sekadar variasi penulisan atau singkatan)."
+    },
+    {
+      "a": "IoT",
+      "b": "IoT integration",
+      "sim": 0.8517,
+      "alasan": "Pasangan memiliki konsep, model, komponen, metrik, atau cakupan spesifik yang berbeda (bukan sekadar variasi penulisan atau singkatan)."
+    },
+    {
+      "a": "IndoBERT-Sentiment",
+      "b": "IndoBERT-Sentiment-SmSA",
+      "sim": 0.8515,
+      "alasan": "Pasangan memiliki konsep, model, komponen, metrik, atau cakupan spesifik yang berbeda (bukan sekadar variasi penulisan atau singkatan)."
+    },
+    {
+      "a": "Algorithm 1. Pseudo-Algorithm to Label Each Word",
+      "b": "Algorithm 2. Pseudo-Algorithm to Fine-Grained Labeling Each Sentence",
+      "sim": 0.8468,
+      "alasan": "Pasangan memiliki konsep, model, komponen, metrik, atau cakupan spesifik yang berbeda (bukan sekadar variasi penulisan atau singkatan)."
+    },
+    {
+      "a": "BLi-Fi",
+      "b": "Li-Fi",
+      "sim": 0.8459,
+      "alasan": "Pasangan memiliki konsep, model, komponen, metrik, atau cakupan spesifik yang berbeda (bukan sekadar variasi penulisan atau singkatan)."
+    },
+    {
+      "a": "Attention mechanism",
+      "b": "Self-attention mechanism",
+      "sim": 0.8452,
+      "alasan": "Pasangan memiliki konsep, model, komponen, metrik, atau cakupan spesifik yang berbeda (bukan sekadar variasi penulisan atau singkatan)."
+    },
+    {
+      "a": "ultrasonic sensors",
+      "b": "ultrasonic transceivers",
+      "sim": 0.8443,
+      "alasan": "Pasangan memiliki konsep, model, komponen, metrik, atau cakupan spesifik yang berbeda (bukan sekadar variasi penulisan atau singkatan)."
+    },
+    {
+      "a": "Haptic feedback",
+      "b": "Tactile feedback",
+      "sim": 0.8439,
+      "alasan": "Pasangan memiliki konsep, model, komponen, metrik, atau cakupan spesifik yang berbeda (bukan sekadar variasi penulisan atau singkatan)."
+    },
+    {
+      "a": "ultrasonic detectors",
+      "b": "ultrasonic transceivers",
+      "sim": 0.8404,
+      "alasan": "Pasangan memiliki konsep, model, komponen, metrik, atau cakupan spesifik yang berbeda (bukan sekadar variasi penulisan atau singkatan)."
+    },
+    {
+      "a": "spelling normalization",
+      "b": "text normalization",
+      "sim": 0.8312,
+      "alasan": "Pasangan memiliki konsep, model, komponen, metrik, atau cakupan spesifik yang berbeda (bukan sekadar variasi penulisan atau singkatan)."
+    },
+    {
+      "a": "5G connectivity",
+      "b": "5G networks",
+      "sim": 0.8303,
+      "alasan": "Pasangan memiliki konsep, model, komponen, metrik, atau cakupan spesifik yang berbeda (bukan sekadar variasi penulisan atau singkatan)."
+    },
+    {
+      "a": "IndoBERT",
+      "b": "IndoBERT Base",
+      "sim": 0.8295,
+      "alasan": "Pasangan memiliki konsep, model, komponen, metrik, atau cakupan spesifik yang berbeda (bukan sekadar variasi penulisan atau singkatan)."
+    },
+    {
+      "a": "IndoBERT",
+      "b": "IndoBERT Large",
+      "sim": 0.8292,
+      "alasan": "Pasangan memiliki konsep, model, komponen, metrik, atau cakupan spesifik yang berbeda (bukan sekadar variasi penulisan atau singkatan)."
+    },
+    {
+      "a": "sentence classification",
+      "b": "text classification",
+      "sim": 0.8236,
+      "alasan": "Pasangan memiliki konsep, model, komponen, metrik, atau cakupan spesifik yang berbeda (bukan sekadar variasi penulisan atau singkatan)."
+    },
+    {
+      "a": "BERT Model",
+      "b": "BERT parameter model",
+      "sim": 0.8194,
+      "alasan": "Pasangan memiliki konsep, model, komponen, metrik, atau cakupan spesifik yang berbeda (bukan sekadar variasi penulisan atau singkatan)."
+    },
+    {
+      "a": "neural networks",
+      "b": "recurrent neural networks",
+      "sim": 0.819,
+      "alasan": "Pasangan memiliki konsep, model, komponen, metrik, atau cakupan spesifik yang berbeda (bukan sekadar variasi penulisan atau singkatan)."
+    },
+    {
+      "a": "advanced navigation algorithms",
+      "b": "navigation algorithms",
+      "sim": 0.8185,
+      "alasan": "Pasangan memiliki konsep, model, komponen, metrik, atau cakupan spesifik yang berbeda (bukan sekadar variasi penulisan atau singkatan)."
+    },
+    {
+      "a": "augmented reality",
+      "b": "virtual reality",
+      "sim": 0.8176,
+      "alasan": "Pasangan memiliki konsep, model, komponen, metrik, atau cakupan spesifik yang berbeda (bukan sekadar variasi penulisan atau singkatan)."
+    },
+    {
+      "a": "Aspect-based sentiment analysis",
+      "b": "Targeted sentiment analysis",
+      "sim": 0.8168,
+      "alasan": "Pasangan memiliki konsep, model, komponen, metrik, atau cakupan spesifik yang berbeda (bukan sekadar variasi penulisan atau singkatan)."
+    },
+    {
+      "a": "PRISMA 2020",
+      "b": "PRISMA 2020 guidelines",
+      "sim": 0.8155,
+      "alasan": "Pasangan memiliki konsep, model, komponen, metrik, atau cakupan spesifik yang berbeda (bukan sekadar variasi penulisan atau singkatan)."
+    },
+    {
+      "a": "BERTBASE",
+      "b": "BERTLARGE",
+      "sim": 0.8137,
+      "alasan": "Pasangan memiliki konsep, model, komponen, metrik, atau cakupan spesifik yang berbeda (bukan sekadar variasi penulisan atau singkatan)."
+    },
+    {
+      "a": "Twitter Sentiment analysis",
+      "b": "Twitter sentiment classification",
+      "sim": 0.8101,
+      "alasan": "Pasangan memiliki konsep, model, komponen, metrik, atau cakupan spesifik yang berbeda (bukan sekadar variasi penulisan atau singkatan)."
+    },
+    {
+      "a": "preprocessing",
+      "b": "preprocessing phase",
+      "sim": 0.8085,
+      "alasan": "Pasangan memiliki konsep, model, komponen, metrik, atau cakupan spesifik yang berbeda (bukan sekadar variasi penulisan atau singkatan)."
+    },
+    {
+      "a": "ultrasonic sensor",
+      "b": "ultrasonic transceivers",
+      "sim": 0.8039,
+      "alasan": "Pasangan memiliki konsep, model, komponen, metrik, atau cakupan spesifik yang berbeda (bukan sekadar variasi penulisan atau singkatan)."
+    },
+    {
+      "a": "assistive technologies",
+      "b": "Assistive Technology Systems",
+      "sim": 0.8027,
+      "alasan": "Pasangan memiliki konsep, model, komponen, metrik, atau cakupan spesifik yang berbeda (bukan sekadar variasi penulisan atau singkatan)."
+    },
+    {
+      "a": "LiDAR",
+      "b": "LiDAR sensors",
+      "sim": 0.8007,
+      "alasan": "Pasangan memiliki konsep, model, komponen, metrik, atau cakupan spesifik yang berbeda (bukan sekadar variasi penulisan atau singkatan)."
+    },
+    {
+      "a": "Convolutional and Recurrent Neural Network (CRNN)",
+      "b": "convolutional neural networks (CNNs)",
+      "sim": 0.8003,
+      "alasan": "Pasangan memiliki konsep, model, komponen, metrik, atau cakupan spesifik yang berbeda (bukan sekadar variasi penulisan atau singkatan)."
+    }
+  ]
+}

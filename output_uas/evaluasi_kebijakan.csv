@@ -1,0 +1,4 @@
+kebijakan,TP,FP,FN,precision,recall,F1
+"A1. UTS: skor >= 0,85",31,21,8,0.596,0.795,0.681
+"A2. UTS: skor >= 0,90",20,8,19,0.714,0.513,0.597
+"B.  Agent: bentuk sama + skor >= 0,80",19,0,20,1.0,0.487,0.655

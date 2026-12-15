@@ -1,0 +1,178 @@
+{
+  "tujuan": "Bersihkan duplikat pada glosarium yang sudah ada (gunakan glossary.json yang tersedia).",
+  "model": "gemini-3.5-flash-lite",
+  "jumlah_langkah": 15,
+  "jejak": [
+    {
+      "langkah": 1,
+      "alat": "get_status",
+      "argumen": {},
+      "hasil": "{\"chunk_total\": 0, \"chunk_sudah_diproses\": 0, \"jumlah_istilah\": 0, \"kandidat_per_status\": {}, \"antrean_tinjau_manusia\": 0, \"digabung_otomatis\": 0, \"glossary_json_tersedia\": true}"
+    },
+    {
+      "langkah": 2,
+      "alat": "load_existing_glossary",
+      "argumen": {},
+      "hasil": "{\"istilah_dimuat\": 444}"
+    },
+    {
+      "langkah": 3,
+      "alat": "get_status",
+      "argumen": {},
+      "hasil": "{\"chunk_total\": 0, \"chunk_sudah_diproses\": 0, \"jumlah_istilah\": 444, \"kandidat_per_status\": {}, \"antrean_tinjau_manusia\": 0, \"digabung_otomatis\": 0, \"glossary_json_tersedia\": true}"
+    },
+    {
+      "langkah": 4,
+      "alat": "find_duplicate_candidates",
+      "argumen": {
+        "min_similarity": 0.8
+      },
+      "hasil": "{\"ambang\": 0.8, \"jumlah_kandidat\": 74, \"per_kategori\": {\"lain\": 54, \"singkatan\": 3, \"bentuk_sama\": 17}}"
+    },
+    {
+      "langkah": 5,
+      "alat": "auto_merge_safe_pairs",
+      "argumen": {},
+      "hasil": "{\"digabung\": 15, \"usang_dilewati\": 2, \"contoh\": [\"Naïve Bayes -> Naive Bayes\", \"SemEval-2017 -> SemEval 2017\", \"Sentiment Lexicon-based Labeling -> sentiment lexicon -based labeling\", \"RGB-D camera -> RGB-D cameras\", \"ultrasonic sensor -> ultrasonic sensors\", \"BERT models -> BERT Model\", \"Epoch -> Epochs\", \"F1 Scores -> F1-score\"], \"total_istilah_sekarang\": 429}"
+    },
+    {
+      "langkah": 6,
+      "alat": "list_candidates",
+      "argumen": {
+        "kategori": "semua",
+        "limit": 100
+      },
+      "hasil": "{\"total_menunggu\": 57, \"ditampilkan\": 57, \"pasangan\": [{\"id\": 1, \"a\": \"[CLS] token\", \"b\": \"token\", \"sim\": 0.9862, \"kategori\": \"lain\"}, {\"id\": 2, \"a\": \"early stop\", \"b\": \"early stopping\", \"sim\": 0.9786, \"kategori\": \"lain\"}, {\"id\": 3, \"a\": \"Lexicon-based sentiment labeling\", \"b\": \"Sentiment Lexicon-based Labeling\", \"sim\": 0.9759, \"kategori\": \"lain\"}, {\"id\": 4, \"a\": \"Masked Language Modeling (MLM)\", \"b\": \"MLM (Masked Language Modeling)\", \"sim\": 0.9716, \"kategori\": \"singkatan\"}, {\"id\": 5, \"a\": \"Lexicon-based sentiment labeling\", \"b\": \"sentiment lexicon -based labeling\", \"sim\": 0.9667, \"kategori\": \"lain\"}, {\"id\": 9, \"a\": \"noise reduction autoencoder\", \"b\": \"Noised reduction autoencoder\", \"sim\": 0.9422, \"kategori\": \"lain\"}, {\"id\": 12, \"a\": \"ultrasonic detectors\", \"b\": \"ultrasonic sensors\", \"sim\": 0.9396, \"kategori\": \"lain\"}, {\"id\": 13, \"a\": \"smartphone technologies\", \"b\": \"smartphone-based technologies\", \"sim\": 0.9385, \"kategori\": \"lain\"}, {\"id\": 17, \"a\": \"Artificial Intelligence (AI)\", \"b\": \"Kecerdasan Buatan (AI)\", \"sim\": 0.9181, \"kategori\": \"lain\"}, {\"id\": 19, \"a\": \"Accuracy\", \"b\": \"Precision\", \"sim\": 0.9109, \"kategori\": \"lain\"}, {\"id\": 21, \"a\": \"[CLS] token\", \"b\": \"tokens\", \"sim\": 0.9039, \"kategori\": \"lain\"}, {\"id\": 23, \"a\": \"analisis sentimen\", \"b\": \"Sentiment Analysis\", \"sim\": 0.8955, \"kategori\": \"lain\"}, {\"id\": 24, \"a\": \"object detection\", \"b\": \"object recognition\", \"sim\": 0.8954, \"kategori\": \"lain\"}, {\"id\": 25, \"a\": \"Arduino\", \"b\": \"Arduino UNO\", \"sim\": 0.8884, \"kategori\": "
+    },
+    {
+      "langkah": 7,
+      "alat": "queue_for_review",
+      "argumen": {
+        "reason": "Pasangan singkatan dan bentuk lengkapnya yang merepresentasikan konsep yang sama.",
+        "candidate_ids": [
+          4,
+          17,
+          34,
+          67
+        ]
+      },
+      "hasil": "{\"masuk_antrean\": 4, \"id_tidak_valid_atau_sudah_diputuskan\": [], \"total_antrean\": 4}"
+    },
+    {
+      "langkah": 8,
+      "alat": "queue_for_review",
+      "argumen": {
+        "reason": "Pasangan terjemahan lintas bahasa (Bahasa Indonesia dan Bahasa Inggris) untuk konsep yang sama.",
+        "candidate_ids": [
+          23,
+          44
+        ]
+      },
+      "hasil": "{\"masuk_antrean\": 2, \"id_tidak_valid_atau_sudah_diputuskan\": [], \"total_antrean\": 6}"
+    },
+    {
+      "langkah": 9,
+      "alat": "queue_for_review",
+      "argumen": {
+        "reason": "Variasi frasa atau penulisan yang merujuk pada konsep pelabelan sentimen atau penghentian dini yang sama.",
+        "candidate_ids": [
+          2,
+          3,
+          5,
+          45,
+          66
+        ]
+      },
+      "hasil": "{\"masuk_antrean\": 5, \"id_tidak_valid_atau_sudah_diputuskan\": [], \"total_antrean\": 11}"
+    },
+    {
+      "langkah": 10,
+      "alat": "queue_for_review",
+      "argumen": {
+        "reason": "Variasi penulisan atau singkatan nama model IndoBERT / BERT-Indo-SmSA yang merujuk pada entitas yang sama.",
+        "candidate_ids": [
+          52,
+          56,
+          68
+        ]
+      },
+      "hasil": "{\"masuk_antrean\": 3, \"id_tidak_valid_atau_sudah_diputuskan\": [], \"total_antrean\": 14}"
+    },
+    {
+      "langkah": 11,
+      "alat": "queue_for_review",
+      "argumen": {
+        "reason": "Variasi urutan kata (frasa sinonim) untuk konsep penyetelan ambang batas.",
+        "candidate_ids": [
+          53
+        ]
+      },
+      "hasil": "{\"masuk_antrean\": 1, \"id_tidak_valid_atau_sudah_diputuskan\": [], \"total_antrean\": 15}"
+    },
+    {
+      "langkah": 12,
+      "alat": "dismiss_pairs",
+      "argumen": {
+        "reason": "Pasangan memiliki konsep, model, komponen, metrik, atau cakupan spesifik yang berbeda (bukan sekadar variasi penulisan atau singkatan).",
+        "candidate_ids": [
+          1,
+          9,
+          12,
+          13,
+          19,
+          21,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          32,
+          33,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          46,
+          47,
+          49,
+          50,
+          51,
+          54,
+          55,
+          57,
+          58,
+          59,
+          61,
+          62,
+          63,
+          64,
+          65,
+          69,
+          71,
+          72,
+          74
+        ]
+      },
+      "hasil": "{\"ditolak\": 42, \"id_tidak_valid_atau_sudah_diputuskan\": []}"
+    },
+    {
+      "langkah": 13,
+      "alat": "get_status",
+      "argumen": {},
+      "hasil": "{\"chunk_total\": 0, \"chunk_sudah_diproses\": 0, \"jumlah_istilah\": 429, \"kandidat_per_status\": {\"ditolak_agent\": 42, \"antrean\": 15, \"digabung_otomatis\": 15, \"usang\": 2}, \"antrean_tinjau_manusia\": 15, \"digabung_otomatis\": 15, \"glossary_json_tersedia\": true}"
+    },
+    {
+      "langkah": 14,
+      "alat": "save_results",
+      "argumen": {},
+      "hasil": "{\"istilah_akhir\": 429, \"istilah_awal\": 444, \"antrean_tinjau\": 15, \"digabung_otomatis\": 15, \"ditolak_agent\": 42, \"folder\": \"output_uas\"}"
+    }
+  ],
+  "ringkasan_akhir": "Berikut adalah ringkasan proses pembersihan glosarium riset:\n\n- **Jumlah istilah awal:** 444\n- **Jumlah istilah akhir:** 429\n- **Jumlah digabung otomatis:** 15\n- **Jumlah antrean tinjau:** 15\n- **Jumlah ditolak:** 42"
+}
