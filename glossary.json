@@ -1,7 +1,7 @@
 [
   {
     "term": "3D scanning",
-    "definition": "Teknologi pemindaian tiga dimensi yang digunakan dalam sistem EchoSee untuk navigasi lingkungan secara real-time.",
+    "definition": "Teknologi pemindaian untuk navigasi lingkungan tiga dimensi secara real-time.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -9,7 +9,7 @@
   },
   {
     "term": "5G connectivity",
-    "definition": "Teknologi jaringan seluler yang digunakan dalam sistem seperti VISION untuk membuka peluang baru dalam meningkatkan akurasi deteksi objek dan perencanaan rute.",
+    "definition": "Konektivitas yang digunakan dalam sistem seperti VISION untuk membuka peluang baru dalam meningkatkan akurasi deteksi objek dan perencanaan rute.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -17,22 +17,30 @@
   },
   {
     "term": "5G Edge Computing",
-    "definition": "Komputasi tepi berbasis jaringan 5G yang digunakan untuk pemrosesan objek pada perangkat sandang.",
+    "definition": "Komputasi tepi berbasis jaringan 5G untuk pemrosesan objek pada perangkat wearable.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
-    "term": "768 dimensional vector",
-    "definition": "Bentuk data berupa vektor berdimensi 768 yang diteruskan di antara model DistilBERT dan model Logistic Regression.",
+    "term": "5G networks",
+    "definition": "Jaringan seluler generasi kelima yang mendukung pemrosesan terhubung melalui smartphone.",
+    "jumlah_kemunculan": 1,
+    "sumber_file": [
+      "referensi 9.pdf"
+    ]
+  },
+  {
+    "term": "[CLS] token",
+    "definition": "Token khusus pada model BERT yang vektor korespondennya diekstrak selama eksperimen.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 2.pdf"
     ]
   },
   {
-    "term": "accuracy",
+    "term": "Accuracy",
     "definition": "Ukuran evaluasi yang didefinisikan sebagai rasio jumlah prediksi yang benar terhadap total jumlah prediksi.",
     "jumlah_kemunculan": 4,
     "sumber_file": [
@@ -42,8 +50,16 @@
     ]
   },
   {
+    "term": "AdamW",
+    "definition": "Jenis optimizer yang digunakan dalam pengaturan hyperparameter untuk model BERT, RoBERTa, dan IndoBERT.",
+    "jumlah_kemunculan": 1,
+    "sumber_file": [
+      "Topik 5.pdf"
+    ]
+  },
+  {
     "term": "admittance control",
-    "definition": "Metode kontrol yang digunakan bersama basis robot omnidirectional dan sensor mouse optik untuk bantuan robotik haptik.",
+    "definition": "Metode kontrol yang diterapkan pada sistem robotik untuk membantu eksplorasi diagram taktil.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -51,7 +67,7 @@
   },
   {
     "term": "advanced navigation algorithms",
-    "definition": "Algoritma navigasi tingkat lanjut yang membantu memberikan kemandirian dan keamanan bagi penyandang tunanetra.",
+    "definition": "Algoritma navigasi tingkat lanjut yang berperan dalam menyediakan kemandirian dan keselamatan.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -59,7 +75,7 @@
   },
   {
     "term": "AI",
-    "definition": "Kecerdasan buatan yang diintegrasikan ke dalam perangkat portabel guna mendukung peningkatan sistem navigasi.",
+    "definition": "Kecerdasan buatan yang diintegrasikan ke dalam perangkat portabel guna mendukung peningkatan navigasi tunanetra.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -75,7 +91,7 @@
   },
   {
     "term": "AI-based systems",
-    "definition": "Sistem berbasis kecerdasan buatan yang merupakan salah satu pendekatan utama dalam teknologi navigasi.",
+    "definition": "Sistem berbasis kecerdasan buatan yang dikategorikan sebagai salah satu pendekatan utama dalam teknologi navigasi.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -83,56 +99,47 @@
   },
   {
     "term": "ALBERT",
-    "definition": "Salah satu model turunan BERT yang dioptimalkan dengan cara mengurangi jumlah parameter.",
+    "definition": "Model peningkatan dari BERT yang dioptimalkan untuk mengurangi jumlah parameter.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 2.pdf"
     ]
   },
   {
+    "term": "Algorithm 1. Pseudo-Algorithm to Label Each Word",
+    "definition": "Pseudo-algoritma yang digunakan untuk menghitung dan memberi label pada setiap kata berdasarkan daftar kata positif dan negatif.",
+    "jumlah_kemunculan": 1,
+    "sumber_file": [
+      "Topik 5.pdf"
+    ]
+  },
+  {
+    "term": "Algorithm 2. Pseudo-Algorithm to Fine-Grained Labeling Each Sentence",
+    "definition": "Pseudo-algoritma yang digunakan untuk melakukan pelabelan kalimat secara lebih terperinci berdasarkan skor sentimen yang dihitung.",
+    "jumlah_kemunculan": 1,
+    "sumber_file": [
+      "Topik 5.pdf"
+    ]
+  },
+  {
     "term": "algorithmic estimation",
-    "definition": "Estimasi algoritmik yang dipertimbangkan dalam kerangka kerja etis untuk publikasi data Twitter dalam penelitian sosial.",
+    "definition": "Estimasi atau perkiraan yang dilakukan menggunakan algoritma, yang dipertimbangkan dalam kerangka etis publikasi data Twitter.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 3.pdf"
     ]
   },
   {
-    "term": "algoritma navigasi",
-    "definition": "Algoritma saat ini yang mencakup metode pendeteksian rintangan, perencanaan jalur, dan prediksi lintasan.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "referensi 9.pdf"
-    ]
-  },
-  {
-    "term": "alternative word detection",
-    "definition": "Teknik yang digunakan untuk memprediksi kata-kata dalam kalimat buatan model bahasa guna menentukan kata yang termasuk kalimat asli dan yang bukan.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "Topik 2.pdf"
-    ]
-  },
-  {
     "term": "analisis sentimen",
-    "definition": "Tugas klasifikasi emosi yang menggunakan label 0 dan 1 untuk merepresentasikan emosi positif dan negatif.",
-    "jumlah_kemunculan": 2,
+    "definition": "Proses komputasi untuk memahami opini publik secara lebih mendalam pada data berskala besar di berbagai platform digital di Indonesia.",
+    "jumlah_kemunculan": 1,
     "sumber_file": [
-      "Topik 2.pdf",
       "Topik 5.pdf"
     ]
   },
   {
     "term": "Android Studio",
     "definition": "Lingkungan pengembangan perangkat lunak yang digunakan untuk pembuatan aplikasi navigasi.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "referensi 9.pdf"
-    ]
-  },
-  {
-    "term": "aplikasi pengenalan objek",
-    "definition": "Aplikasi bantuan yang digunakan untuk mengenali objek guna mendukung partisipasi dan mobilitas.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -148,15 +155,7 @@
   },
   {
     "term": "Arduino",
-    "definition": "Perangkat mikrokontroler yang digunakan dalam sistem Smart Stick untuk deteksi hambatan.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "referensi 9.pdf"
-    ]
-  },
-  {
-    "term": "Arduino nano-microcontroller-embedded system",
-    "definition": "Sistem tersemat berbasis mikrokontroler Arduino nano yang digunakan pada sistem usulan tongkat pintar.",
+    "definition": "Perangkat mikrokontroler yang digunakan dalam sistem tongkat pintar untuk deteksi hambatan.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -164,24 +163,24 @@
   },
   {
     "term": "Arduino UNO",
-    "definition": "Mikrokontroler yang digunakan sebagai komponen utama dalam sistem tongkat pintar untuk mendeteksi rintangan secara real-time.",
-    "jumlah_kemunculan": 3,
+    "definition": "Mikrokontroler yang digunakan dalam sistem berbasis IoT untuk peningkatan kualitas hidup.",
+    "jumlah_kemunculan": 4,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
     "term": "artificial intelligence",
-    "definition": "Sistem berbasis kecerdasan buatan yang menjadi salah satu teknologi terkini yang diselidiki dalam bidang penelitian yang ditinjau.",
-    "jumlah_kemunculan": 6,
+    "definition": "Kecerdasan buatan yang menjadi bagian dari teknologi pendukung dalam pengembangan sistem navigasi.",
+    "jumlah_kemunculan": 7,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
-    "term": "artificial intelligence (AI)",
-    "definition": "Kecerdasan buatan yang dapat dimanfaatkan dalam sistem pendukung navigasi.",
-    "jumlah_kemunculan": 2,
+    "term": "Artificial Intelligence (AI)",
+    "definition": "Teknologi yang dimasukkan ke dalam sistem untuk meningkatkan navigasi bagi tunanetra, menawarkan solusi yang efisien dengan konsumsi energi yang dioptimalkan serta akurasi yang lebih baik.",
+    "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
     ]
@@ -195,24 +194,24 @@
     ]
   },
   {
-    "term": "assistive technologies",
-    "definition": "Teknologi yang dirancang untuk memberikan bantuan krusial dalam hal otonomi dan interaksi bagi penyandang disabilitas.",
-    "jumlah_kemunculan": 3,
-    "sumber_file": [
-      "referensi 9.pdf"
-    ]
-  },
-  {
-    "term": "Assistive Technology",
-    "definition": "Teknologi bantuan yang dirancang untuk mendukung siswa dan individu dengan gangguan penglihatan.",
+    "term": "Assistive locomotion device",
+    "definition": "Perangkat bantu mobilitas berupa smart walker dengan pengendali haptik untuk memberikan panduan vibrotaktil melalui interaksi fisik.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
-    "term": "Assistive Technology Systems (ATSs)",
-    "definition": "Sistem teknologi bantu yang dirancang untuk meningkatkan mobilitas dan kemandirian bagi tunanetra dan penyandang tunanetra.",
+    "term": "assistive technologies",
+    "definition": "Teknologi pendukung yang bertujuan untuk memberikan bantuan krusial serta meningkatkan otonomi bagi penyandang gangguan penglihatan.",
+    "jumlah_kemunculan": 3,
+    "sumber_file": [
+      "referensi 9.pdf"
+    ]
+  },
+  {
+    "term": "Assistive Technology Systems",
+    "definition": "Sistem teknologi bantu portabel yang dirancang untuk meningkatkan mobilitas dan kemandirian bagi tunanetra dan penyandang tunanetra.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -220,7 +219,7 @@
   },
   {
     "term": "Attention",
-    "definition": "Proses penghitungan yang diabstraksikan ke dalam tiga tahap, yaitu menghitung kemiripan antara Query dan Key, menormalisasi skor asli, serta melakukan penjumlahan terbobot dari Value.",
+    "definition": "Proses perhitungan yang diabstraksikan menjadi tiga tahap, meliputi perhitungan kemiripan antara Query dan Key, normalisasi skor asli, serta penjumlahan berbobot dari Value.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 2.pdf"
@@ -228,7 +227,7 @@
   },
   {
     "term": "Attention mechanism",
-    "definition": "Komponen penting dalam analisis yang berfungsi untuk memilih sejumlah kecil informasi penting dari data yang besar, berfokus pada informasi tersebut, dan mengabaikan sebagian besar informasi yang tidak penting berdasarkan bobot yang merepresentasikan tingkat kepentingannya.",
+    "definition": "Mekanisme yang berfungsi untuk memilih sejumlah kecil informasi penting dari sejumlah besar data dan berfokus padanya sambil mengabaikan sebagian besar informasi yang tidak penting.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 2.pdf"
@@ -243,8 +242,16 @@
     ]
   },
   {
+    "term": "audio feedback",
+    "definition": "Umpan balik berupa suara yang digunakan untuk navigasi pada tongkat jalan pintar.",
+    "jumlah_kemunculan": 1,
+    "sumber_file": [
+      "referensi 9.pdf"
+    ]
+  },
+  {
     "term": "Audio–tactile map",
-    "definition": "Sistem pemetaan interaktif yang menggabungkan umpan balik audio dan haptik untuk keperluan kognitif tunanetra.",
+    "definition": "Sistem pemetaan interaktif yang menggabungkan umpan balik audio dan taktil untuk membantu penyandang disabilitas netra.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -252,7 +259,7 @@
   },
   {
     "term": "Audomni",
-    "definition": "Sistem atau alat navigasi yang diuji oleh partisipan tunanetra dan low vision di lingkungan perkotaan besar menggunakan Parrot-VR.",
+    "definition": "Sebuah alat bantu navigasi berbasis realitas virtual (VR) yang dievaluasi penggunaannya oleh partisipan tunanetra dan low vision di lingkungan perkotaan besar.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -260,7 +267,15 @@
   },
   {
     "term": "augmented reality",
-    "definition": "Teknologi yang dieksplorasi penggunaannya dalam sistem navigasi guna memperbaiki cara pengguna berinteraksi dengan lingkungannya.",
+    "definition": "Teknologi yang dieksplorasi untuk memperbaiki interaksi pengguna dengan lingkungan sekitar pada sistem navigasi.",
+    "jumlah_kemunculan": 1,
+    "sumber_file": [
+      "referensi 9.pdf"
+    ]
+  },
+  {
+    "term": "automatic guidance",
+    "definition": "Sistem panduan otomatis yang menggabungkan lokalisasi, pemetaan simultan, dan deteksi objek melalui pembelajaran mendalam untuk mengoptimalkan akurasi navigasi dan efisiensi energi.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -268,7 +283,7 @@
   },
   {
     "term": "autonomous spatial navigation",
-    "definition": "Navigasi spasial otonom yang dirancang untuk membantu pergerakan penyandang tunanetra secara aman.",
+    "definition": "Navigasi spasial otonom yang dirancang secara multidisiplin untuk keamanan para penyandang tunanetra.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -276,7 +291,7 @@
   },
   {
     "term": "backdoor",
-    "definition": "Celah keamanan yang dapat digunakan oleh perusahaan untuk mencatat atau mengakses informasi pengguna untuk kepentingan mereka.",
+    "definition": "Celah keamanan yang dapat digunakan oleh perusahaan untuk mencantumkan dan menggunakan informasi pengguna.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 5.pdf"
@@ -284,7 +299,7 @@
   },
   {
     "term": "Baseline Method",
-    "definition": "Pendekatan yang lebih sederhana atau dapat dikelola untuk menguji apakah model yang diimplementasikan berkinerja lebih baik daripada model lain.",
+    "definition": "Pendekatan yang lebih sederhana atau dapat ditangani untuk menguji apakah model yang diimplementasikan berkinerja lebih baik dari model lain.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 3.pdf"
@@ -292,25 +307,24 @@
   },
   {
     "term": "baseline models",
-    "definition": "Model dasar yang dilatih pada ulasan produk dan cenderung menghasilkan prediksi netral ketika menghadapi teks berita atau media sosial tanpa konteks topikal yang jelas.",
+    "definition": "Model dasar yang dilatih pada ulasan produk dan cenderung menghasilkan prediksi netral ketika menghadapi teks dengan konteks topikal yang berbeda.",
     "jumlah_kemunculan": 2,
     "sumber_file": [
       "Topik 4.pdf"
     ]
   },
   {
-    "term": "Batch Size",
-    "definition": "Ukuran kelompok data yang diproses secara bersamaan dalam satu iterasi pelatihan, dengan nilai 16.",
-    "jumlah_kemunculan": 2,
+    "term": "batch size",
+    "definition": "Jumlah sampel data yang diproses secara bersamaan dalam satu iterasi pelatihan.",
+    "jumlah_kemunculan": 1,
     "sumber_file": [
-      "Topik 4.pdf",
-      "Topik 5.pdf"
+      "Topik 4.pdf"
     ]
   },
   {
     "term": "BERT",
-    "definition": "Kerangka kerja deep learning lanjutan berbasis Transformer dua arah yang menangkap informasi semantik mendalam dalam teks melalui pra-pelatihan untuk meningkatkan akurasi analisis sentimen.",
-    "jumlah_kemunculan": 20,
+    "definition": "Kerangka kerja deep learning tingkat lanjut berupa model Bidirectional Encoder Representations from Transformers yang menangkap informasi semantik mendalam dalam teks melalui prapelatihan.",
+    "jumlah_kemunculan": 23,
     "sumber_file": [
       "Topik 2.pdf",
       "Topik 3.pdf",
@@ -319,7 +333,7 @@
   },
   {
     "term": "BERT Base Indonesian",
-    "definition": "Model bahasa berbasis BERT yang telah dilatih secara fine-tuned pada dataset ulasan seperti SmSA untuk klasifikasi sentimen.",
+    "definition": "Model bahasa berbasis BERT untuk bahasa Indonesia yang telah disetel halus (fine-tuned) pada dataset ulasan seperti SmSA.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 4.pdf"
@@ -334,14 +348,6 @@
     ]
   },
   {
-    "term": "BERT Language Model Task 2: Next Sentence Prediction",
-    "definition": "Tugas pemodelan bahasa BERT yang menggunakan sepasang kalimat berkonteks dengan token khusus untuk menentukan awal dan akhir kalimat berikutnya.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "Topik 2.pdf"
-    ]
-  },
-  {
     "term": "BERT LARGE",
     "definition": "Model BERT yang memiliki 24 lapisan dalam tumpukan encoder, jaringan feedforward dengan 1024 lapisan tersembunyi, 16 kepala self-attention, dan total 340 juta parameter.",
     "jumlah_kemunculan": 1,
@@ -351,7 +357,7 @@
   },
   {
     "term": "BERT Model",
-    "definition": "Model berbasis deep learning yang memiliki arsitektur dan karakteristik khusus, serta menunjukkan efek penerapan yang kuat dan strategi optimasi dalam analisis sentimen.",
+    "definition": "Model berbasis deep learning yang arsitektur dan karakteristiknya dieksplorasi untuk diterapkan dalam analisis sentimen, dengan hasil eksperimen yang menunjukkan performa yang kuat.",
     "jumlah_kemunculan": 6,
     "sumber_file": [
       "Topik 2.pdf",
@@ -360,7 +366,7 @@
   },
   {
     "term": "BERT models",
-    "definition": "Model berbasis Transformer dua arah yang memberikan pemahaman komprehensif tentang konteks bahasa untuk mencapai klasifikasi sentimen yang lebih akurat dan efisien.",
+    "definition": "Model berbasis Transformer bikarangan yang menawarkan pemahaman komprehensif tentang konteks bahasa untuk mencapai klasifikasi sentimen yang lebih akurat dan efisien.",
     "jumlah_kemunculan": 2,
     "sumber_file": [
       "Topik 2.pdf"
@@ -368,15 +374,7 @@
   },
   {
     "term": "BERT parameter model",
-    "definition": "Model berbasis parameter BERT yang besar, di mana pelatihannya dapat menghasilkan overfitting yang serius dan kemampuan generalisasi yang buruk.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "Topik 2.pdf"
-    ]
-  },
-  {
-    "term": "BERT's tokenizer",
-    "definition": "Alat tokenisasi yang digunakan untuk membagi kalimat menjadi token dan menggantinya dengan ID pada tabel penyematan (embedding) dari model pra-latih.",
+    "definition": "Model berbasis parameter BERT yang besar, di mana pelatihannya dapat menghasilkan overfitting yang serius dan kemampuan generalisasi yang buruk jika tidak ditangani.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 2.pdf"
@@ -384,7 +382,7 @@
   },
   {
     "term": "BERT-based transformer models",
-    "definition": "Model transformer berbasis BERT yang digunakan untuk perbandingan dalam analisis sentimen teks bahasa daerah.",
+    "definition": "Model transformer berbasis BERT (Bidirectional Encoder Representations from Transformers) yang telah dilatih sebelumnya (pre-trained) dan dibandingkan kinerjanya untuk analisis sentimen teks bahasa daerah di Indonesia.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 5.pdf"
@@ -392,7 +390,7 @@
   },
   {
     "term": "BERT-Chinese-wwm",
-    "definition": "Model yang menggunakan segmentasi kata bahasa Mandarin untuk mencakup semua karakter yang membentuk kata lengkap secara bersamaan.",
+    "definition": "Model yang menggunakan segmentasi kata bahasa Mandarin untuk menutupi semua kata yang membentuk kata lengkap secara bersamaan.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 2.pdf"
@@ -400,7 +398,7 @@
   },
   {
     "term": "BERT-Indo-SmSA",
-    "definition": "Model berbasis BERT bahasa Indonesia yang digunakan sebagai model pembanding (baseline).",
+    "definition": "Salah satu model baseline general-purpose yang digunakan untuk perbandingan performa.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 4.pdf"
@@ -408,7 +406,7 @@
   },
   {
     "term": "BERT-Indonesian-SmSA",
-    "definition": "Model pengklasifikasi sentimen bahasa Indonesia berbasis BERT Base yang disetel halus (fine-tuned) pada dataset SmSA.",
+    "definition": "Model pengklasifikasi sentimen bahasa Indonesia berbasis BERT Base yang memiliki 124 juta parameter dan disetel halus pada dataset SmSA.",
     "jumlah_kemunculan": 2,
     "sumber_file": [
       "Topik 4.pdf"
@@ -416,7 +414,7 @@
   },
   {
     "term": "BERT-WWM",
-    "definition": "Model yang diusulkan oleh Google untuk mengatasi kekurangan MLM dengan menerapkan metode cakupan kata penuh (full word coverage).",
+    "definition": "Model yang diusulkan oleh Google untuk menerapkan metode peliputan kata penuh guna mengatasi kelemahan strategi penyamaran MLM.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 2.pdf"
@@ -424,7 +422,7 @@
   },
   {
     "term": "BERTBASE",
-    "definition": "Varian model BERT yang memiliki 12 lapisan tersembunyi (hidden layers).",
+    "definition": "Model BERT yang memiliki 12 lapisan tersembunyi (hidden layers).",
     "jumlah_kemunculan": 3,
     "sumber_file": [
       "Topik 3.pdf"
@@ -432,7 +430,7 @@
   },
   {
     "term": "BERTLARGE",
-    "definition": "Salah satu jenis model BERT yang memiliki 24 lapisan encoder dan dianggap lebih rumit serta membutuhkan sumber daya komputasi yang lebih besar.",
+    "definition": "Salah satu jenis model BERT yang memiliki 24 lapisan encoder dan memerlukan lebih banyak sumber daya komputasi.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 3.pdf"
@@ -440,7 +438,7 @@
   },
   {
     "term": "Bibliometric analysis",
-    "definition": "Analisis yang mendemonstrasikan minat komunitas peneliti terhadap topik penelitian berdasarkan jumlah sitaan artikel yang diterbitkan.",
+    "definition": "Analisis bibliometrik yang mendemonstrasikan meningkatnya minat komunitas peneliti terhadap topik penelitian yang dianalisis.",
     "jumlah_kemunculan": 6,
     "sumber_file": [
       "referensi 9.pdf"
@@ -448,23 +446,15 @@
   },
   {
     "term": "Bibliometrix",
-    "definition": "Paket perangkat lunak yang digunakan dalam RStudio untuk melakukan analisis bibliometrik terhadap artikel-artikel ilmiah.",
+    "definition": "Paket perangkat lunak di RStudio Version 2024.04.2 yang digunakan untuk melakukan analisis bibliometrik.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
-    "term": "Bidirectional Encoder Representations from Transformer",
-    "definition": "Model yang menggunakan korpus tak berlabel berskala besar untuk melatih dan memperoleh representasi teks yang mengandung informasi semantik kaya, yang kemudian dapat disesuaikan untuk tugas pemrosesan bahasa alami (NLP) tertentu.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "Topik 2.pdf"
-    ]
-  },
-  {
-    "term": "Bidirectional Encoder Representations from Transformers",
-    "definition": "Model arsitektur Transformer dua arah yang mampu memahami hubungan kompleks dalam konteks bahasa secara lebih utuh.",
+    "term": "Bidirectional Transformer",
+    "definition": "Arsitektur dua arah yang memungkinkan pemahaman yang lebih komprehensif terhadap hubungan kompleks dalam konteks bahasa.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 2.pdf"
@@ -472,7 +462,7 @@
   },
   {
     "term": "bidirectional Transformer architecture",
-    "definition": "Arsitektur Transformer dua arah yang menawarkan pemahaman komprehensif mengenai konteks bahasa untuk klasifikasi sentimen.",
+    "definition": "Arsitektur Transformer dua arah yang menawarkan pemahaman komprehensif mengenai konteks bahasa.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 2.pdf"
@@ -480,7 +470,7 @@
   },
   {
     "term": "Big Data",
-    "definition": "Kumpulan data berskala besar yang dikumpulkan dari berbagai platform media sosial untuk dianalisis.",
+    "definition": "Kumpulan data besar yang dikumpulkan dari berbagai platform media sosial untuk digunakan dalam analisis opini publik.",
     "jumlah_kemunculan": 2,
     "sumber_file": [
       "Topik 5.pdf"
@@ -488,32 +478,16 @@
   },
   {
     "term": "binary classification",
-    "definition": "Metode klasifikasi yang mendasari discriminator untuk menilai kalimat yang dihasilkan oleh generator.",
-    "jumlah_kemunculan": 3,
+    "definition": "Metode klasifikasi dengan dua kategori label emosi, yaitu emosi positif (1) dan emosi negatif (0).",
+    "jumlah_kemunculan": 2,
     "sumber_file": [
       "Topik 2.pdf",
       "Topik 3.pdf"
     ]
   },
   {
-    "term": "binary model",
-    "definition": "Varian model klasifikasi sentimen yang hanya membedakan dua polaritas, yaitu Negatif dan Positif tanpa kelas Netral.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "Topik 4.pdf"
-    ]
-  },
-  {
-    "term": "Binary Variant for Polarity Detection",
-    "definition": "Varian biner yang digunakan untuk deteksi polaritas sentimen hanya dengan menentukan apakah suatu sentimen bernilai positif atau negatif tanpa kelas netral.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "Topik 4.pdf"
-    ]
-  },
-  {
-    "term": "BLi-Fi system",
-    "definition": "Sistem yang menggunakan teknologi Light Fidelity (Li-Fi) untuk navigasi dalam ruangan.",
+    "term": "BLi-Fi",
+    "definition": "Sistem yang mendemonstrasikan penggunaan teknologi Light Fidelity (Li-Fi) untuk navigasi dalam ruangan.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -529,7 +503,7 @@
   },
   {
     "term": "Bluetooth",
-    "definition": "Teknologi yang diintegrasikan bersama sensor dan aplikasi bantuan untuk mendukung mobilitas.",
+    "definition": "Teknologi nirkabel yang diintegrasikan dalam sistem bantuan untuk mobilitas.",
     "jumlah_kemunculan": 2,
     "sumber_file": [
       "referensi 9.pdf"
@@ -544,56 +518,40 @@
     ]
   },
   {
-    "term": "Chatbot",
-    "definition": "Program komputer berbasis kecerdasan buatan, seperti yang dikembangkan oleh OpenAI, yang dapat berinteraksi secara otomatis.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "Topik 5.pdf"
-    ]
-  },
-  {
     "term": "chatgpt",
-    "definition": "Teknologi yang digunakan bersama dengan pendekatan lain untuk memahami opini publik dan analisis sentimen di berbagai platform digital.",
-    "jumlah_kemunculan": 4,
+    "definition": "Teknologi berbasis kecerdasan buatan yang digunakan untuk membantu memahami opini publik secara mendalam di berbagai platform digital.",
+    "jumlah_kemunculan": 5,
     "sumber_file": [
       "Topik 5.pdf"
     ]
   },
   {
     "term": "class imbalance",
-    "definition": "Ketidakseimbangan proporsi kelas dalam dataset, seperti persentase kelas positif yang sebesar 11,8%, yang dapat memengaruhi performa absolut pada kelas minoritas.",
+    "definition": "Kondisi ketidakseimbangan proporsi kelas dalam dataset (seperti persentase kelas positif sebesar 11.8%) yang dapat mempengaruhi performa absolut pada kelas minoritas.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 4.pdf"
     ]
   },
   {
-    "term": "class weighting",
-    "definition": "Protokol pelatihan yang digunakan untuk menangani ketidakseimbangan kelas dalam dataset.",
+    "term": "Class Weighting",
+    "definition": "Protokol pelatihan yang digunakan untuk menangani ketidakseimbangan kelas dalam data.",
     "jumlah_kemunculan": 2,
     "sumber_file": [
       "Topik 4.pdf"
     ]
   },
   {
-    "term": "classification head",
-    "definition": "Komponen arsitektur model yang digunakan di atas representasi teks untuk melakukan tugas klasifikasi.",
+    "term": "classifier",
+    "definition": "Model atau algoritma yang digunakan untuk mengkategorikan teks ke dalam label sentimen atau relevansi tertentu.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 4.pdf"
     ]
   },
   {
-    "term": "classiﬁcation technique",
-    "definition": "Teknik klasifikasi yang memiliki banyak aplikasi dalam riset pasar, ilmu politik, dan ilmu sosial untuk mengkategorikan sentimen atau pesan.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "Topik 3.pdf"
-    ]
-  },
-  {
     "term": "Cloud computing",
-    "definition": "Komputasi awan yang diintegrasikan dalam sistem navigasi dan sensor optik serta sonik.",
+    "definition": "Komputasi awan yang termasuk dalam sensor optik dan sonik untuk mobilitas.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -601,7 +559,7 @@
   },
   {
     "term": "CNN",
-    "definition": "Model deep learning yang digunakan untuk perbandingan tingkat akurasi dalam tugas klasifikasi.",
+    "definition": "Model pembelajaran mendalam (deep-learning) yang dibandingkan dalam penelitian ini.",
     "jumlah_kemunculan": 2,
     "sumber_file": [
       "Topik 3.pdf",
@@ -609,16 +567,24 @@
     ]
   },
   {
-    "term": "cnns",
-    "definition": "Arsitektur jaringan saraf tiruan yang digunakan dalam analisis sentimen pada teks Twitter.",
+    "term": "cobot tactile display",
+    "definition": "Tampilan taktil robot kolaboratif untuk eksplorasi diagram virtual menggunakan basis robot omnidirectional, sensor tetikus optik, dan kontrol admitansi.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
-      "Topik 3.pdf"
+      "referensi 9.pdf"
     ]
   },
   {
-    "term": "Cobot Tactile Display",
-    "definition": "Tampilan taktil kolaboratif yang dirancang untuk membantu pengguna tunanetra dan gangguan penglihatan dalam mengakses diagram virtual.",
+    "term": "Code-switching",
+    "definition": "Fenomena pencampuran bahasa yang ditemukan dalam konten buatan pengguna pada platform digital dan menjadi tantangan bagi model standar.",
+    "jumlah_kemunculan": 1,
+    "sumber_file": [
+      "Topik 5.pdf"
+    ]
+  },
+  {
+    "term": "cognitive spatial mapping",
+    "definition": "Proses pemetaan spasial kognitif yang didukung oleh sistem peta haptik dengan umpan balik audio dan vibrotactile.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -626,23 +592,32 @@
   },
   {
     "term": "Colab Notebook",
-    "definition": "Lingkungan komputasi yang digunakan bersama GPU Tesla T4 (16 GB) untuk menjalankan eksperimen.",
+    "definition": "Lingkungan komputasi yang digunakan untuk menjalankan eksperimen dengan dukungan GPU Tesla T4.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 3.pdf"
     ]
   },
   {
-    "term": "computer vision",
-    "definition": "Sistem yang digunakan dalam perangkat pintar seperti kacamata elektronik untuk memberikan umpan balik sensorik secara langsung.",
-    "jumlah_kemunculan": 9,
+    "term": "computational algorithms",
+    "definition": "Algoritma komputasi yang digunakan untuk meningkatkan deteksi rintangan, lokalisasi, dan persepsi lingkungan.",
+    "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
+    "term": "computer vision",
+    "definition": "Sistem yang digunakan dalam perangkat pintar seperti kacamata elektronik untuk memberikan umpan balik sensorik secara langsung guna membantu mobilitas.",
+    "jumlah_kemunculan": 10,
+    "sumber_file": [
+      "Topik 2.pdf",
+      "referensi 9.pdf"
+    ]
+  },
+  {
     "term": "Confusion Matrix",
-    "definition": "Matriks yang digunakan untuk mengevaluasi performa model berdasarkan empat komponen yaitu True Positive, True Negative, False Positive, dan False Negative.",
+    "definition": "Matriks yang digunakan untuk mengevaluasi performa model dengan menilai akurasi berdasarkan komponen True Positive, True Negative, False Positive, dan False Negative.",
     "jumlah_kemunculan": 2,
     "sumber_file": [
       "Topik 5.pdf"
@@ -650,15 +625,15 @@
   },
   {
     "term": "context-conditioned classification",
-    "definition": "Metode klasifikasi yang menggunakan masukan konteks tambahan untuk memprediksi suatu tugas tertentu, dengan struktur masukan berupa gabungan konteks dan teks.",
-    "jumlah_kemunculan": 4,
+    "definition": "Pendekatan pemodelan yang menggunakan konteks tambahan sebagai masukan bersama teks untuk melakukan klasifikasi tugas tertentu.",
+    "jumlah_kemunculan": 5,
     "sumber_file": [
       "Topik 4.pdf"
     ]
   },
   {
     "term": "context-conditioned labeling protocol",
-    "definition": "Protokol pelabelan yang digunakan untuk memberikan label pada pasangan konteks-teks berdasarkan gagasan sentimen yang bergantung pada konteks.",
+    "definition": "Sebuah protokol pelabelan yang digunakan untuk memberikan label pada pasangan konteks dan teks, yang menghasilkan gagasan sentimen bergantung konteks (context-dependent).",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 4.pdf"
@@ -666,7 +641,7 @@
   },
   {
     "term": "context-conditioning",
-    "definition": "Pendekatan yang memasukkan konteks ke dalam pemrosesan model agar mampu mengklasifikasikan teks secara lebih akurat dibandingkan pendekatan tanpa konteks.",
+    "definition": "Pendekatan yang memasukkan kondisi konteks ke dalam model untuk meningkatkan efektivitas klasifikasi sentimen pada teks.",
     "jumlah_kemunculan": 3,
     "sumber_file": [
       "Topik 4.pdf"
@@ -674,7 +649,15 @@
   },
   {
     "term": "context-dependent sentiment",
-    "definition": "Gagasan sentimen yang sifatnya bergantung pada konteks tertentu, yang relevan untuk aplikasi seperti pemantauan media sosial.",
+    "definition": "Gagasan sentimen yang sifatnya bergantung pada konteks tertentu, relevan untuk aplikasi seperti pemantauan media sosial terhadap topik tertentu.",
+    "jumlah_kemunculan": 1,
+    "sumber_file": [
+      "Topik 4.pdf"
+    ]
+  },
+  {
+    "term": "context-free approaches",
+    "definition": "Pendekatan pemrosesan teks yang hanya menerima satu masukan teks tanpa memperhitungkan konteks atau topik terkait.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 4.pdf"
@@ -682,7 +665,7 @@
   },
   {
     "term": "context-free models",
-    "definition": "Model yang tidak memerlukan konteks topikal pada saat waktu inferensi atau melakukan analisis tanpa bergantung pada konteks.",
+    "definition": "Model-model yang tidak menggunakan konteks saat melakukan analisis atau inferensi.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 4.pdf"
@@ -690,15 +673,15 @@
   },
   {
     "term": "context-free sentiment analysis",
-    "definition": "Analisis sentimen bebas konteks yang kinerjanya dibandingkan dengan pendekatan berbasis konteks melalui pengujian head-to-head.",
+    "definition": "Analisis sentimen konvensional tanpa pengkondisian konteks, yang kinerjanya dibandingkan dengan pendekatan berbasis konteks.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 4.pdf"
     ]
   },
   {
-    "term": "contextual embeddings",
-    "definition": "Representasi kontekstual yang kuat dari IndoBERT yang digunakan bersama leksikon sentimen untuk memberikan solusi yang lebih kuat dan akurat.",
+    "term": "Contextual embeddings",
+    "definition": "Representasi vektor kontekstual yang kuat dari IndoBERT yang digabungkan dengan leksikon sentimen untuk memberikan solusi analisis yang lebih tangguh dan akurat.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 5.pdf"
@@ -706,7 +689,7 @@
   },
   {
     "term": "Conversion of Text into Data",
-    "definition": "Proses transformasi teks menjadi representasi vektor numerik agar dapat digunakan untuk analisis dan klasifikasi.",
+    "definition": "Proses transformasi teks menjadi representasi vektor numerik yang digunakan untuk analisis dan klasifikasi.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 5.pdf"
@@ -714,7 +697,7 @@
   },
   {
     "term": "Convolutional and Recurrent Neural Network (CRNN)",
-    "definition": "Arsitektur jaringan saraf tiruan yang menggabungkan lapisan konvolusional dan berulang (recurrent) yang digunakan untuk pemrosesan bahasa Inggris dan Arab.",
+    "definition": "Arsitektur jaringan saraf tiruan yang menggabungkan lapisan konvolusional dan berulang, digunakan untuk pemrosesan bahasa Inggris dan Arab.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 3.pdf"
@@ -730,7 +713,7 @@
   },
   {
     "term": "convolutional neural networks",
-    "definition": "Teknik deep learning populer yang telah banyak digunakan dalam pemodelan urutan teks.",
+    "definition": "Teknik deep learning populer yang banyak digunakan untuk pemodelan urutan teks dalam tugas pemrosesan bahasa alami.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 2.pdf"
@@ -738,7 +721,7 @@
   },
   {
     "term": "convolutional neural networks (CNNs)",
-    "definition": "Basis algoritma yang digunakan oleh YOLO untuk melakukan deteksi objek dengan cepat dan akurat secara bersamaan tanpa proses lokalisasi dan klasifikasi yang terpisah.",
+    "definition": "Jaringan saraf tiruan yang mendasari algoritma YOLO dan dikenal karena kecepatan serta akurasinya dalam mendeteksi objek.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -746,7 +729,7 @@
   },
   {
     "term": "ConvT-T",
-    "definition": "Teknologi pengenalan suara yang digunakan dalam sistem pemandu tunanetra.",
+    "definition": "Teknologi pengenalan suara yang digunakan dalam sistem pemandu tunanetra berbasis kecerdasan.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -762,7 +745,7 @@
   },
   {
     "term": "DAE",
-    "definition": "Sebuah autoencoder dengan fungsi pengurangan noise yang dirancang untuk memulihkan data masukan yang mengandung noise.",
+    "definition": "Autoencoder yang berfungsi untuk memulihkan data masukan yang mengandung kebisingan dan mengeliminasi kebisingan tersebut.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 2.pdf"
@@ -777,32 +760,16 @@
     ]
   },
   {
-    "term": "data extraction",
-    "definition": "Proses pengambilan data, yang dalam konteks Twitter mencakup informasi pribadi dan dapat menimbulkan masalah etika penelitian.",
+    "term": "Data extraction",
+    "definition": "Proses pengambilan data, yang dalam konteks teks ini bersumber dari Twitter API dan mencakup informasi pribadi.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 3.pdf"
     ]
   },
   {
-    "term": "Data Preparation",
-    "definition": "Tahapan pengumpulan data yang melibatkan proses penarikan atau pengunduhan data teks dari berbagai platform menggunakan kata kunci yang relevan.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "Topik 5.pdf"
-    ]
-  },
-  {
-    "term": "dataset SST2",
-    "definition": "Dataset yang banyak digunakan dalam pelatihan dan evaluasi tugas analisis sentimen karena berisi data teks yang kaya dan label sentimen yang akurat.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "Topik 2.pdf"
-    ]
-  },
-  {
     "term": "deep contextual embeddings",
-    "definition": "Representasi kata mendalam yang memastikan klasifikasi sentimen lebih akurat dengan menyesuaikan representasi kata secara dinamis berdasarkan teks di sekitarnya.",
+    "definition": "Representasi konteks mendalam yang memastikan klasifikasi sentimen lebih akurat dengan menyesuaikan representasi kata secara dinamis berdasarkan teks di sekitarnya.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 5.pdf"
@@ -810,41 +777,32 @@
   },
   {
     "term": "deep learning",
-    "definition": "Teknologi yang digunakan untuk menggabungkan lokalisasi, pemetaan simultan, dan deteksi objek guna mengoptimalkan akurasi navigasi dan efisiensi energi.",
+    "definition": "Sistem kecerdasan buatan yang digunakan untuk mengoptimalkan keakuratan navigasi dan efisiensi energi.",
     "jumlah_kemunculan": 10,
     "sumber_file": [
       "Topik 2.pdf",
-      "Topik 3.pdf",
       "referensi 9.pdf"
     ]
   },
   {
-    "term": "Deep learning methods",
-    "definition": "Metode pembelajaran mendalam yang digunakan untuk deteksi lajur jalan bagi individu tunanetra.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "referensi 9.pdf"
-    ]
-  },
-  {
-    "term": "deep learning techniques",
-    "definition": "Teknik pembelajaran mendalam yang digunakan untuk meningkatkan akurasi dan efisiensi analisis sentimen.",
+    "term": "deep learning model",
+    "definition": "Model yang dievaluasi kinerjanya pada tugas klasifikasi emosi menggunakan dataset SST2.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 2.pdf"
     ]
   },
   {
-    "term": "Deep-Learning",
-    "definition": "Metode berbasis kecerdasan buatan yang diterapkan pada perangkat bantu untuk meningkatkan mobilitas penyandang tunanetra.",
+    "term": "deep learning techniques",
+    "definition": "Teknik pembelajaran mendalam yang dimanfaatkan untuk meningkatkan keakuratan dan efisiensi analisis sentimen.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
-      "referensi 9.pdf"
+      "Topik 2.pdf"
     ]
   },
   {
     "term": "dependency analysis trees",
-    "definition": "Struktur pohon analisis dependensi yang dapat memperkaya data urutan asli dengan memasukkan pengetahuan khusus tugas.",
+    "definition": "Struktur data pohon yang digunakan untuk augmentasi data sekuensial dengan memasukkan pengetahuan spesifik tugas melalui analisis ketergantungan.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 2.pdf"
@@ -852,7 +810,7 @@
   },
   {
     "term": "depth estimation",
-    "definition": "Metode estimasi jarak atau kedalaman untuk membantu memahami ruang di sekitar pengguna.",
+    "definition": "Teknologi estimasi kedalaman yang dipelajari sebagai bagian dari evolusi alat bantu teknologi.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -860,7 +818,7 @@
   },
   {
     "term": "Dijkstra’s algorithm",
-    "definition": "Algoritma yang digunakan dalam purwarupa berbasis suara untuk keperluan lokalisasi dan navigasi.",
+    "definition": "Algoritma yang digunakan dalam purwarupa berbasis suara untuk keperluan lokalisasi.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -868,7 +826,7 @@
   },
   {
     "term": "Discriminator",
-    "definition": "Komponen berbasis klasifikasi biner yang dilatih untuk menilai kalimat-kalimat yang dihasilkan oleh generator.",
+    "definition": "Komponen berbasis klasifikasi biner yang dilatih untuk menilai kalimat yang dihasilkan oleh generator.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 2.pdf"
@@ -876,15 +834,23 @@
   },
   {
     "term": "DistilBERT",
-    "definition": "Model penyematan kata (word embedding model) yang dipilih untuk klasifikasi sentimen teks guna mengevaluasi kinerjanya dibandingkan model lain.",
-    "jumlah_kemunculan": 6,
+    "definition": "Model penyematan kata (word embedding) yang dipilih untuk klasifikasi sentimen teks dan dievaluasi kinerjanya dibandingkan model lain.",
+    "jumlah_kemunculan": 5,
+    "sumber_file": [
+      "Topik 2.pdf"
+    ]
+  },
+  {
+    "term": "DistilBERT model",
+    "definition": "Model yang ditingkatkan melalui pembaruan bobot parameter BERT (fine-tuning) untuk meningkatkan skor pada tugas klasifikasi kalimat.",
+    "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 2.pdf"
     ]
   },
   {
     "term": "downstream task",
-    "definition": "Tugas spesifik, seperti klasifikasi kalimat, yang ditingkatkan kinerjanya menggunakan model yang telah melalui fine-tuning.",
+    "definition": "Tugas hilir yang merujuk pada tugas klasifikasi kalimat tempat model DistilBERT meningkatkan skornya.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 2.pdf"
@@ -892,7 +858,7 @@
   },
   {
     "term": "Dynamic learning rate",
-    "definition": "Metode penyesuaian tingkat pembelajaran di mana tingkat pembelajaran dikurangi ketika nilai AUC pada set pengujian tidak menunjukkan peningkatan dari epoch sebelumnya.",
+    "definition": "Tingkat pembelajaran dinamis yang dikurangi (sebesar 1/5 dari nilai saat ini) jika nilai AUC pada set pengujian tidak meningkat dari epoch sebelumnya.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 2.pdf"
@@ -900,7 +866,7 @@
   },
   {
     "term": "early stop",
-    "definition": "Prosedur penghentian pelatihan secara dini ketika performa model berdasarkan AUC pada set pengujian tidak mengalami peningkatan selama 10 epoch.",
+    "definition": "Mekanisme penghentian pelatihan ketika nilai AUC dari set pengujian pada 10 epoch berturut-turut tidak menunjukkan peningkatan.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 2.pdf"
@@ -908,7 +874,7 @@
   },
   {
     "term": "early stopping",
-    "definition": "Teknik penghentian pelatihan lebih awal dengan tingkat kesabaran tertentu untuk mencegah overfitting berdasarkan metrik evaluasi.",
+    "definition": "Teknik penghentian pelatihan lebih awal berdasarkan nilai metrik tertentu untuk mencegah overfitting.",
     "jumlah_kemunculan": 2,
     "sumber_file": [
       "Topik 4.pdf"
@@ -916,7 +882,7 @@
   },
   {
     "term": "edge computing",
-    "definition": "Paradigma komputasi yang memproses data di dekat sumbernya untuk mendukung integrasi teknologi dalam berbagai lingkungan.",
+    "definition": "Paradigma komputasi yang memproses data di dekat sumbernya untuk mendukung sistem navigasi dan teknologi baru.",
     "jumlah_kemunculan": 3,
     "sumber_file": [
       "referensi 9.pdf"
@@ -924,23 +890,15 @@
   },
   {
     "term": "ELECTRA",
-    "definition": "Model turunan yang dikembangkan berdasarkan BERT melalui inovasi pada tugas pelatihan awal atau parameter.",
+    "definition": "Salah satu model hasil perbaikan atau perluasan yang didasarkan pada model BERT.",
     "jumlah_kemunculan": 3,
     "sumber_file": [
       "Topik 2.pdf"
     ]
   },
   {
-    "term": "Electronic Travel Aids",
-    "definition": "Alat bantu perjalanan elektronik yang dapat dikenakan (wearable) untuk menghindari rintangan bagi individu tunanetra dan gangguan penglihatan.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "referensi 9.pdf"
-    ]
-  },
-  {
     "term": "electronic travel aids (ETAs)",
-    "definition": "Alat bantu perjalanan elektronik yang digunakan untuk membantu mobilitas penyandang tunanetra.",
+    "definition": "Alat bantu perjalanan elektronik yang digunakan untuk membantu mobilitas tunanetra dengan memanfaatkan berbagai teknologi sensor.",
     "jumlah_kemunculan": 2,
     "sumber_file": [
       "referensi 9.pdf"
@@ -948,7 +906,7 @@
   },
   {
     "term": "embedding techniques",
-    "definition": "Teknik yang digunakan untuk melakukan tokenisasi atau mengubah setiap token menjadi representasi vektor.",
+    "definition": "Teknik yang digunakan untuk mengubah token menjadi representasi vektor.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 5.pdf"
@@ -957,14 +915,30 @@
   {
     "term": "EMF detector",
     "definition": "Detektor medan elektromagnetik yang digunakan pada tongkat pintar untuk membantu tunanetra.",
-    "jumlah_kemunculan": 2,
+    "jumlah_kemunculan": 1,
+    "sumber_file": [
+      "referensi 9.pdf"
+    ]
+  },
+  {
+    "term": "energy consumption integral equation",
+    "definition": "Persamaan integral konsumsi energi yang digunakan untuk mengoptimalkan efisiensi navigasi pada robot anjing pemandu.",
+    "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
     "term": "Enhanced YOLOv8",
-    "definition": "Model deteksi objek yang ditingkatkan menggunakan OpenCV untuk mendeteksi objek dan mengukur jarak secara presisi.",
+    "definition": "Model YOLOv8 yang ditingkatkan dan digunakan bersama OpenCV untuk tugas deteksi objek.",
+    "jumlah_kemunculan": 1,
+    "sumber_file": [
+      "referensi 9.pdf"
+    ]
+  },
+  {
+    "term": "Enhanced Yolov8 with OpenCV",
+    "definition": "Metode YOLOv8 yang ditingkatkan menggunakan OpenCV untuk pendeteksian objek dan estimasi jarak yang ramah bagi tunanetra.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -972,15 +946,15 @@
   },
   {
     "term": "Epoch",
-    "definition": "Jumlah siklus iterasi pelatihan yang ditetapkan sebanyak 16 kali untuk setiap model.",
+    "definition": "Putaran atau ronde dalam proses pelatihan di mana skrip dijalankan untuk menemukan nilai ambang batas.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
-      "Topik 5.pdf"
+      "Topik 2.pdf"
     ]
   },
   {
     "term": "Epochs",
-    "definition": "Satuan siklus pelatihan dalam model yang diamati untuk melihat kestabilan training loss dan test loss.",
+    "definition": "Iterasi dalam pelatihan model di mana nilai kerugian pelatihan, kerugian pengujian, dan nilai AUC diamati untuk melihat peningkatan kinerja model.",
     "jumlah_kemunculan": 2,
     "sumber_file": [
       "Topik 2.pdf",
@@ -989,7 +963,7 @@
   },
   {
     "term": "ERNIE",
-    "definition": "Model yang memperluas strategi masking kata penuh bahasa Mandarin untuk mencakup segmentasi kata, frasa, dan entitas bernama.",
+    "definition": "Model yang memperluas strategi peliputan kata penuh bahasa Mandarin untuk mencakup segmentasi kata, frasa, dan entitas bernama.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 2.pdf"
@@ -997,7 +971,7 @@
   },
   {
     "term": "estimation algorithms",
-    "definition": "Algoritma estimasi yang digunakan pada sistem portabel yang kompleksitasnya menjadi salah satu tantangan tersendiri.",
+    "definition": "Algoritma estimasi yang kompleks pada sistem portabel yang menjadi salah satu tantangan terkait keterbatasan daya.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -1005,15 +979,15 @@
   },
   {
     "term": "EyeCane",
-    "definition": "Perangkat yang dirancang untuk memberikan umpan balik taktil dan membantu pengguna mendeteksi rintangan.",
-    "jumlah_kemunculan": 3,
+    "definition": "Sebuah perangkat tongkat pintar yang dirancang untuk membantu penyandang tunanetra bergerak di lingkungannya menggunakan pemrosesan citra dan Internet of Things.",
+    "jumlah_kemunculan": 2,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
     "term": "F1 macro",
-    "definition": "Metrik evaluasi yang digunakan untuk mengukur performa model klasifikasi secara keseluruhan dengan menghitung rata-rata skor F1 dari setiap kelas.",
+    "definition": "Metrik evaluasi yang digunakan untuk mengukur performa model klasifikasi secara keseluruhan di berbagai topik.",
     "jumlah_kemunculan": 5,
     "sumber_file": [
       "Topik 4.pdf"
@@ -1021,8 +995,8 @@
   },
   {
     "term": "f1 score",
-    "definition": "Metrik evaluasi yang dihitung menggunakan set uji berdasarkan ambang batas tertentu untuk memaksimalkan kinerjanya.",
-    "jumlah_kemunculan": 5,
+    "definition": "Metrik yang dihitung menggunakan set uji berdasarkan ambang batas tertentu untuk dipilih nilai tertinggi yang dihasilkan.",
+    "jumlah_kemunculan": 4,
     "sumber_file": [
       "Topik 2.pdf",
       "Topik 3.pdf",
@@ -1030,8 +1004,16 @@
     ]
   },
   {
+    "term": "F1 Scores",
+    "definition": "Metrik evaluasi yang digunakan untuk mengukur performa model, di mana model dasar menghasilkan skor di bawah 0.211 pada kelas positif.",
+    "jumlah_kemunculan": 1,
+    "sumber_file": [
+      "Topik 4.pdf"
+    ]
+  },
+  {
     "term": "F1 Weighted",
-    "definition": "Skor F1 rata-rata yang dibobotkan berdasarkan jumlah sampel aktual pada setiap kelas.",
+    "definition": "Rata-rata terbobot dari skor F1 untuk setiap kelas berdasarkan jumlah sampel sebenarnya di setiap kelas.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 4.pdf"
@@ -1039,7 +1021,7 @@
   },
   {
     "term": "F1 Wtd.",
-    "definition": "Metrik evaluasi F1 tertimbang (weighted F1) yang digunakan untuk mengukur kinerja klasifikasi model dengan memperhitungkan proporsi kelas.",
+    "definition": "Matriks evaluasi kinerja model berupa skor F1 tertimbang berdasarkan jumlah sampel pada setiap kelas.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 4.pdf"
@@ -1047,26 +1029,10 @@
   },
   {
     "term": "F1-score",
-    "definition": "Ukuran evaluasi standar yang formulasinya dihitung berdasarkan nilai presisi dan recall.",
+    "definition": "Ukuran evaluasi standar yang digunakan untuk mengukur kinerja model berdasarkan presisi dan recall.",
     "jumlah_kemunculan": 3,
     "sumber_file": [
       "Topik 3.pdf",
-      "Topik 5.pdf"
-    ]
-  },
-  {
-    "term": "False Negative (FN)",
-    "definition": "Komponen evaluasi yang menunjukkan data positif salah diklasifikasikan sebagai negatif.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "Topik 5.pdf"
-    ]
-  },
-  {
-    "term": "False Positive (FP)",
-    "definition": "Komponen evaluasi yang menunjukkan data negatif salah diklasifikasikan sebagai positif.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
       "Topik 5.pdf"
     ]
   },
@@ -1081,7 +1047,7 @@
   },
   {
     "term": "Feed-Forward Neural Networks",
-    "definition": "Jaringan saraf yang menghasilkan representasi token kompleks setelah tahap self-attention untuk menangani informasi tekstual non-linear.",
+    "definition": "Lapisan jaringan saraf yang menghasilkan representasi token kompleks setelah tahap self-attention untuk menangani informasi tekstual nonlinier.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 5.pdf"
@@ -1089,7 +1055,7 @@
   },
   {
     "term": "feedback",
-    "definition": "Mekanisme sensorik yang muncul pada tahun-tahun berikutnya untuk meningkatkan interaksi pengguna.",
+    "definition": "Mekanisme umpan balik yang digunakan untuk meningkatkan interaksi pengguna dan sistem.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -1097,7 +1063,7 @@
   },
   {
     "term": "feedback mechanisms",
-    "definition": "Mekanisme umpan balik yang digunakan dalam sistem navigasi untuk memberikan respons kepada pengguna secara real-time.",
+    "definition": "Mekanisme umpan balik yang digunakan dalam sistem navigasi untuk memberikan informasi real-time kepada pengguna.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -1105,16 +1071,24 @@
   },
   {
     "term": "feedforward network",
-    "definition": "Jaringan saraf tiruan yang terdapat setelah lapisan encoder pada model BERT dengan ukuran lapisan tersembunyi sebesar 768 dan 1024.",
+    "definition": "Jaringan saraf tiruan yang terdapat pada model BERT setelah lapisan encoder dengan ukuran lapisan tersembunyi tertentu.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 3.pdf"
     ]
   },
   {
+    "term": "filtering",
+    "definition": "Teknik penyaringan karakter atau kata yang tidak diperlukan dalam teks.",
+    "jumlah_kemunculan": 1,
+    "sumber_file": [
+      "Topik 5.pdf"
+    ]
+  },
+  {
     "term": "fine-grained sentiment",
-    "definition": "Kategori klasifikasi sentimen dengan tingkat granularitas yang lebih tinggi, mencakup sangat positif, positif, netral, negatif, dan sangat negatif.",
-    "jumlah_kemunculan": 2,
+    "definition": "Analisis sentimen dengan tingkat granularitas yang lebih tinggi untuk mengidentifikasi spektrum sentimen yang lebih luas.",
+    "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 5.pdf"
     ]
@@ -1128,32 +1102,32 @@
     ]
   },
   {
-    "term": "fine-grained sentiment categories",
-    "definition": "Kategori sentimen terperinci yang memiliki distribusi sampel data tertentu dalam dataset yang digunakan.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "Topik 5.pdf"
-    ]
-  },
-  {
     "term": "fine-grained sentiment classification",
-    "definition": "Klasifikasi sentimen secara rinci yang mengelompokkan teks ke dalam berbagai tingkat sentimen, yang kinerjanya sangat diuntungkan oleh integrasi leksikon sentimen.",
+    "definition": "Klasifikasi sentimen yang dilakukan secara lebih mendalam dan rinci menggunakan model dasar yang telah disesuaikan.",
+    "jumlah_kemunculan": 2,
+    "sumber_file": [
+      "Topik 5.pdf"
+    ]
+  },
+  {
+    "term": "Fine-Grained Sentiment Label",
+    "definition": "Kategori label sentimen yang lebih terperinci, yang terdiri dari tingkatan sangat positif, positif, netral, negatif, dan sangat negatif.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 5.pdf"
     ]
   },
   {
-    "term": "Fine-grained sentiment labeling",
-    "definition": "Proses pelabelan sentimen yang mengkategorikan data teks ke dalam lima kelas, yaitu sangat positif, positif, netral, negatif, dan sangat negatif.",
-    "jumlah_kemunculan": 4,
+    "term": "fine-grained sentiment labeling",
+    "definition": "Proses pelabelan sentimen secara rinci yang memanfaatkan Sentiment Lexicon untuk mengkategorikan data teks ke dalam lima kelas: sangat positif, positif, netral, negatif, dan sangat negatif.",
+    "jumlah_kemunculan": 3,
     "sumber_file": [
       "Topik 5.pdf"
     ]
   },
   {
     "term": "fine-tune",
-    "definition": "Proses penyesuaian model pra-pelatihan yang dilakukan karena tugas tersebut merupakan tugas downstream.",
+    "definition": "Proses penyesuaian model pra-pelatihan yang dilakukan karena pelatihan didasarkan pada korpus pra-pelatihan Wikipedia untuk tugas hilir.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 2.pdf"
@@ -1161,23 +1135,15 @@
   },
   {
     "term": "Fine-tune threshold",
-    "definition": "Proses evaluasi kinerja model dengan menyesuaikan ambang batas yang berbeda (dari 0.01 hingga 0.99) untuk memilih nilai yang menghasilkan skor F1 tertinggi.",
+    "definition": "Proses evaluasi kinerja model dengan menyesuaikan ambang batas yang berbeda dari 0.01 hingga 0.99 untuk memilih nilai yang menghasilkan skor F1 tertinggi.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 2.pdf"
     ]
   },
   {
-    "term": "fine-tuned",
-    "definition": "Proses penyesuaian model BERT pra-latih menggunakan data yang disediakan oleh SemEval-2017 untuk tugas tertentu.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "Topik 3.pdf"
-    ]
-  },
-  {
     "term": "Fine-Tuned IndoBERT Model",
-    "definition": "Model IndoBERT yang dioptimalkan parameternya menggunakan data pelatihan spesifik tugas untuk meningkatkan kemampuan menangkap pola linguistik kompleks serta akurasi, presisi, dan recall.",
+    "definition": "Model yang mengoptimalkan parameternya menggunakan data pelatihan khusus tugas untuk meningkatkan kemampuan menangkap pola linguistik yang kompleks serta akurasi, presisi, dan recall.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 5.pdf"
@@ -1186,7 +1152,7 @@
   {
     "term": "Fine-tuning",
     "definition": "Proses penyesuaian lanjutan pada model yang memberikan peningkatan kinerja yang signifikan dalam tugas analisis sentimen.",
-    "jumlah_kemunculan": 11,
+    "jumlah_kemunculan": 10,
     "sumber_file": [
       "Topik 2.pdf",
       "Topik 3.pdf",
@@ -1194,8 +1160,16 @@
     ]
   },
   {
+    "term": "Fine-tuning IndoBERT",
+    "definition": "Proses melatih ulang model IndoBERT pada data sentimen khusus domain untuk mengoptimalkannya dalam klasifikasi yang lebih baik.",
+    "jumlah_kemunculan": 1,
+    "sumber_file": [
+      "Topik 5.pdf"
+    ]
+  },
+  {
     "term": "Fine-tuning mechanism",
-    "definition": "Mekanisme penyesuaian ulang yang melibatkan pra-pemrosesan korpus analisis sentimen pada direktori tertentu.",
+    "definition": "Mekanisme penyesuaian lanjutan yang mencakup tahap prapemrosesan korpus analisis sentimen pada direktori tertentu.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 2.pdf"
@@ -1203,7 +1177,7 @@
   },
   {
     "term": "Force feedback",
-    "definition": "Umpan balik gaya yang digunakan pada perangkat haptic portabel untuk membantu navigasi dalam ruangan.",
+    "definition": "Umpan balik gaya yang digunakan pada perangkat portabel haptik untuk navigasi dalam ruangan yang dipandu oleh gaya.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -1211,23 +1185,23 @@
   },
   {
     "term": "Fuzzy logic",
-    "definition": "Metode pengambilan keputusan yang menangani ketidakpastian dalam sistem navigasi yang dapat dikenakan.",
+    "definition": "Metode pengambilan keputusan berbasis logika samar yang diterapkan pada sistem dukungan navigasi sandang.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
-    "term": "Gait Analysis",
-    "definition": "Bidang kajian yang mencakup sejarah, parameter, pendekatan, estimasi pose, dan pekerjaan masa depan terkait analisis gaya berjalan.",
+    "term": "Generative AI",
+    "definition": "Teknologi kecerdasan buatan yang mampu menghasilkan konten atau teks baru, seperti yang ditunjukkan pada contoh hasil terjemahan.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
-      "referensi 9.pdf"
+      "Topik 5.pdf"
     ]
   },
   {
     "term": "Generator",
-    "definition": "Komponen dalam ELECTRA yang menggunakan model MLM kecil untuk membuat prediksi tentang kalimat yang mengandung [MASK].",
+    "definition": "Komponen dalam ELECTRA yang menggunakan model MLM kecil untuk membuat prediksi tentang kalimat.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 2.pdf"
@@ -1235,7 +1209,7 @@
   },
   {
     "term": "GloVe",
-    "definition": "Model vektor kata tradisional yang diimpor secara bergiliran untuk menunjukkan cara memuat model pra-latih dan menerapkannya pada tugas analisis sentimen.",
+    "definition": "Model vektor kata tradisional yang diimpor secara bergiliran dalam eksperimen untuk analisis sentimen.",
     "jumlah_kemunculan": 4,
     "sumber_file": [
       "Topik 2.pdf",
@@ -1244,7 +1218,7 @@
   },
   {
     "term": "GNSS",
-    "definition": "Sistem satelit navigasi global yang digunakan bersama koreksi RTCM dalam aplikasi navigasi.",
+    "definition": "Sistem satelit navigasi global yang digunakan bersama koreksi RTCM.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -1252,23 +1226,23 @@
   },
   {
     "term": "GPS",
-    "definition": "Sistem penentuan posisi global yang digunakan untuk navigasi dan pelacakan lokasi.",
+    "definition": "Sensor presisi tinggi yang diintegrasikan untuk mendukung navigasi dan mobilitas.",
     "jumlah_kemunculan": 3,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
-    "term": "GPS presisi tinggi",
-    "definition": "Sensor yang diintegrasikan untuk membantu navigasi dan memberikan kemudahan mobilitas.",
+    "term": "graph deep learning",
+    "definition": "Bidang penelitian di persimpangan antara pembelajaran mendalam pada grafik dan pemrosesan bahasa alami yang mempengaruhi berbagai tugas NLP.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
-      "referensi 9.pdf"
+      "Topik 2.pdf"
     ]
   },
   {
     "term": "graph neural networks (GNN)",
-    "definition": "Teknik pembelajaran mendalam yang dikembangkan untuk mengatasi ketidakmampuan metode pembelajaran mendalam konvensional dalam memproses data berstruktur graf.",
+    "definition": "Teknik pembelajaran mendalam yang dikembangkan khusus untuk memproses data berstruktur grafik karena metode deep learning konvensional tidak dapat langsung diterapkan pada data tersebut.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 2.pdf"
@@ -1276,7 +1250,7 @@
   },
   {
     "term": "GSM",
-    "definition": "Teknologi komunikasi seluler yang digunakan untuk mengirimkan pemberitahuan pada sistem deteksi hambatan.",
+    "definition": "Teknologi komunikasi seluler yang digunakan untuk mengirimkan pemberitahuan.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -1284,63 +1258,63 @@
   },
   {
     "term": "guidance algorithms",
-    "definition": "Algoritom panduan yang mengeksplorasi penggunaan algoritma lokalisasi dengan peningkatan keakuratan dan efisiensi.",
+    "definition": "Algoritma pemanduan yang mengeksplorasi penggunaan algoritma lokalisasi dengan peningkatan pada keakuratan dan efisiensi.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
-    "term": "guide dog robot",
-    "definition": "Robot penuntun yang menggunakan peta rute kolaboratif dan navigasi berbasis konsumsi energi optimum.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "referensi 9.pdf"
-    ]
-  },
-  {
-    "term": "Guide Dog Robot (GDR)",
-    "definition": "Robot anjing pemandu berkecepatan rendah yang dirancang untuk perencanaan rute kolaboratif dan efisiensi navigasi.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "referensi 9.pdf"
-    ]
-  },
-  {
-    "term": "Haptic feedback",
-    "definition": "Umpan balik sentuhan atau tactile feedback yang digunakan pada perangkat untuk penyandang tunanetra.",
-    "jumlah_kemunculan": 3,
-    "sumber_file": [
-      "referensi 9.pdf"
-    ]
-  },
-  {
-    "term": "Haptic Feedback Systems",
-    "definition": "Sistem umpan balik haptik yang berkontribusi dalam meningkatkan kemampuan navigasi bagi individu tunanetra.",
+    "term": "Guide Dog Robot",
+    "definition": "Robot anjing pemandu berkecepatan rendah yang dirancang untuk skenario perencanaan rute kolaboratif.",
     "jumlah_kemunculan": 2,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
-    "term": "haptic systems",
-    "definition": "Sistem haptik yang merupakan salah satu teknologi yang diinvestigasi untuk mengetahui kontribusinya dalam bidang terkait.",
-    "jumlah_kemunculan": 7,
+    "term": "Haptic feedback",
+    "definition": "Umpan balik sentuhan atau getaran yang digunakan untuk menyampaikan informasi kepada pengguna, khususnya para penyandang tunanetra.",
+    "jumlah_kemunculan": 3,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
-    "term": "Haptic-enhanced detection",
-    "definition": "Sistem deteksi yang ditingkatkan dengan umpan balik haptik untuk kesadaran rintangan yang lebih presisi.",
+    "term": "haptic feedback systems",
+    "definition": "Sistem umpan balik haptik yang berkontribusi dalam meningkatkan kemampuan navigasi individu tunanetra.",
+    "jumlah_kemunculan": 2,
+    "sumber_file": [
+      "referensi 9.pdf"
+    ]
+  },
+  {
+    "term": "haptic instructions",
+    "definition": "Instruksi berbasis sentuhan/haptic yang dihasilkan dari pemosisian GPS.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
+    "term": "Haptic Navigation Devices",
+    "definition": "Perangkat navigasi genggam berbasis haptik yang digunakan untuk membantu proses berjalan.",
+    "jumlah_kemunculan": 1,
+    "sumber_file": [
+      "referensi 9.pdf"
+    ]
+  },
+  {
+    "term": "haptic systems",
+    "definition": "Sistem yang memberikan informasi taktil melalui perangkat yang dapat dikenakan (wearables) atau aktuator untuk meningkatkan kesadaran spasial.",
+    "jumlah_kemunculan": 8,
+    "sumber_file": [
+      "referensi 9.pdf"
+    ]
+  },
+  {
     "term": "Heuristic Rules",
-    "definition": "Aturan yang digunakan untuk menggabungkan nilai-nilai sentimen dalam proses pelabelan data.",
+    "definition": "Aturan yang digunakan untuk menggabungkan nilai sentimen dalam pelabelan data.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 5.pdf"
@@ -1348,55 +1322,63 @@
   },
   {
     "term": "heuristic thresholds",
-    "definition": "Ambang batas heuristik yang digunakan dalam algoritma untuk mengubah teks tidak terstruktur menjadi data berlabel yang konsisten untuk pelatihan model.",
-    "jumlah_kemunculan": 1,
+    "definition": "Sekumpulan ambang batas yang digunakan untuk memetakan skor kontinu ke dalam kategori sentimen diskrit yang berbutir halus.",
+    "jumlah_kemunculan": 2,
     "sumber_file": [
       "Topik 5.pdf"
     ]
   },
   {
     "term": "high-precision GPS",
-    "definition": "Sistem penentuan posisi global berpresisi tinggi yang digunakan dalam aplikasi navigasi.",
+    "definition": "Teknologi penentuan posisi global berpresisi tinggi yang diterapkan pada aplikasi navigasi.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
-    "term": "human navigation for visually impaired people",
-    "definition": "Bidang teknologi navigasi yang dikembangkan untuk meningkatkan mobilitas dan otonomi bagi penyandang tunanetra.",
+    "term": "High-res cameras",
+    "definition": "Kamera resolusi tinggi yang digunakan dalam sistem deteksi objek wearable.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
-    "term": "humidity sensor",
-    "definition": "Sensor yang ditempatkan di bagian tengah tongkat untuk mendeteksi air dan genangan air, yang sangat berguna pada musim hujan.",
+    "term": "human navigation",
+    "definition": "Proses navigasi manusia yang pada konteks teks ini berfokus pada pengembangan teknologi untuk membantu tunanetra.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
-    "term": "hyperparameter",
-    "definition": "Pengaturan parameter yang digunakan dalam proses fine-tuning model seperti ukuran batch, laju pembelajaran, dan jumlah epoch.",
+    "term": "human–machine interface",
+    "definition": "Antarmuka antara manusia dan mesin yang menjadi bagian dari sistem navigasi.",
+    "jumlah_kemunculan": 1,
+    "sumber_file": [
+      "referensi 9.pdf"
+    ]
+  },
+  {
+    "term": "Hyperparameter",
+    "definition": "Pengaturan parameter yang digunakan dalam proses fine-tuning model seperti learning rate, batch size, dan jumlah epoch.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 5.pdf"
     ]
   },
   {
-    "term": "hyperparameters",
-    "definition": "Parameter konfigurasi yang digunakan secara seragam pada setiap model selama proses fine-tuning untuk memastikan keadilan evaluasi.",
+    "term": "IEEE Explore",
+    "definition": "Basis data literatur ilmiah yang artikel-artikelnya juga terindeks di dalam Web of Science.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
-      "Topik 5.pdf"
+      "referensi 9.pdf"
     ]
   },
   {
-    "term": "Image Processing",
-    "definition": "Teknik pengolahan citra yang digabungkan dengan kamera dan sensor ultrasonik untuk deteksi rintangan pada smart cane.",
+    "term": "Image processing",
+    "definition": "Teknologi pengolahan citra yang digunakan bersama kamera dan sensor ultrasonik pada tongkat pintar untuk mendeteksi rintangan.",
     "jumlah_kemunculan": 3,
     "sumber_file": [
       "referensi 9.pdf"
@@ -1405,14 +1387,14 @@
   {
     "term": "IndoBERT",
     "definition": "Model Bidirectional Encoder Representations from Transformers versi bahasa Indonesia yang digunakan sebagai dasar dalam pendekatan analisis sentimen.",
-    "jumlah_kemunculan": 22,
+    "jumlah_kemunculan": 21,
     "sumber_file": [
       "Topik 5.pdf"
     ]
   },
   {
     "term": "IndoBERT Base",
-    "definition": "Model bahasa berbasis IndoBERT yang digunakan sebagai pengklasifikasi sentimen berdasarkan ulasan teks tunggal.",
+    "definition": "Model dasar IndoBERT yang telah disetel halus (fine-tuned) pada dataset ulasan untuk tugas klasifikasi sentimen.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 4.pdf"
@@ -1420,7 +1402,7 @@
   },
   {
     "term": "IndoBERT Large",
-    "definition": "Model dasar berukuran 335 juta parameter yang digunakan untuk membangun IndoBERT-Sentiment.",
+    "definition": "Model dasar yang memiliki 335 juta parameter dan digunakan untuk membangun model IndoBERT-Sentiment.",
     "jumlah_kemunculan": 2,
     "sumber_file": [
       "Topik 4.pdf"
@@ -1428,7 +1410,7 @@
   },
   {
     "term": "IndoBERT-based classification",
-    "definition": "Metode klasifikasi yang memanfaatkan kemampuan model IndoBERT untuk memahami sentimen dalam berbagai lingkungan digital.",
+    "definition": "Metode klasifikasi yang memanfaatkan kemampuan model IndoBERT untuk memahami dan mengklasifikasikan sentimen dalam berbagai lingkungan digital.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 5.pdf"
@@ -1436,7 +1418,7 @@
   },
   {
     "term": "IndoBERT-Relevancy",
-    "definition": "Sebuah model atau protokol pelatihan berbasis IndoBERT yang digunakan sebagai acuan dalam proses pelatihan model sentimen.",
+    "definition": "Sebuah protokol pelatihan yang digunakan sebagai acuan atau dasar dalam proses pelatihan model terkait.",
     "jumlah_kemunculan": 2,
     "sumber_file": [
       "Topik 4.pdf"
@@ -1444,7 +1426,7 @@
   },
   {
     "term": "IndoBERT-Sentiment",
-    "definition": "Sebuah pengklasifikasi sentimen yang dikondisikan oleh konteks yang menerima konteks topikal dan teks sebagai masukan untuk menghasilkan prediksi sentimen yang didasarkan pada topik yang sedang dibahas.",
+    "definition": "Pengklasifikasi sentimen berbasis konteks yang menerima masukan berupa konteks topikal dan teks untuk menghasilkan prediksi sentimen yang didasarkan pada topik yang sedang dibahas.",
     "jumlah_kemunculan": 6,
     "sumber_file": [
       "Topik 4.pdf"
@@ -1452,7 +1434,7 @@
   },
   {
     "term": "IndoBERT-Sentiment-SmSA",
-    "definition": "Model pengklasifikasi sentimen bahasa Indonesia dari keluarga IndoBERT varian Base.",
+    "definition": "Model pengklasifikasi sentimen dari keluarga IndoBERT varian Base dengan 110 juta parameter yang disetel halus pada dataset SmSA.",
     "jumlah_kemunculan": 2,
     "sumber_file": [
       "Topik 4.pdf"
@@ -1460,7 +1442,7 @@
   },
   {
     "term": "IndoBERT-SmSA",
-    "definition": "Model bahasa pembanding berbasis BERT yang dilatih untuk tugas analisis sentimen.",
+    "definition": "Model bahasa berbasis BERT general-purpose yang digunakan sebagai pembanding dalam evaluasi kinerja.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 4.pdf"
@@ -1468,7 +1450,7 @@
   },
   {
     "term": "Indonesian Bidirectional Encoder Representations from Transformers (IndoBERT)",
-    "definition": "Model berbasis Transformer yang dioptimalkan untuk bahasa Indonesia dan terbukti mampu mencapai tingkat akurasi tertinggi dalam analisis opini publik.",
+    "definition": "Model bahasa berbasis BERT yang dioptimalkan untuk bahasa Indonesia dan terbukti mampu mencapai tingkat akurasi tertinggi dalam analisis sentimen opini publik terhadap ChatGPT.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 5.pdf"
@@ -1476,7 +1458,7 @@
   },
   {
     "term": "Indonesian sentiment lexicon",
-    "definition": "Sebuah kamus yang berisi kata-kata di mana setiap kata diberi skor polaritas tertentu untuk menentukan sentimennya.",
+    "definition": "Kamus sentimen pradefinisi dalam bahasa Indonesia di mana setiap kata diberi skor polaritas tertentu.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 5.pdf"
@@ -1484,7 +1466,7 @@
   },
   {
     "term": "IndoNLU",
-    "definition": "Benchmark yang menetapkan dataset standar dan baseline untuk berbagai tugas pemrosesan bahasa alami (NLP) termasuk klasifikasi sentimen di Indonesia.",
+    "definition": "Benchmark yang menetapkan dataset standar dan baseline untuk berbagai tugas pemrosesan bahasa alami (NLP) termasuk klasifikasi sentimen dalam bahasa Indonesia.",
     "jumlah_kemunculan": 2,
     "sumber_file": [
       "Topik 4.pdf"
@@ -1492,31 +1474,31 @@
   },
   {
     "term": "indoor algorithm",
-    "definition": "Algoritma dalam ruangan yang berfungsi untuk menghindari rintangan dan memprediksi lintasan dengan akurasi tinggi dengan berfokus pada karakteristik gerakan unik penyandang tunanetra.",
+    "definition": "Sebuah algoritma ruangan yang dirancang untuk menghindari rintangan dan memprediksi lintasan dengan akurasi tinggi dengan berfokus pada karakteristik gerak unik tunanetra.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
-    "term": "Inertial Sensors",
-    "definition": "Sensor inersia yang digunakan dalam sistem bantuan navigasi menggunakan suara tersapulisiasi bersama GPS dan kamera.",
+    "term": "Indoor Navigation for the Blind",
+    "definition": "Sistem navigasi indoor yang dilengkapi dengan algoritma penghindaran rintangan dan model prediksi lintasan spatiotemporal.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
-    "term": "informed consent",
-    "definition": "Persetujuan dari pengguna yang sebaiknya diambil sebelum pengumpulan data, meskipun sering kali tidak memungkinkan pada dataset yang sangat besar.",
+    "term": "Inertial sensors",
+    "definition": "Sensor inersia yang digunakan dalam sistem navigasi berbasis suara spasial bersama GPS dan kamera.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
-      "Topik 3.pdf"
+      "referensi 9.pdf"
     ]
   },
   {
     "term": "Intelligent Blind Guidance System (IBGS)",
-    "definition": "Sistem pemandu pintar untuk tunanetra yang memanfaatkan teknologi WiFi, basis data awan, dan pengenalan suara.",
+    "definition": "Sistem pemandu pintar untuk tunanetra yang menggunakan teknologi WiFi, basis data cloud, dan pengenalan suara (ConvT-T) tanpa bergantung pada telepon pintar.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -1524,7 +1506,7 @@
   },
   {
     "term": "intelligent navigation systems",
-    "definition": "Sistem navigasi cerdas yang menjadi fokus penekanan dalam penelitian yang terus berkembang.",
+    "definition": "Sistem navigasi cerdas yang menjadi fokus utama dalam penelitian terkini untuk membantu mobilitas.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -1532,7 +1514,7 @@
   },
   {
     "term": "Internet of Things",
-    "definition": "Teknologi yang digunakan pada perangkat EyeCane untuk mendukung mobilitas penyandang tunanetra.",
+    "definition": "Teknologi yang digunakan pada perangkat EyeCane untuk mendukung navigasi penyandang tunanetra.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -1540,7 +1522,7 @@
   },
   {
     "term": "Internet of Things (IoT)",
-    "definition": "Teknologi yang diintegrasikan dalam perangkat bantu berbasis kecerdasan buatan untuk navigasi tunanetra.",
+    "definition": "Teknologi yang diintegrasikan ke dalam perangkat bantuan berbasis AI untuk deteksi objek dan navigasi.",
     "jumlah_kemunculan": 2,
     "sumber_file": [
       "referensi 9.pdf"
@@ -1548,7 +1530,7 @@
   },
   {
     "term": "inverse-frequency class weighting",
-    "definition": "Metode penbobotan kelas berdasarkan kebalikan frekuensinya untuk mengatasi ketidakseimbangan kelas pada data.",
+    "definition": "Teknik pembobotan kelas berdasarkan kebalikan frekuensinya untuk mengatasi masalah ketidakseimbangan kelas.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 4.pdf"
@@ -1556,7 +1538,7 @@
   },
   {
     "term": "IoT",
-    "definition": "Teknologi yang diuji untuk efisiensi sistem navigasi dan aplikasi.",
+    "definition": "Teknologi yang diuji untuk efisiensi bersama dengan aplikasi.",
     "jumlah_kemunculan": 3,
     "sumber_file": [
       "referensi 9.pdf"
@@ -1564,15 +1546,7 @@
   },
   {
     "term": "IoT integration",
-    "definition": "Integrasi Internet of Things yang diterapkan untuk meningkatkan kualitas hidup dan efisiensi sistem.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "referensi 9.pdf"
-    ]
-  },
-  {
-    "term": "IoT Solution",
-    "definition": "Solusi berbasis Internet of Things yang bertujuan untuk meningkatkan kualitas hidup para penyandang tunanetra.",
+    "definition": "Integrasi Internet of Things yang diterapkan pada aplikasi Android untuk meningkatkan efisiensi sistem.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -1580,39 +1554,23 @@
   },
   {
     "term": "IoT-Based Blind Smart Stick",
-    "definition": "Tongkat pintar berbasis Internet of Things untuk tunanetra yang menggunakan sensor ultrasonik, sensor SPO2, dan Node MCU.",
+    "definition": "Tongkat pintar berbasis Internet of Things (IoT) yang dilengkapi dengan sensor ultrasonik, sensor SPO2, dan Node MCU untuk peringatan lokasi berkemampuan GPS.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
-    "term": "jaringan saraf",
-    "definition": "Komponen yang digunakan bersama pembelajaran mendalam oleh sistem AI dalam mengoptimalkan navigasi dan energi.",
+    "term": "IS Success Model",
+    "definition": "Model kesuksesan sistem informasi yang diintegrasikan dalam penelitian terkait adopsi ChatGPT pada sektor pendidikan.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
-      "referensi 9.pdf"
-    ]
-  },
-  {
-    "term": "kamera RGB-D",
-    "definition": "Teknologi kamera yang diterapkan bersama sensor ultrasonik dan LiDAR untuk navigasi dalam ruangan.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "referensi 9.pdf"
-    ]
-  },
-  {
-    "term": "kamera stereo",
-    "definition": "Teknologi kamera yang digunakan bersama GPS untuk keperluan navigasi luar ruangan.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "referensi 9.pdf"
+      "Topik 5.pdf"
     ]
   },
   {
     "term": "Kecerdasan Buatan (AI)",
-    "definition": "Teknologi yang berperan dalam mendukung dunia pendidikan dan pembelajaran serta dirasakan dampaknya oleh para tenaga pendidik.",
+    "definition": "Teknologi yang berperan dalam mendukung bidang pendidikan dan pembelajaran, namun juga menimbulkan kekhawatiran bagi para pengajar.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 5.pdf"
@@ -1620,7 +1578,7 @@
   },
   {
     "term": "Key",
-    "definition": "Komponen yang digunakan bersama dengan Query untuk menghitung kemiripan, korelasi, dan koefisien bobot.",
+    "definition": "Komponen yang digunakan bersama Query untuk menghitung koefisien bobot dan menentukan korelasi atau kemiripan.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 2.pdf"
@@ -1628,7 +1586,7 @@
   },
   {
     "term": "Learning Rate",
-    "definition": "Tingkat laju pembelajaran yang ditetapkan sebesar 9e-6 dalam pengaturan hyperparameter untuk model-model yang diuji.",
+    "definition": "Salah satu pengaturan hyperparameter yang dikonfigurasi sebesar 9e-6 dalam proses pelatihan model.",
     "jumlah_kemunculan": 2,
     "sumber_file": [
       "Topik 4.pdf",
@@ -1645,7 +1603,7 @@
   },
   {
     "term": "Lexicon",
-    "definition": "Metode atau kamus yang digunakan untuk memberikan skor dan melabeli sentimen pada dataset tweet.",
+    "definition": "Metode atau kamus sentimen yang digunakan untuk memberikan skor dan melabeli dataset tweet menjadi kategori sentimen seperti positif, negatif, atau netral.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 5.pdf"
@@ -1661,7 +1619,7 @@
   },
   {
     "term": "Lexicon-based sentiment labeling",
-    "definition": "Metode pelabelan sentimen yang berbasis pada kamus leksikon untuk menentukan orientasi sentimen dari suatu data teks.",
+    "definition": "Metode pelabelan sentimen yang berbasis pada kamus leksikon untuk menentukan orientasi sentimen dari suatu data.",
     "jumlah_kemunculan": 2,
     "sumber_file": [
       "Topik 5.pdf"
@@ -1669,7 +1627,7 @@
   },
   {
     "term": "Li-Fi",
-    "definition": "Teknologi komunikasi nirkabel berbasis cahaya yang muncul dan diintegrasikan ke dalam sistem untuk meningkatkan aksesibilitas dan efisiensi energi.",
+    "definition": "Teknologi komunikasi nirkabel berbasis cahaya yang muncul sebagai salah satu teknologi baru untuk diintegrasikan ke dalam sistem guna meningkatkan efisiensi dan aksesibilitas.",
     "jumlah_kemunculan": 5,
     "sumber_file": [
       "referensi 9.pdf"
@@ -1677,7 +1635,7 @@
   },
   {
     "term": "LiDAR",
-    "definition": "Teknologi yang digunakan untuk navigasi dalam ruangan bersama sensor ultrasonik dan kamera RGB-D.",
+    "definition": "Teknologi penginderaan yang diterapkan bersama sensor ultrasonik dan kamera RGB-D untuk navigasi dalam ruangan.",
     "jumlah_kemunculan": 7,
     "sumber_file": [
       "referensi 9.pdf"
@@ -1685,7 +1643,7 @@
   },
   {
     "term": "LiDAR sensors",
-    "definition": "Sensor berbasis cahaya yang digunakan untuk mendeteksi rintangan dan mendukung mobilitas yang aman.",
+    "definition": "Sensor LiDAR yang digunakan bersama sensor ultrasonik untuk mendeteksi rintangan dan meningkatkan mobilitas yang aman.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -1693,7 +1651,7 @@
   },
   {
     "term": "LidSonic V2.0",
-    "definition": "Perangkat navigasi yang menggunakan LiDAR dengan motor servo, sensor ultrasonik, dan Arduino Uno untuk mendeteksi serta mengklasifikasikan objek.",
+    "definition": "Sistem navigasi yang menggunakan LiDAR dengan motor servo, sensor ultrasonik, dan Arduino Uno untuk mendeteksi serta mengklasifikasikan objek.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -1701,7 +1659,7 @@
   },
   {
     "term": "Light Detection and Ranging Technology (LiDAR)",
-    "definition": "Teknologi deteksi dan pengukuran jarak berbasis cahaya yang digunakan untuk pengembangan sistem navigasi bagi tunanetra.",
+    "definition": "Teknologi pendeteksian dan pengukuran jarak berbasis cahaya yang digunakan untuk pengembangan sistem navigasi bagi penyandang tunanetra.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -1709,7 +1667,7 @@
   },
   {
     "term": "Light Fidelity (Li-Fi)",
-    "definition": "Teknologi transmisi data berkecepatan tinggi yang digunakan sebagai alternatif GPS untuk menawarkan keandalan yang lebih besar di lingkungan dalam ruangan.",
+    "definition": "Teknologi transmisi data berkecepatan tinggi yang digunakan sebagai alternatif GPS untuk memberikan keandalan yang lebih besar di lingkungan dalam ruangan.",
     "jumlah_kemunculan": 2,
     "sumber_file": [
       "referensi 9.pdf"
@@ -1717,7 +1675,7 @@
   },
   {
     "term": "localization",
-    "definition": "Proses menentukan posisi atau lokasi pengguna dalam suatu lingkungan sebagai bagian dari teknologi mobilitas.",
+    "definition": "Proses penentuan posisi atau lokasi yang menjadi salah satu fokus dalam evolusi alat bantu teknologi untuk penyandang tunanetra.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -1725,7 +1683,7 @@
   },
   {
     "term": "localization algorithms",
-    "definition": "Algoritma lokalisasi yang dieksplorasi dalam algoritma panduan dengan peningkatan dalam hal akurasi dan efisiensi.",
+    "definition": "Algoritma penentuan posisi yang dieksplorasi dalam algoritma pemanduan untuk meningkatkan akurasi dan efisiensi.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -1741,23 +1699,23 @@
   },
   {
     "term": "Long Short-Term Memory",
-    "definition": "Jaringan saraf tiruan berulang yang digunakan bersama CNN untuk pengklasifikasi sentimen Twitter.",
+    "definition": "Jenis jaringan saraf berulang (RNN) yang digunakan bersama CNN untuk klasifikasi sentimen pada Twitter.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 3.pdf"
     ]
   },
   {
-    "term": "Lowercasing",
-    "definition": "Proses pengubahan seluruh karakter dalam teks menjadi huruf kecil guna memastikan keseragaman dan menghindari masalah sensitivitas huruf.",
-    "jumlah_kemunculan": 1,
+    "term": "lowercasing",
+    "definition": "Teknik pengubahan seluruh huruf dalam teks menjadi huruf kecil.",
+    "jumlah_kemunculan": 2,
     "sumber_file": [
       "Topik 5.pdf"
     ]
   },
   {
     "term": "LSTM",
-    "definition": "Arsitektur jaringan saraf tiruan yang digunakan bersama algoritma Dijkstra dalam sistem lokalisasi berbasis suara.",
+    "definition": "Model algoritma yang digunakan bersama dengan algoritma Dijkstra dalam sistem lokalisasi berbasis suara.",
     "jumlah_kemunculan": 6,
     "sumber_file": [
       "Topik 2.pdf",
@@ -1767,16 +1725,24 @@
     ]
   },
   {
-    "term": "lstms",
-    "definition": "Jenis jaringan saraf berulang (recurrent neural network) yang diterapkan untuk pemrosesan analisis sentimen pada Twitter.",
+    "term": "machine learning",
+    "definition": "Cabang kecerdasan buatan yang dipelajari dan disajikan melalui konsep-konsep tertentu.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 3.pdf"
     ]
   },
   {
+    "term": "machine translation",
+    "definition": "Tugas pembuatan (generation) dalam pemrosesan bahasa alami yang berhasil dikembangkan menggunakan GNN.",
+    "jumlah_kemunculan": 1,
+    "sumber_file": [
+      "Topik 2.pdf"
+    ]
+  },
+  {
     "term": "Machine vision",
-    "definition": "Teknologi visi mesin yang digunakan bersama sensor ultrasonik untuk mendeteksi rintangan.",
+    "definition": "Teknologi penglihatan mesin yang digunakan bersama sensor ultrasonik untuk mendeteksi rintangan dan mentransmisikan informasi.",
     "jumlah_kemunculan": 2,
     "sumber_file": [
       "referensi 9.pdf"
@@ -1784,7 +1750,7 @@
   },
   {
     "term": "Masked Language Modeling (MLM)",
-    "definition": "Metode pra-pelatihan pada BERT dengan cara menyembunyikan 15% token untuk melatih model menebak kata-kata tersebut.",
+    "definition": "Metode pelatihan awal yang dilakukan dengan menyembunyikan 15% token dengan tujuan menebak kata-kata tersebut.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 3.pdf"
@@ -1792,7 +1758,7 @@
   },
   {
     "term": "Masked LM",
-    "definition": "Salah satu tugas pra-pelatihan pada model BERT di mana beberapa kata atau token dalam kalimat diganti secara acak, lalu model diminta untuk memprediksi dan memulihkan bagian yang ditutupi atau diganti tersebut berdasarkan konteksnya.",
+    "definition": "Tugas pra-pelatihan dalam model BERT di mana beberapa kata dalam kalimat disembunyikan atau diganti secara acak, dan model diminta memprediksi bagian tersebut berdasarkan konteks.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 2.pdf"
@@ -1800,7 +1766,7 @@
   },
   {
     "term": "maximum sequence length",
-    "definition": "Batas maksimum panjang urutan token yang diproses oleh model, yaitu 256 token.",
+    "definition": "Batas maksimum jumlah token dalam satu urutan data input yang diproses oleh model.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 4.pdf"
@@ -1808,7 +1774,7 @@
   },
   {
     "term": "microcontroller",
-    "definition": "Perangkat yang terintegrasi pada tongkat dengan penerima cahaya tampak untuk mengumpulkan data, mendemodulasinya, dan mengkomunikasikannya melalui audio.",
+    "definition": "Perangkat yang terintegrasi dengan penerima cahaya tampak pada tongkat untuk mengumpulkan dan mendemodulasi data lokasi, kemudian mengomunikasikannya secara audio kepada tunanetra.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -1824,15 +1790,15 @@
   },
   {
     "term": "MLM",
-    "definition": "Tugas pelokalan (cloztask) dalam tahap prapelatihan BERT yang secara acak mengganti beberapa kata dalam teks masukan dengan simbol khusus [MASK] dan meminta model untuk memprediksi kata-kata yang disembunyikan tersebut.",
-    "jumlah_kemunculan": 4,
+    "definition": "Tugas pra-pelatihan berupa tugas cloze yang secara acak mengganti beberapa kata dalam teks masukan dengan simbol khusus [MASK] dan meminta model untuk memprediksi kata-kata yang disembunyikan tersebut.",
+    "jumlah_kemunculan": 3,
     "sumber_file": [
       "Topik 2.pdf"
     ]
   },
   {
-    "term": "model deep learning",
-    "definition": "Model yang dievaluasi kinerjanya pada tugas klasifikasi emosi menggunakan dataset SST2.",
+    "term": "MLM (Masked Language Modeling)",
+    "definition": "Metode pemodelan bahasa yang melakukan prediksi terhadap kata-kata tertentu dalam teks yang ditandai dengan [MASK] untuk memulihkan teks asli.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 2.pdf"
@@ -1840,7 +1806,7 @@
   },
   {
     "term": "Multi-class Classification",
-    "definition": "Tugas klasifikasi yang memiliki performa lebih rendah dibandingkan klasifikasi biner karena kendala data.",
+    "definition": "Tugas klasifikasi yang memiliki tingkat kesulitan lebih tinggi berdasarkan hasil performa model dalam teks.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 3.pdf"
@@ -1848,7 +1814,7 @@
   },
   {
     "term": "Multilayer Perceptron (MLP)",
-    "definition": "Jaringan saraf tiruan berpenghubung penuh (fully connected) yang menerima masukan dari hasil penggabungan tiga model CRNN.",
+    "definition": "Jaringan saraf tiruan dengan lapisan terhubung penuh (fully connected) yang menerima masukan dari hasil penggabungan tiga model CRNN.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 3.pdf"
@@ -1856,7 +1822,7 @@
   },
   {
     "term": "multimodal information",
-    "definition": "Gabungan berbagai jenis informasi seperti teks, visual (penglihatan), dan audio (pendengaran) yang digunakan dalam penyampaian dan analisis konten.",
+    "definition": "Gabungan berbagai bentuk informasi seperti teks, penglihatan (vision), dan pendengaran (hearing) yang digunakan untuk memperkaya konten dan analisis sentimen.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 2.pdf"
@@ -1864,7 +1830,7 @@
   },
   {
     "term": "multimodal sentiment analysis",
-    "definition": "Sebuah arah penelitian dalam bidang pemrosesan bahasa alami dan visi komputer yang menjadi sarana utama untuk analisis dan pemahaman konten multimedia guna menyampaikan informasi emosional.",
+    "definition": "Metode analisis sentimen yang menggabungkan berbagai modalitas untuk menyampaikan informasi emosional dan menjadi sarana utama dalam analisis serta pemahaman konten multimedia.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 2.pdf"
@@ -1872,23 +1838,15 @@
   },
   {
     "term": "multimodal technologies",
-    "definition": "Teknologi yang diadaptasi ke berbagai tingkat gangguan penglihatan untuk meningkatkan aksesibilitas.",
+    "definition": "Teknologi yang diadaptasi ke berbagai tingkat gangguan penglihatan untuk meningkatkan aksesibilitas dalam navigasi.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
-    "term": "multiplication (dot product)",
-    "definition": "Operasi perkalian titik antara matriks tersembunyi dan kosakata yang hasil perhitungannya dinormalisasi pada dimensi terakhir menggunakan fungsi softmax.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "Topik 2.pdf"
-    ]
-  },
-  {
     "term": "multisensory fusion",
-    "definition": "Penggabungan berbagai jenis sensor yang muncul sebagai salah satu opsi paling menjanjikan dalam teknologi bantu.",
+    "definition": "Penggabungan berbagai sensor yang muncul sebagai salah satu opsi paling menjanjikan dalam teknologi bantuan mobilitas.",
     "jumlah_kemunculan": 2,
     "sumber_file": [
       "referensi 9.pdf"
@@ -1896,7 +1854,7 @@
   },
   {
     "term": "Naive Bayes",
-    "definition": "Model pembanding (baseline) yang kinerjanya dievaluasi dan dibandingkan dengan model BERT.",
+    "definition": "Model baseline yang digunakan sebagai pembanding performa dalam eksperimen klasifikasi sentimen.",
     "jumlah_kemunculan": 2,
     "sumber_file": [
       "Topik 3.pdf"
@@ -1904,7 +1862,7 @@
   },
   {
     "term": "Naive Bayes Classifier",
-    "definition": "Klasifikasi sederhana berbasis probabilitas yang digunakan sebagai model baseline untuk pembuktian konsep.",
+    "definition": "Pengklasifikasi sederhana berdasarkan probabilitas yang digunakan sebagai model baseline pembuktian konsep dalam penelitian.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 3.pdf"
@@ -1912,7 +1870,7 @@
   },
   {
     "term": "Name Entity Recognition",
-    "definition": "Salah satu tugas pemrosesan bahasa alami yang dapat dibantu oleh BERT.",
+    "definition": "Salah satu tugas Pemrosesan Bahasa Alami yang didukung oleh model BERT.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 3.pdf"
@@ -1920,7 +1878,7 @@
   },
   {
     "term": "Natural language inference",
-    "definition": "Tugas untuk menentukan hubungan antara sebuah premis dan hipotesis.",
+    "definition": "Tugas untuk menentukan hubungan antara premis dan hipotesis.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 4.pdf"
@@ -1928,7 +1886,7 @@
   },
   {
     "term": "natural language processing",
-    "definition": "Bidang pengolahan bahasa alami tempat model BERT menarik banyak perhatian untuk berbagai misi terkait teks.",
+    "definition": "Bidang pemrosesan bahasa alami yang memanfaatkan model seperti BERT untuk mencapai hasil terobosan dalam berbagai misi.",
     "jumlah_kemunculan": 4,
     "sumber_file": [
       "Topik 2.pdf",
@@ -1944,40 +1902,40 @@
     ]
   },
   {
-    "term": "navigation",
-    "definition": "Istilah yang memiliki frekuensi tertinggi dan memainkan peran sentral dalam penelitian terkait sistem navigasi cerdas.",
-    "jumlah_kemunculan": 1,
+    "term": "navigation algorithms",
+    "definition": "Algoritma yang mencakup metode deteksi hambatan, perencanaan jalur, dan prediksi lintasan untuk navigasi.",
+    "jumlah_kemunculan": 6,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
-    "term": "navigation algorithms",
-    "definition": "Algoritma navigasi yang menjadi bagian dari teknologi terkini yang diteliti dalam literatur yang diulas.",
-    "jumlah_kemunculan": 5,
+    "term": "navigation learning",
+    "definition": "Proses pembelajaran navigasi yang diuji dan dievaluasi bersama partisipan menggunakan sistem pemetaan haptik.",
+    "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
     "term": "navigation maps",
-    "definition": "Peta navigasi seperti peta taktil dan auditori yang perkembangannya dan penggunaannya masih terbatas.",
+    "definition": "Peta navigasi seperti peta taktil dan auditori yang penggunaannya masih memiliki perkembangan yang terbatas.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
-    "term": "navigation systems",
-    "definition": "Sistem yang digunakan untuk membantu proses navigasi atau mobilitas bagi penyandang tunanetra.",
-    "jumlah_kemunculan": 1,
+    "term": "Navigation Systems",
+    "definition": "Sistem yang dirancang dan disesuaikan untuk membantu para penyandang tunanetra dalam menavigasi lingkungan yang kompleks.",
+    "jumlah_kemunculan": 2,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
     "term": "navigation technologies",
-    "definition": "Teknologi navigasi yang mencakup empat pendekatan utama: teknologi ponsel pintar, sistem haptik, algoritma navigasi, dan sistem berbasis kecerdasan buatan.",
+    "definition": "Teknologi navigasi yang diidentifikasi mencakup empat pendekatan utama: teknologi telepon pintar, sistem haptik, algoritma navigasi, dan sistem berbasis kecerdasan buatan.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -1985,7 +1943,7 @@
   },
   {
     "term": "Naïve Bayes",
-    "definition": "Pengklasifikasi tradisional yang digunakan sebagai pembanding dalam tugas klasifikasi sentimen.",
+    "definition": "Pengklasifikasi tradisional yang digunakan sebagai pembanding dalam tugas analisis sentimen.",
     "jumlah_kemunculan": 2,
     "sumber_file": [
       "Topik 5.pdf"
@@ -1993,63 +1951,63 @@
   },
   {
     "term": "Negation",
-    "definition": "Metode prapelatihan standar untuk menangani bentuk penyangkalan dalam teks.",
+    "definition": "Metode pra-pemrosesan standar yang berkaitan dengan penanganan bentuk kata negatif dalam teks.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 3.pdf"
     ]
   },
   {
-    "term": "Netral",
-    "definition": "Kelas sentimen dalam model tiga kelas yang mencakup rentang nilai tertentu dalam analisis diskursus publik di Indonesia.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "Topik 4.pdf"
-    ]
-  },
-  {
-    "term": "Next Sentence Prediction",
-    "definition": "Salah satu tugas dalam pelatihan BERT di mana vektor yang sesuai dengan token [cls] dipetakan ke sebuah nilai dan diaktifkan dengan fungsi sigmoid.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "Topik 2.pdf"
-    ]
-  },
-  {
-    "term": "Next Sentence Prediction (NSP)",
-    "definition": "Salah satu metode pra-pelatihan yang digunakan pada model BERT menggunakan korpus besar dari Wikipedia dan sumber lainnya.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "Topik 3.pdf"
-    ]
-  },
-  {
-    "term": "NLP tasks",
-    "definition": "Berbagai tugas pemrosesan bahasa alami seperti penjawab pertanyaan, klasifikasi teks, dan pengenalan entitas bernama.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "Topik 2.pdf"
-    ]
-  },
-  {
-    "term": "Node MCU",
-    "definition": "Komponen perangkat keras yang digunakan pada tongkat pintar berbasis IoT.",
-    "jumlah_kemunculan": 1,
+    "term": "neural networks",
+    "definition": "Jaringan saraf tiruan yang digunakan oleh sistem kecerdasan buatan untuk mengoptimalkan akurasi navigasi dan efisiensi energi.",
+    "jumlah_kemunculan": 2,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
-    "term": "Noise reduction autoencoder",
-    "definition": "Autoencoder yang berfungsi untuk memulihkan data masukan yang mengandung noise kembali ke bentuk aslinya.",
+    "term": "Next Sentence Prediction",
+    "definition": "Tugas pemodelan bahasa BERT yang menggunakan pasangan kalimat berurutan dengan penambahan token khusus untuk membantu model menentukan awal dan akhir kalimat berikutnya.",
     "jumlah_kemunculan": 2,
     "sumber_file": [
       "Topik 2.pdf"
     ]
   },
   {
+    "term": "Next Sentence Prediction (NSP)",
+    "definition": "Tugas pelatihan awal yang digunakan bersama MLM pada korpus besar untuk melatih model.",
+    "jumlah_kemunculan": 1,
+    "sumber_file": [
+      "Topik 3.pdf"
+    ]
+  },
+  {
+    "term": "Node MCU",
+    "definition": "Perangkat keras yang digunakan pada tongkat pintar berbasis IoT untuk mendukung fungsi sensor dan sistem.",
+    "jumlah_kemunculan": 1,
+    "sumber_file": [
+      "referensi 9.pdf"
+    ]
+  },
+  {
+    "term": "noise reduction autoencoder",
+    "definition": "Sebuah pendekatan yang diperkenalkan oleh BERT untuk memperkaya cara perusakan teks melalui penambahan data bising (noise) guna dipelajari oleh model dalam memulihkan teks asli.",
+    "jumlah_kemunculan": 1,
+    "sumber_file": [
+      "Topik 2.pdf"
+    ]
+  },
+  {
+    "term": "Noised reduction autoencoder",
+    "definition": "Autoencoder dengan fungsi pengurangan kebisingan yang dirancang untuk mengembalikan data masukan yang mengandung kebisingan.",
+    "jumlah_kemunculan": 1,
+    "sumber_file": [
+      "Topik 2.pdf"
+    ]
+  },
+  {
     "term": "Normalization",
-    "definition": "Metode prapelatihan standar yang digunakan untuk menyeragamkan bentuk teks.",
+    "definition": "Metode pra-pemrosesan standar untuk menyeragamkan bentuk teks sebelum dianalisis lebih lanjut.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 3.pdf"
@@ -2057,7 +2015,7 @@
   },
   {
     "term": "normalized total citation index",
-    "definition": "Metrik yang menghilangkan bias akibat publikasi yang lebih baru dan perbedaan kerapatan sitasi antar disiplin ilmu, dengan mengukur berapa kali suatu artikel dikutip dibanding rata-rata yang diharapkan pada tahun dan bidang yang sama.",
+    "definition": "Metrik yang digunakan untuk menghilangkan bias akibat publikasi yang lebih baru dan perbedaan kepadatan sitasi antar disiplin ilmu, dengan menghitung jumlah sitasi relatif terhadap rata-rata yang diharapkan pada tahun dan bidang yang sama.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -2065,7 +2023,7 @@
   },
   {
     "term": "NSP",
-    "definition": "Tugas klasifikasi biner dalam tahap prapelatihan BERT yang diberikan dua kalimat untuk menentukan apakah kedua kalimat tersebut kontinu atau tidak.",
+    "definition": "Tugas pra-pelatihan berupa tugas klasifikasi biner yang diberikan dua kalimat untuk menentukan apakah kalimat tersebut kontinu atau tidak.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 2.pdf"
@@ -2073,7 +2031,7 @@
   },
   {
     "term": "NSSDA",
-    "definition": "Standar yang digunakan untuk pengujian perbandingan presisi navigasi.",
+    "definition": "Standar yang digunakan untuk pengujian perbandingan tingkat presisi navigasi.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -2082,55 +2040,47 @@
   {
     "term": "NTRIP Protocol",
     "definition": "Protokol yang digunakan dalam aplikasi navigasi untuk koreksi data GNSS.",
+    "jumlah_kemunculan": 1,
+    "sumber_file": [
+      "referensi 9.pdf"
+    ]
+  },
+  {
+    "term": "object detection",
+    "definition": "Teknologi deteksi objek yang diterapkan untuk mengenali hambatan dan memberikan kesadaran yang lebih presisi.",
     "jumlah_kemunculan": 2,
-    "sumber_file": [
-      "referensi 9.pdf"
-    ]
-  },
-  {
-    "term": "object",
-    "definition": "Istilah terkait yang muncul di tahun-tahun akhir untuk mendukung mekanisme deteksi rintangan.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "referensi 9.pdf"
-    ]
-  },
-  {
-    "term": "Object detection",
-    "definition": "Teknologi pengenalan dan pendeteksian objek yang dilengkapi dengan sistem umpan balik suara waktu nyata untuk memberdayakan penyandang tunanetra.",
-    "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
     "term": "object recognition",
-    "definition": "Fitur teknologi yang digunakan untuk mengenali objek di sekitar penyandang tunanetra.",
+    "definition": "Teknologi pengenalan objek yang menjadi bagian dari kajian perkembangan alat bantu mobilitas.",
     "jumlah_kemunculan": 2,
-    "sumber_file": [
-      "referensi 9.pdf"
-    ]
-  },
-  {
-    "term": "Obstacle avoidance algorithms",
-    "definition": "Algoritma yang digunakan untuk menghindari rintangan dalam sistem navigasi indoor bagi tunanetra.",
-    "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
     "term": "obstacle detection",
-    "definition": "Teknologi bantuan yang berfokus pada kemampuan mendeteksi hambatan atau rintangan bagi penyandang tunanetra.",
+    "definition": "Teknologi bantuan yang difokuskan untuk membantu penyandang tunanetra mendeteksi hambatan di sekitar mereka.",
     "jumlah_kemunculan": 2,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
+    "term": "obstacle detection mechanisms",
+    "definition": "Mekanisme deteksi hambatan atau rintangan yang ditujukan untuk membantu pengguna mendeteksi halangan di sekitar.",
+    "jumlah_kemunculan": 1,
+    "sumber_file": [
+      "referensi 9.pdf"
+    ]
+  },
+  {
     "term": "OpenCV",
-    "definition": "Perangkat lunak yang digunakan bersama YOLOv8 untuk melakukan deteksi objek dan pengukuran jarak.",
-    "jumlah_kemunculan": 2,
+    "definition": "Perangkat lunak yang digunakan bersama YOLOv8 untuk deteksi objek dan pengukuran jarak.",
+    "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
     ]
@@ -2145,7 +2095,7 @@
   },
   {
     "term": "Optimizer",
-    "definition": "Algoritma optimisasi yang digunakan dalam proses pelatihan model, yaitu AdamW.",
+    "definition": "Algoritma optimisasi yang digunakan pada proses fine-tuning model, di mana AdamW digunakan untuk ketiga model.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 5.pdf"
@@ -2153,7 +2103,7 @@
   },
   {
     "term": "Overfitting",
-    "definition": "Kondisi di mana model menghafal pola daripada melakukan generalisasi, yang ditunjukkan oleh akurasi sempurna pada dataset terkecil.",
+    "definition": "Kondisi ketika model menghafal pola daripada melakukan generalisasi, yang ditunjukkan oleh akurasi sempurna pada dataset terkecil.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 5.pdf"
@@ -2161,15 +2111,15 @@
   },
   {
     "term": "padding",
-    "definition": "Proses penambahan elemen kosong pada data teks agar memiliki panjang yang seragam sebagai bagian dari tahap pemrosesan awal.",
-    "jumlah_kemunculan": 1,
+    "definition": "Proses penambahan elemen kosong pada data teks agar memiliki panjang ukuran yang seragam.",
+    "jumlah_kemunculan": 2,
     "sumber_file": [
       "Topik 5.pdf"
     ]
   },
   {
     "term": "Parrot-VR",
-    "definition": "Teknologi yang digunakan bersama Audomni dan berbagai sensor untuk evaluasi alat navigasi berbasis realitas virtual.",
+    "definition": "Teknologi realitas virtual yang digunakan bersama sensor lain untuk mengevaluasi alat bantu navigasi.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -2177,7 +2127,7 @@
   },
   {
     "term": "Parsifal",
-    "definition": "Sebuah perangkat atau instrumen yang digunakan untuk memperkuat kualitas dan objektivitas dalam proses pemilihan studi.",
+    "definition": "Alat atau kerangka kerja yang digunakan untuk memperkuat kualitas dan objektivitas dalam proses pemilihan studi.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -2185,7 +2135,7 @@
   },
   {
     "term": "Parsifal bibliographic management software",
-    "definition": "Perangkat lunak manajemen bibliografi yang digunakan untuk mengidentifikasi dan mengeliminasi artikel duplikat secara otomatis dari database.",
+    "definition": "Perangkat lunak manajemen bibliografi yang digunakan untuk mengidentifikasi dan menghilangkan artikel duplikat secara otomatis dari database.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -2201,7 +2151,7 @@
   },
   {
     "term": "Part of Speech tagging",
-    "definition": "Salah satu tugas pemrosesan bahasa alami yang didukung oleh BERT.",
+    "definition": "Salah satu tugas dalam Pemrosesan Bahasa Alami yang dapat dikerjakan menggunakan BERT.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 3.pdf"
@@ -2209,7 +2159,7 @@
   },
   {
     "term": "path generation",
-    "definition": "Pembuatan jalur yang dihasilkan untuk membantu proses navigasi.",
+    "definition": "Proses pembuatan jalur yang dihasilkan untuk memberikan bantuan navigasi secara real-time.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -2217,55 +2167,15 @@
   },
   {
     "term": "path planning",
-    "definition": "Proses perencanaan jalur yang diterapkan pada teknologi navigasi untuk menentukan lintasan yang akan dilalui.",
+    "definition": "Proses perencanaan jalur yang diterapkan dalam teknologi navigasi indoor dan outdoor.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
-    "term": "Pedestrian Lane Detection",
-    "definition": "Sistem deteksi jalur pejalan kaki yang digunakan untuk navigasi bantuan bagi penyandang tunanetra.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "referensi 9.pdf"
-    ]
-  },
-  {
-    "term": "pembelajaran mendalam",
-    "definition": "Teknik yang digunakan oleh sistem AI untuk mengoptimalkan akurasi navigasi dan efisiensi energi.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "referensi 9.pdf"
-    ]
-  },
-  {
-    "term": "pembuatan lintasan",
-    "definition": "Proses pembentukan jalur yang didukung oleh integrasi sensor dan aplikasi bantuan.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "referensi 9.pdf"
-    ]
-  },
-  {
-    "term": "pendeteksian rintangan",
-    "definition": "Fitur dan metode yang diterapkan untuk mengenali hambatan di sekitar pengguna.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "referensi 9.pdf"
-    ]
-  },
-  {
-    "term": "Per-Class Performance",
-    "definition": "Evaluasi kinerja model yang diukur secara terpisah untuk setiap kategori kelas dalam dataset.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "Topik 4.pdf"
-    ]
-  },
-  {
-    "term": "perencanaan jalur",
-    "definition": "Metode yang termasuk dalam algoritma navigasi untuk menentukan rute perjalanan.",
+    "term": "pedestrian lane detection",
+    "definition": "Metode berbasis pembelajaran mendalam (deep learning) untuk mendeteksi jalur pejalan kaki guna memberikan panduan navigasi yang aman bagi tunanetra.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -2273,7 +2183,7 @@
   },
   {
     "term": "Performance Metrics",
-    "definition": "Metrik pengukuran kinerja model klasifikasi selama mode pengujian yang mencakup akurasi, presisi, recall, dan f1-score.",
+    "definition": "Ukuran evaluasi performa klasifikasi yang mencakup akurasi, presisi, recall, dan f1-score selama mode pengujian.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 5.pdf"
@@ -2281,7 +2191,7 @@
   },
   {
     "term": "Piezoelectric materials",
-    "definition": "Material yang digunakan pada sepatu pintar untuk mendukung fungsi deteksi hambatan dan keselamatan.",
+    "definition": "Material yang digunakan pada sepatu cerdas untuk mendukung fungsi deteksi hambatan dan navigasi.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -2289,15 +2199,23 @@
   },
   {
     "term": "Polarity classification",
-    "definition": "Klasifikasi polaritas (positif atau negatif) yang terutama dilibatkan dalam edisi-edisi sebelumnya dari workshop SemEval.",
+    "definition": "Klasifikasi polaritas (positif atau negatif) yang terutama melibatkan edisi-edisi sebelumnya dari workshop SemEval.",
     "jumlah_kemunculan": 2,
     "sumber_file": [
       "Topik 3.pdf"
     ]
   },
   {
+    "term": "polarity detection",
+    "definition": "Tugas mendeteksi polaritas sentimen, khususnya menentukan apakah suatu sentimen bernilai positif atau negatif.",
+    "jumlah_kemunculan": 1,
+    "sumber_file": [
+      "Topik 4.pdf"
+    ]
+  },
+  {
     "term": "polarity score",
-    "definition": "Nilai skor yang diberikan pada setiap kata dalam leksikon, seperti +1 untuk kata positif, -1 untuk kata negatif, dan 0 untuk kata netral.",
+    "definition": "Nilai skor yang diberikan pada setiap kata untuk menunjukkan polaritasnya, seperti +1 untuk positif, -1 untuk negatif, dan 0 untuk netral.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 5.pdf"
@@ -2312,48 +2230,32 @@
     ]
   },
   {
-    "term": "Pose Estimation",
-    "definition": "Salah satu parameter atau pendekatan yang dipelajari dalam analisis gaya berjalan (gait analysis).",
+    "term": "pre-trained BERT model",
+    "definition": "Model BERT yang sudah dilatih sebelumnya dan kemudian disempurnakan menggunakan data dari SemEval-2017 untuk tugas tertentu.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
-      "referensi 9.pdf"
+      "Topik 3.pdf"
     ]
   },
   {
-    "term": "Pre-processing Data",
-    "definition": "Tahap awal pengolahan data untuk mempersiapkan teks menggunakan pendekatan seperti IndoBERT dan leksikon sentimen.",
+    "term": "Pre-training",
+    "definition": "Tahap pertama dalam kerangka BERT di mana model dilatih menggunakan data tanpa label melalui tugas pre-training yang berbeda.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
-      "Topik 5.pdf"
-    ]
-  },
-  {
-    "term": "Pre-trained models",
-    "definition": "Model pra-latih yang digunakan dan dibandingkan kinerjanya untuk tugas analisis sentimen.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "Topik 5.pdf"
-    ]
-  },
-  {
-    "term": "pre-training corpus",
-    "definition": "Korpus Wikipedia yang digunakan sebagai dasar untuk melatih model sebelum dilakukan proses penyesuaian lanjutan.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "Topik 2.pdf"
+      "Topik 3.pdf"
     ]
   },
   {
     "term": "Pre-training task",
-    "definition": "Tugas pelatihan awal yang digunakan untuk membangun model bahasa dalam BERT dengan dua cara yang berbeda.",
+    "definition": "Tugas pra-pelatihan yang digunakan untuk membangun model bahasa dalam BERT dengan dua cara yang berbeda.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 2.pdf"
     ]
   },
   {
-    "term": "precision",
-    "definition": "Ukuran evaluasi yang merupakan rasio dari jumlah true positives terhadap jumlah false positives.",
+    "term": "Precision",
+    "definition": "Ukuran evaluasi yang didefinisikan sebagai rasio jumlah true positives terhadap jumlah false positives.",
     "jumlah_kemunculan": 4,
     "sumber_file": [
       "Topik 3.pdf",
@@ -2361,16 +2263,8 @@
     ]
   },
   {
-    "term": "prediksi lintasan",
-    "definition": "Metode dalam algoritma navigasi yang digunakan untuk memperkirakan jalur pergerakan.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "referensi 9.pdf"
-    ]
-  },
-  {
-    "term": "Preprocessing",
-    "definition": "Tahap pengolahan awal data teks tidak terstruktur menggunakan teknik seperti penghapusan tanda baca, pengubahan huruf kecil, normalisasi ejaan, penyaringan, dan tokenisasi.",
+    "term": "preprocessing",
+    "definition": "Tahap pengolahan awal data teks, termasuk pemotongan teks yang melebihi ukuran masukan maksimum model serta pembersihan data.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 5.pdf"
@@ -2378,10 +2272,18 @@
   },
   {
     "term": "preprocessing phase",
-    "definition": "Tahap pemrosesan awal yang mencakup normalisasi teks, penerjemahan data parsial dari istilah bahasa Inggris ke bahasa Indonesia, tokenisasi, pemotongan (truncation), dan pengisian (padding) untuk mengoptimalkan representasi input.",
+    "definition": "Tahap prapemrosesan yang meliputi normalisasi teks, penerjemahan data sebagian, tokenisasi, pemotongan, dan padding untuk mengoptimalkan representasi input.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 5.pdf"
+    ]
+  },
+  {
+    "term": "PRISMA",
+    "definition": "Pedoman atau panduan yang digunakan untuk melakukan pencarian di berbagai basis data guna mengidentifikasi studi yang relevan dalam tinjauan sistematis.",
+    "jumlah_kemunculan": 1,
+    "sumber_file": [
+      "referensi 9.pdf"
     ]
   },
   {
@@ -2394,15 +2296,7 @@
   },
   {
     "term": "PRISMA 2020 guidelines",
-    "definition": "Pedoman standar yang digunakan untuk melakukan tinjauan pustaka sistematis dan identifikasi studi melalui basis data serta register.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "referensi 9.pdf"
-    ]
-  },
-  {
-    "term": "PRISMA guidelines",
-    "definition": "Pedoman yang digunakan untuk melakukan pencarian di berbagai database guna mengidentifikasi studi yang relevan dalam tinjauan sistematis.",
+    "definition": "Pedoman yang digunakan sebagai dasar metodologi survei untuk identifikasi dan penyaringan studi melalui basis data dan register.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -2410,55 +2304,31 @@
   },
   {
     "term": "PRISMA methodology",
-    "definition": "Metodologi yang digunakan secara sistematis untuk meninjau dan menyeleksi artikel secara bebas bias berdasarkan kriteria yang ditetapkan.",
+    "definition": "Metodologi yang digunakan secara ketat untuk memastikan proses pemilihan artikel berlangsung secara sistematis dan bebas dari bias.",
     "jumlah_kemunculan": 2,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
-    "term": "Pseudo-Algorithm to Fine-Grained Labeling Each Sentence",
-    "definition": "Algoritme semu yang digunakan untuk melakukan pelabelan secara terperinci pada setiap kalimat berdasarkan rentang skor sentimen tertentu.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "Topik 5.pdf"
-    ]
-  },
-  {
-    "term": "Pseudo-Algorithm to Label Each Word",
-    "definition": "Algoritme semu yang digunakan untuk menghitung skor dan memberikan label pada setiap kata berdasarkan daftar kata positif dan negatif.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "Topik 5.pdf"
-    ]
-  },
-  {
-    "term": "Quadtree-based goal selection",
-    "definition": "Metode pemilihan tujuan berbasis quadtree yang digunakan dalam navigasi pelacakan mata pada konten web.",
+    "term": "proximity sensors",
+    "definition": "Sensor jarak yang digunakan bersama perangkat keras seperti Arduino untuk mendeteksi kedekatan objek.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
-    "term": "qualitative analysis",
-    "definition": "Analisis yang menggunakan data komposit atau data yang diparafrasekan alih-alih menerbitkan tweet aktual untuk menjaga pertimbangan etis.",
+    "term": "punctuation removal",
+    "definition": "Teknik pembersihan data untuk menghilangkan karakter tanda baca dari teks tidak terstruktur.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
-      "Topik 3.pdf"
-    ]
-  },
-  {
-    "term": "Quantification",
-    "definition": "Pendekatan penggantian dari klasifikasi yang diperkenalkan sebagai salah satu perubahan penting pada SemEval-2016 Task 4.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "Topik 3.pdf"
+      "Topik 5.pdf"
     ]
   },
   {
     "term": "quantiﬁcation",
-    "definition": "Proses dalam penambangan data yang bertujuan untuk menemukan distribusi tweet positif dan negatif mengenai suatu topik tertentu, bukan sekadar menentukan pandangan spesifik dari individu.",
+    "definition": "Proses dalam penambangan data untuk menemukan distribusi tweet positif dan negatif tentang suatu topik tertentu, bukan sekadar menentukan pandangan spesifik dari individu.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 3.pdf"
@@ -2466,7 +2336,7 @@
   },
   {
     "term": "Query",
-    "definition": "Komponen yang digunakan bersama dengan Key untuk menghitung koefisien bobot dalam proses perhitungan Attention.",
+    "definition": "Komponen yang digunakan bersama Key untuk menghitung koefisien bobot dalam proses perhatian.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 2.pdf"
@@ -2474,15 +2344,15 @@
   },
   {
     "term": "Question Answering",
-    "definition": "Tugas pemrosesan bahasa alami yang dapat dikerjakan menggunakan model BERT.",
+    "definition": "Tugas Pemrosesan Bahasa Alami yang termasuk dalam cakupan kegunaan model BERT.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 3.pdf"
     ]
   },
   {
-    "term": "random masking",
-    "definition": "Proses menutupi kata-kata tertentu secara acak yang konsisten dengan MLM untuk merusak teks.",
+    "term": "question generation",
+    "definition": "Tugas pembuatan teks untuk menghasilkan pertanyaan yang dipengaruhi oleh penerapan graph neural networks.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 2.pdf"
@@ -2490,15 +2360,7 @@
   },
   {
     "term": "Raspberry Pi",
-    "definition": "Komputer papan tunggal yang digunakan sebagai pengendali utama dalam sistem tertanam untuk pemrosesan data.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "referensi 9.pdf"
-    ]
-  },
-  {
-    "term": "Real-Time 3D Environment Reconstruction and Sonification",
-    "definition": "Rekonstruksi lingkungan 3D secara langsung dan sonifikasi yang mendukung peningkatan navigasi bagi penyandang tunanetra.",
+    "definition": "Komputer papan tunggal yang digunakan sebagai bagian dari perangkat keras dalam sistem navigasi cerdas untuk tunanetra.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -2506,15 +2368,23 @@
   },
   {
     "term": "real-time positioning systems",
-    "definition": "Sistem pemosisian waktu nyata yang digunakan bersama teknologi lainnya untuk meningkatkan mobilitas tunanetra.",
+    "definition": "Sistem penentuan posisi secara langsung yang digunakan bersama teknologi lainnya untuk meningkatkan mobilitas dan keselamatan navigasi.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
-    "term": "recall",
-    "definition": "Ukuran evaluasi yang merupakan rasio dari jumlah true positives terhadap jumlah false negatives.",
+    "term": "Real-time voice feedback system",
+    "definition": "Sistem umpan balik suara waktu nyata yang digunakan dalam aplikasi kesehatan untuk membantu penyandang tunanetra.",
+    "jumlah_kemunculan": 1,
+    "sumber_file": [
+      "referensi 9.pdf"
+    ]
+  },
+  {
+    "term": "Recall",
+    "definition": "Ukuran evaluasi yang didefinisikan sebagai rasio jumlah true positives terhadap jumlah false negatives.",
     "jumlah_kemunculan": 4,
     "sumber_file": [
       "Topik 3.pdf",
@@ -2523,31 +2393,39 @@
   },
   {
     "term": "recurrent neural networks",
-    "definition": "Teknik deep learning populer yang telah banyak digunakan dalam pemodelan urutan teks.",
+    "definition": "Teknik deep learning populer yang digunakan secara luas dalam pemodelan urutan teks.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 2.pdf"
     ]
   },
   {
-    "term": "Regional language text sentiment analysis",
-    "definition": "Analisis sentimen yang dilakukan pada teks berbahasa daerah di Indonesia.",
+    "term": "relationship extraction",
+    "definition": "Tugas ekstraksi hubungan dalam pemrosesan bahasa alami yang diselesaikan menggunakan pendekatan GNN.",
+    "jumlah_kemunculan": 1,
+    "sumber_file": [
+      "Topik 2.pdf"
+    ]
+  },
+  {
+    "term": "relevancy classification",
+    "definition": "Tugas klasifikasi untuk menentukan tingkat relevansi suatu teks terhadap topik tertentu.",
+    "jumlah_kemunculan": 1,
+    "sumber_file": [
+      "Topik 4.pdf"
+    ]
+  },
+  {
+    "term": "Removal of hashtags",
+    "definition": "Proses menghilangkan tanda pagar (#) dari teks karena umumnya tidak relevan untuk sebagian besar tujuan analisis teks.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 5.pdf"
     ]
   },
   {
-    "term": "relationship extraction",
-    "definition": "Salah satu tugas pemrosesan bahasa alami berupa ekstraksi hubungan yang mendapatkan pengaruh dan keberhasilan dari penerapan jaringan saraf graf.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "Topik 2.pdf"
-    ]
-  },
-  {
     "term": "Removal of URLs",
-    "definition": "Tahapan dalam pembersihan teks yang melibatkan penghapusan tautan web (URL) karena dianggap tidak relevan untuk sebagian besar tujuan analisis teks.",
+    "definition": "Sebuah langkah pra-pemrosesan teks yang melibatkan penghapusan tautan web dari teks karena dianggap tidak relevan untuk sebagian besar tujuan analisis teks.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 5.pdf"
@@ -2555,15 +2433,15 @@
   },
   {
     "term": "Removal of usernames",
-    "definition": "Tahap prapemrosesan teks untuk menghapus nama pengguna atau tanda '@' yang umumnya dianggap tidak relevan untuk analisis teks.",
-    "jumlah_kemunculan": 1,
+    "definition": "Proses menghilangkan nama pengguna yang diawali dengan simbol (@) dari teks dalam tahapan pra-pemrosesan data.",
+    "jumlah_kemunculan": 2,
     "sumber_file": [
       "Topik 5.pdf"
     ]
   },
   {
     "term": "research ethics",
-    "definition": "Pertimbangan moral dan aturan yang harus diprioritaskan dalam penelitian, terutama terkait publikasi data pengguna yang dapat mengungkap identitas.",
+    "definition": "Aspek etika dalam penelitian yang berkaitan dengan perlindungan informasi pribadi pengguna dan keharusan mendapatkan persetujuan saat mempublikasikan data.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 3.pdf"
@@ -2571,7 +2449,7 @@
   },
   {
     "term": "RFID",
-    "definition": "Teknologi identifikasi frekuensi radio yang termasuk dalam pengaturan perangkat yang dapat dikenakan.",
+    "definition": "Teknologi identifikasi frekuensi radio yang digunakan dalam konfigurasi perangkat bantu.",
     "jumlah_kemunculan": 2,
     "sumber_file": [
       "referensi 9.pdf"
@@ -2579,7 +2457,7 @@
   },
   {
     "term": "RGB-D camera",
-    "definition": "Kamera yang mampu menangkap informasi warna (RGB) dan kedalaman (Depth), digunakan dalam perangkat navigasi dan sistem kognitif.",
+    "definition": "Kamera yang digunakan sebagai teknologi pendukung pada sistem navigasi dan kognitif untuk tunanetra.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -2587,15 +2465,15 @@
   },
   {
     "term": "RGB-D cameras",
-    "definition": "Teknologi berbasis visi komputer yang digunakan untuk meningkatkan akurasi dalam deteksi rintangan dan objek bergerak.",
-    "jumlah_kemunculan": 3,
+    "definition": "Kamera yang digunakan bersama sensor ultrasonik dan LiDAR untuk kebutuhan navigasi dalam ruangan (indoor).",
+    "jumlah_kemunculan": 4,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
     "term": "RGB-D sensors",
-    "definition": "Sensor yang diintegrasikan dengan sensor taktil untuk meningkatkan persepsi, manipulasi objek, dan keselamatan.",
+    "definition": "Sensor RGB-D yang diintegrasikan dengan sensor taktil untuk meningkatkan persepsi, manipulasi objek, dan keamanan.",
     "jumlah_kemunculan": 2,
     "sumber_file": [
       "referensi 9.pdf"
@@ -2603,7 +2481,7 @@
   },
   {
     "term": "RoBERTa",
-    "definition": "Salah satu model turunan atau perluasan yang didasarkan pada BERT dengan melakukan optimasi atau inovasi tertentu.",
+    "definition": "Salah satu model turunan atau pengembangan yang didasarkan pada arsitektur BERT.",
     "jumlah_kemunculan": 8,
     "sumber_file": [
       "Topik 2.pdf",
@@ -2612,7 +2490,7 @@
   },
   {
     "term": "RoBERTa Base Indonesian",
-    "definition": "Model bahasa berbasis RoBERTa yang telah dilatih secara fine-tuned pada dataset ulasan seperti SmSA untuk klasifikasi sentimen.",
+    "definition": "Model bahasa berbasis RoBERTa untuk bahasa Indonesia yang telah disetel halus (fine-tuned) pada dataset ulasan seperti SmSA.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 4.pdf"
@@ -2620,7 +2498,7 @@
   },
   {
     "term": "RoBERTa-Indo",
-    "definition": "Model bahasa berbasis arsitektur RoBERTa dalam bahasa Indonesia yang digunakan sebagai pembanding.",
+    "definition": "Model baseline general-purpose berbasis arsitektur RoBERTa yang diuji kinerjanya terhadap model usulan.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 4.pdf"
@@ -2628,71 +2506,56 @@
   },
   {
     "term": "RoBERTa-Indonesian-Sentiment",
-    "definition": "Model pengklasifikasi sentimen bahasa Indonesia yang menggunakan pendekatan pra-pelatihan RoBERTa dengan dataset penyetelan yang sama.",
+    "definition": "Model pengklasifikasi sentimen bahasa Indonesia berbasis arsitektur RoBERTa dengan 124 juta parameter yang menggunakan pendekatan pra-pelatihan berbeda namun data penyetelan halus yang sama.",
     "jumlah_kemunculan": 2,
     "sumber_file": [
       "Topik 4.pdf"
     ]
   },
   {
-    "term": "RStudio",
-    "definition": "Perangkat lunak yang digunakan untuk menjalankan analisis bibliometrik menggunakan paket Bibliometrix pada versi 2024.04.2.",
+    "term": "RTCM corrections",
+    "definition": "Koreksi data satelit yang digunakan untuk meningkatkan presisi navigasi.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
-    "term": "RTCM",
-    "definition": "Standar koreksi data yang digunakan bersama GNSS untuk meningkatkan presisi.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "referensi 9.pdf"
-    ]
-  },
-  {
-    "term": "Scikit Learn",
-    "definition": "Perangkat perkakas yang digunakan untuk membagi seluruh keluaran BERT menjadi set data latih dan set data uji.",
+    "term": "Scikit-Learn",
+    "definition": "Perangkat perkakas (toolkit) yang digunakan untuk membagi keluaran BERT menjadi dataset pelatihan dan pengujian.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 2.pdf"
-    ]
-  },
-  {
-    "term": "Search formulas",
-    "definition": "Formula pencarian yang digunakan dalam basis data tertentu dengan memanfaatkan operator Boolean dan tanda bintang untuk variasi kata.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "referensi 9.pdf"
     ]
   },
   {
     "term": "segment embeddings",
-    "definition": "Representasi tersemat yang diinisialisasi secara acak dan dapat dilatih untuk memisahkan kalimat berikutnya dengan informasi embeddings agar model dapat menentukan batas awal dan akhir kalimat.",
+    "definition": "Representasi embedding yang diinisialisasi secara acak dan dapat dilatih untuk memisahkan kalimat berikutnya dengan informasi embedding sehingga model dapat menentukan awal dan akhir suatu kalimat.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 2.pdf"
     ]
   },
   {
-    "term": "Self-Attention",
-    "definition": "Mekanisme yang menghasilkan representasi yang lebih baik dari setiap kata dalam konteks kalimat atau teks menggunakan matriks query, key, dan value.",
-    "jumlah_kemunculan": 1,
+    "term": "Self-attention",
+    "definition": "Mekanisme perhatian yang digunakan pada sisi encoder dalam arsitektur Transformer.",
+    "jumlah_kemunculan": 2,
     "sumber_file": [
+      "Topik 3.pdf",
       "Topik 5.pdf"
     ]
   },
   {
     "term": "self-attention heads",
-    "definition": "Komponen mekanisme perhatian dalam model yang jumlahnya masing-masing 12 dan 16 pada model BERT.",
+    "definition": "Komponen perhatian diri yang jumlahnya masing-masing 12 dan 16 pada model BERTBASE dan BERT LARGE.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 3.pdf"
     ]
   },
   {
-    "term": "self-attention mechanism",
-    "definition": "Mekanisme dalam arsitektur transformer yang secara efektif mengatasi keterbatasan model sekuensial dalam menangani ketergantungan rentang panjang.",
+    "term": "Self-attention mechanism",
+    "definition": "Mekanisme dalam arsitektur transformer yang secara efektif mengatasi keterbatasan model sekuensial dalam menangani dependensi rentang panjang pada teks.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 5.pdf"
@@ -2700,7 +2563,7 @@
   },
   {
     "term": "self-attention mechanisms",
-    "definition": "Mekanisme yang memungkinkan model seperti IndoBERT untuk mempertahankan dependensi jarak panjang secara sangat efektif dalam pemrosesan teks.",
+    "definition": "Mekanisme yang memungkinkan model untuk mempertahankan dependensi jangka panjang, sehingga sangat efektif untuk memproses teks tidak terstruktur.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 5.pdf"
@@ -2708,15 +2571,15 @@
   },
   {
     "term": "self-excited electrostatic actuator",
-    "definition": "Aktuator elektrostatik tereksitasi sendiri yang digunakan dalam sistem bantuan terkait energi.",
+    "definition": "Aktuator elektrostatik yang tereksitasi sendiri dan digunakan untuk sistem bantuan berbasis energi.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
-    "term": "self-excited electrostatic actuator (SEEA)",
-    "definition": "Komponen aktuator elektrostatik yang digunakan bersama TENG dalam sistem umpan balik taktil.",
+    "term": "Self-excited electrostatic actuator (SEEA)",
+    "definition": "Aktuator elektrostatik yang digunakan bersama TENG dalam sistem umpan balik taktil yang dapat diprogram.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -2724,7 +2587,15 @@
   },
   {
     "term": "semantic analysis graphs",
-    "definition": "Graf analisis semantik, seperti grafik representasi makna abstrak, yang digunakan untuk memperkaya data urutan asli dengan pengetahuan khusus tugas.",
+    "definition": "Grafik analisis semantik yang merepresentasikan makna abstrak untuk menambah informasi pada data urutan asli.",
+    "jumlah_kemunculan": 1,
+    "sumber_file": [
+      "Topik 2.pdf"
+    ]
+  },
+  {
+    "term": "semantic role labeling",
+    "definition": "Tugas pemrosesan bahasa alami berbasis klasifikasi yang mendapatkan keuntungan dari penerapan berbagai jenis GNN.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 2.pdf"
@@ -2732,7 +2603,7 @@
   },
   {
     "term": "SemEval",
-    "definition": "Ajang internasional yang telah menyelenggarakan analisis sentimen Twitter sejak tahun 2013.",
+    "definition": "Sebuah ajang internasional tempat diadakannya analisis sentimen Twitter sejak tahun 2013.",
     "jumlah_kemunculan": 2,
     "sumber_file": [
       "Topik 3.pdf"
@@ -2747,16 +2618,24 @@
     ]
   },
   {
-    "term": "sensor integration",
-    "definition": "Integrasi berbagai sensor saat ini yang ditekankan dalam analisis kemajuan teknologi.",
+    "term": "SemEval-2017",
+    "definition": "Penyedia data yang digunakan untuk menyempurnakan model BERT dalam tugas analisis sentimen.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
-      "referensi 9.pdf"
+      "Topik 3.pdf"
     ]
   },
   {
-    "term": "sensor ultrasonik",
-    "definition": "Sensor yang digunakan untuk integrasi sistem bantuan, pendeteksian rintangan, dan navigasi dalam ruangan.",
+    "term": "SensEval",
+    "definition": "Nama sebelumnya dari workshop internasional SemEval.",
+    "jumlah_kemunculan": 1,
+    "sumber_file": [
+      "Topik 3.pdf"
+    ]
+  },
+  {
+    "term": "sensor integration",
+    "definition": "Integrasi sensor saat ini yang ditekankan dalam analisis kemajuan teknologi bersama dengan perkembangan kecerdasan buatan terbaru.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -2764,7 +2643,7 @@
   },
   {
     "term": "sensory feedback mechanisms",
-    "definition": "Mekanisme umpan balik sensorik yang ditekankan untuk membantu individu tunanetra.",
+    "definition": "Mekanisme umpan balik sensorik yang ditekankan dalam perkembangan teknologi untuk individu tunanetra.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -2772,15 +2651,23 @@
   },
   {
     "term": "Sensory substitution",
-    "definition": "Metode substitusi sensorik yang diterapkan pada perangkat bantu eksplorasi spasial.",
+    "definition": "Metode penggantian sensorik yang diterapkan dalam perangkat bantu eksplorasi spasial.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
+    "term": "sentence classification",
+    "definition": "Salah satu tugas klasifikasi dalam pemrosesan bahasa alami yang memanfaatkan perkembangan GNN.",
+    "jumlah_kemunculan": 1,
+    "sumber_file": [
+      "Topik 2.pdf"
+    ]
+  },
+  {
     "term": "sentimen terperinci",
-    "definition": "Tingkat granularitas yang lebih tinggi dalam proses klasifikasi untuk memahami opini publik secara lebih mendalam.",
+    "definition": "Tingkat granularitas yang lebih tinggi dalam pengoptimalan klasifikasi untuk memahami opini publik.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 5.pdf"
@@ -2788,8 +2675,8 @@
   },
   {
     "term": "Sentiment Analysis",
-    "definition": "Bidang kajian yang mengeksplorasi penerapan teknik deep learning, khususnya model BERT, untuk menganalisis sentimen.",
-    "jumlah_kemunculan": 21,
+    "definition": "Bidang penerapan teknik deep learning yang dibahas konsep fundamentalnya serta efektivitas penggunaan model BERT di dalamnya.",
+    "jumlah_kemunculan": 22,
     "sumber_file": [
       "Topik 2.pdf",
       "Topik 3.pdf",
@@ -2799,7 +2686,7 @@
   },
   {
     "term": "sentiment analysis model",
-    "definition": "Model analisis yang tidak memiliki batasan berdasarkan jumlah kalimat dan dilakukan pada keseluruhan konten teks dari sebuah unggahan.",
+    "definition": "Model yang digunakan untuk menganalisis sentimen dari seluruh konten teks suatu postingan tanpa batasan jumlah kalimat.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 5.pdf"
@@ -2807,12 +2694,19 @@
   },
   {
     "term": "sentiment classification",
-    "definition": "Proses klasifikasi sentimen yang dapat dicapai dengan lebih akurat dan efisien menggunakan pemahaman konteks bahasa dari model BERT.",
-    "jumlah_kemunculan": 5,
+    "definition": "Tugas mendeteksi apakah suatu teks atau opini, seperti ulasan produk atau postingan blog, mengekspresikan opini positif, negatif, atau netral.",
+    "jumlah_kemunculan": 2,
     "sumber_file": [
-      "Topik 2.pdf",
       "Topik 3.pdf",
       "Topik 5.pdf"
+    ]
+  },
+  {
+    "term": "sentiment classification and analysis",
+    "definition": "Tugas klasifikasi dan analisis sentimen untuk menangkap kecenderungan emosional dari suatu teks.",
+    "jumlah_kemunculan": 1,
+    "sumber_file": [
+      "Topik 2.pdf"
     ]
   },
   {
@@ -2824,16 +2718,8 @@
     ]
   },
   {
-    "term": "Sentiment Label",
-    "definition": "Label klasifikasi yang menunjukkan orientasi sentimen seperti negatif, positif, atau netral dari suatu data teks.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "Topik 5.pdf"
-    ]
-  },
-  {
     "term": "Sentiment Lexicon",
-    "definition": "Kamus sentimen yang dimanfaatkan untuk mengkategorikan data teks ke dalam lima kelas sentimen yang berbeda.",
+    "definition": "Kamus sentimen yang digunakan dalam proses pelabelan untuk membantu mengategorikan data teks ke dalam lima kelas sentimen.",
     "jumlah_kemunculan": 10,
     "sumber_file": [
       "Topik 5.pdf"
@@ -2841,15 +2727,23 @@
   },
   {
     "term": "sentiment lexicon -based labeling",
-    "definition": "Sebuah langkah krusial untuk membuat label pelatihan berbutir halus yang bekerja berdasarkan kata per kata dengan memeriksa keberadaan kata dalam kamus leksikon sentimen bahasa Indonesia yang telah ditentukan sebelumnya.",
+    "definition": "Proses pelabelan yang menggunakan kamus sentimen untuk menciptakan label pelatihan berbutir halus berdasarkan kata demi kata.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 5.pdf"
     ]
   },
   {
-    "term": "Sentiment Lexicon-based labeling",
-    "definition": "Proses pemberian label yang menetapkan skor sentimen berdasarkan polaritas kata yang telah ditentukan dan pengubah kontekstual.",
+    "term": "Sentiment Lexicon-based Labeling",
+    "definition": "Proses pelabelan yang menetapkan skor sentimen berdasarkan polaritas kata yang telah ditentukan dan pengubah kontekstual untuk mengklasifikasikan teks ke dalam beberapa kategori sentimen.",
+    "jumlah_kemunculan": 1,
+    "sumber_file": [
+      "Topik 5.pdf"
+    ]
+  },
+  {
+    "term": "sentiment scores",
+    "definition": "Skor yang didasarkan pada nilai polaritas yang telah ditentukan sebelumnya untuk mengukur sentimen dalam teks.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 5.pdf"
@@ -2857,7 +2751,7 @@
   },
   {
     "term": "SIFT algorithm",
-    "definition": "Algoritma yang digunakan dalam sistem Sonar Glass untuk mendukung pemrosesan persepsi visual.",
+    "definition": "Algoritma yang digunakan dalam sistem Sonar Glass untuk mendukung persepsi spasial.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -2865,7 +2759,7 @@
   },
   {
     "term": "sigmoid function",
-    "definition": "Fungsi aktivasi yang digunakan untuk memetakan nilai dari vektor [cls] ke rentang antara 0 dan 1.",
+    "definition": "Fungsi aktivasi yang digunakan untuk memetakan nilai keluaran ke rentang antara 0 dan 1 dalam tugas prediksi kalimat berikutnya.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 2.pdf"
@@ -2873,23 +2767,7 @@
   },
   {
     "term": "Simultaneous Localization and Mapping (SLAM)",
-    "definition": "Pendekatan navigasi yang memungkinkan pemetaan secara waktu nyata dan lokalisasi presisi di lingkungan yang kompleks bagi tunanetra.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "referensi 9.pdf"
-    ]
-  },
-  {
-    "term": "sistem haptik",
-    "definition": "Sistem yang menyediakan informasi taktil melalui perangkat dapat dikenakan (wearables) atau aktuator untuk meningkatkan kesadaran spasial.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "referensi 9.pdf"
-    ]
-  },
-  {
-    "term": "sistem kecerdasan buatan (AI)",
-    "definition": "Sistem yang menggunakan pembelajaran mendalam dan jaringan saraf untuk mengoptimalkan akurasi navigasi dan efisiensi energi.",
+    "definition": "Pendekatan algoritma navigasi yang terbukti menjanjikan untuk melakukan pemetaan secara waktu nyata (real-time) dan lokalisasi yang presisi di lingkungan yang kompleks.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -2913,7 +2791,7 @@
   },
   {
     "term": "Smart Glove for Navigation",
-    "definition": "Sarung tangan pintar yang memanfaatkan sensor ultrasonik, GPS, vibrator, dan mikrokontroler (PIC) untuk pemrosesan data lingkungan.",
+    "definition": "Perangkat sarung tangan pintar yang memanfaatkan sensor ultrasonik, GPS, vibrator, dan mikrokontroler (PIC) untuk pemrosesan data lingkungan.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -2921,23 +2799,15 @@
   },
   {
     "term": "Smart real time wearable navigation support system",
-    "definition": "Sistem pendukung navigasi cerdas yang dapat dikenakan secara real-time, dirancang untuk tunanetra dan gangguan penglihatan.",
+    "definition": "Sistem pendukung navigasi cerdas yang dapat dikenakan secara real-time untuk tunanetra.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
-    "term": "Smart Static and Dynamic Obstacle Walking Stick",
-    "definition": "Tongkat jalan pintar yang dirancang dengan detektor emf menggunakan unit mikrokontroler (mcu) dan perangkat lunak pengendali untuk membantu tunanetra.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "referensi 9.pdf"
-    ]
-  },
-  {
-    "term": "Smart walker",
-    "definition": "Alat bantu jalan cerdas yang dilengkapi pengendali haptik untuk memberikan panduan vibrotaktil melalui interaksi fisik.",
+    "term": "Smart Shoe",
+    "definition": "Sepatu pintar yang dirancang dan dianalisis untuk berbagai fungsionalitas teknologi.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -2945,8 +2815,8 @@
   },
   {
     "term": "smartphone technologies",
-    "definition": "Teknologi ponsel pintar yang menjadi salah satu perangkat yang ditinjau kontribusinya dalam berbagai penelitian terkait.",
-    "jumlah_kemunculan": 1,
+    "definition": "Teknologi perangkat telepon pintar yang menjadi bagian dari investigasi teknologi terkini dalam bidang navigasi.",
+    "jumlah_kemunculan": 2,
     "sumber_file": [
       "referensi 9.pdf"
     ]
@@ -2961,7 +2831,7 @@
   },
   {
     "term": "SmSA",
-    "definition": "Dataset yang digunakan untuk penyetelan halus (fine-tuning) model analisis sentimen dari IndoNLU.",
+    "definition": "Dataset yang berasal dari IndoNLU dan digunakan untuk pelatihan serta penyetelan halus model-model pengklasifikasi sentimen bahasa Indonesia.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 4.pdf"
@@ -2969,23 +2839,15 @@
   },
   {
     "term": "SmSA (Sentiment Analysis)",
-    "definition": "Tugas analisis sentimen dalam IndoNLU yang menggunakan ulasan produk tingkat dokumen dengan tiga label, yaitu positif, negatif, dan netral.",
+    "definition": "Tugas analisis sentimen dalam IndoNLU yang menggunakan ulasan produk tingkat dokumen dengan tiga label yaitu positif, negatif, dan netral.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 4.pdf"
     ]
   },
   {
-    "term": "socialbot",
-    "definition": "Program perangkat lunak yang mensimulasikan perilaku manusia secara otomatis pada platform media sosial.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "Topik 3.pdf"
-    ]
-  },
-  {
     "term": "socialbot infiltration strategies",
-    "definition": "Strategi infiltrasi socialbot yang dipelajari secara empiris dalam jaringan sosial Twitter.",
+    "definition": "Strategi penyusupan oleh bot sosial di dalam jaringan sosial Twitter yang diteliti secara empiris.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 3.pdf"
@@ -2993,15 +2855,23 @@
   },
   {
     "term": "softmax",
-    "definition": "Fungsi yang digunakan untuk menormalisasi hasil perhitungan sehingga jumlah probabilitas yang bersesuaian dengan setiap kata bernilai 1.",
+    "definition": "Fungsi normalisasi yang diterapkan pada dimensi terakhir dari hasil perhitungan agar jumlah probabilitas yang bersesuaian dengan setiap kata bernilai 1.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 2.pdf"
     ]
   },
   {
+    "term": "sonar",
+    "definition": "Teknologi yang dimanfaatkan pada perangkat pintar untuk mendukung navigasi dan memberikan umpan balik sensorik real-time.",
+    "jumlah_kemunculan": 1,
+    "sumber_file": [
+      "referensi 9.pdf"
+    ]
+  },
+  {
     "term": "Sonar Glass",
-    "definition": "Perangkat kacamata bantu yang menggunakan sensor sonar, pemetaan log-polar, dan algoritma SIFT untuk kesadaran spasial.",
+    "definition": "Perangkat kacamata dengan sensor sonar, pemetaan log-polar, dan algoritma SIFT untuk kesadaran spasial.",
     "jumlah_kemunculan": 2,
     "sumber_file": [
       "referensi 9.pdf"
@@ -3009,15 +2879,15 @@
   },
   {
     "term": "SpanBERT",
-    "definition": "Model yang mengadopsi distribusi geometris untuk mengambil sampel fragmen frasa yang ditandai secara acak dan menggunakan vektor kata batas rentang untuk memprediksi kata-kata yang ditandai.",
+    "definition": "Model yang mengadopsi distribusi geometris untuk mengambil sampel fragmen frasa yang ditutupi secara acak dan menggunakan vektor kata batas rentang untuk memprediksi kata yang ditutupi.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 2.pdf"
     ]
   },
   {
-    "term": "Spatial Audio Representation (SAR)",
-    "definition": "Representasi audio spasial yang digunakan dalam metode navigasi StereoPilot untuk umpan balik pendengaran.",
+    "term": "spatial recall",
+    "definition": "Kemampuan mengingat kembali informasi spasial yang dievaluasi melalui pengujian dengan partisipan.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -3025,15 +2895,15 @@
   },
   {
     "term": "spatialized audio",
-    "definition": "Audio terspatialisasi yang diterapkan untuk menghasilkan lanskap suara tiga dimensi pada perangkat seluler.",
+    "definition": "Audio spasial yang digunakan untuk menghasilkan lanskap suara tiga dimensi pada perangkat seluler.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
-    "term": "Spatialized Sound",
-    "definition": "Suara tersapulisiasi 3D yang digunakan untuk tugas navigasi secara real-time dan umpan balik rintangan.",
+    "term": "Spatialized sound",
+    "definition": "Teknologi suara spasial 3D yang digunakan untuk tugas navigasi real-time dan umpan balik rintangan.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -3041,15 +2911,7 @@
   },
   {
     "term": "spatiotemporal model",
-    "definition": "Model spatiotemporal yang menunjukkan peningkatan luar biasa dalam navigasi di ruang dalam ruangan seperti pusat perbelanjaan bertingkat.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "referensi 9.pdf"
-    ]
-  },
-  {
-    "term": "Spatiotemporal trajectory prediction model",
-    "definition": "Model prediksi lintasan spasiotemporal yang digunakan untuk evaluasi eksperimental dalam navigasi indoor.",
+    "definition": "Model spasial-temporal yang menunjukkan peningkatan luar biasa dalam navigasi di ruang dalam ruangan seperti pusat perbelanjaan bertingkat.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -3057,7 +2919,15 @@
   },
   {
     "term": "Special Tokenization",
-    "definition": "Proses pemecahan teks menjadi token-token berdasarkan struktur bahasa yang digunakan oleh IndoBERT.",
+    "definition": "Proses membagi teks menjadi token berdasarkan struktur bahasa yang digunakan oleh model IndoBERT.",
+    "jumlah_kemunculan": 1,
+    "sumber_file": [
+      "Topik 5.pdf"
+    ]
+  },
+  {
+    "term": "spelling normalization",
+    "definition": "Teknik penormalan ejaan dalam proses pengolahan data teks.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 5.pdf"
@@ -3065,7 +2935,7 @@
   },
   {
     "term": "SST2 dataset",
-    "definition": "Kumpulan data (Stanford Sentiment Treebank) yang umum digunakan untuk tugas analisis sentimen.",
+    "definition": "Dataset umum yang berasal dari Stanford Sentiment Treebank dan digunakan untuk tugas analisis sentimen.",
     "jumlah_kemunculan": 3,
     "sumber_file": [
       "Topik 2.pdf"
@@ -3073,15 +2943,15 @@
   },
   {
     "term": "SSWEu",
-    "definition": "Model penyematan yang dilatih sebelumnya yang digunakan dalam sistem SiTAKA.",
-    "jumlah_kemunculan": 2,
+    "definition": "Model pre-trained embedding lain yang digunakan bersama word2vec dalam sistem.",
+    "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 3.pdf"
     ]
   },
   {
     "term": "Stemming",
-    "definition": "Metode yang digunakan untuk memangkas kata.",
+    "definition": "Metode yang digunakan untuk memotong kata.",
     "jumlah_kemunculan": 2,
     "sumber_file": [
       "Topik 5.pdf"
@@ -3089,23 +2959,23 @@
   },
   {
     "term": "stereo cameras",
-    "definition": "Kamera ganda yang digunakan untuk mendukung sistem navigasi di luar ruangan.",
-    "jumlah_kemunculan": 1,
+    "definition": "Kamera yang digunakan bersama GPS untuk mendukung navigasi di luar ruangan (outdoor).",
+    "jumlah_kemunculan": 2,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
     "term": "StereoPilot",
-    "definition": "Metode navigasi yang menggunakan kamera RGB-D dan representasi audio spasial (SAR) untuk eksperimen navigasi spasial.",
+    "definition": "Sistem yang menggunakan kamera RGB-D dan representasi audio spasial (SAR) untuk eksperimen navigasi dan perbandingan kinerja navigasi spasial.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
-    "term": "stratified validation",
-    "definition": "Metode validasi yang memastikan proporsi kelas dalam setiap lipatan data tetap sama seperti pada dataset keseluruhan.",
+    "term": "Stratified Validation",
+    "definition": "Metode validasi yang memastikan proporsi kelas dalam setiap lipatan data tetap konsisten.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 4.pdf"
@@ -3113,15 +2983,23 @@
   },
   {
     "term": "stratified validation set",
-    "definition": "Set data validasi sebesar 15% yang proporsi kelasnya disesuaikan agar mewakili distribusi data secara keseluruhan.",
+    "definition": "Set data validasi yang proporsi kelasnya direpresentasikan secara seimbang sesuai dengan dataset asli.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 4.pdf"
     ]
   },
   {
+    "term": "summarization",
+    "definition": "Tugas pembuatan ringkasan dalam pemrosesan bahasa alami yang memanfaatkan teknik deep learning berbasis grafik.",
+    "jumlah_kemunculan": 1,
+    "sumber_file": [
+      "Topik 2.pdf"
+    ]
+  },
+  {
     "term": "Support Vector Machine (SVM)",
-    "definition": "Algoritma pembelajaran mesin yang digunakan untuk proses pelatihan dalam sistem.",
+    "definition": "Algoritma pembelajaran mesin yang digunakan untuk proses pelatihan (training) dalam sistem.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 3.pdf"
@@ -3129,7 +3007,7 @@
   },
   {
     "term": "SVM",
-    "definition": "Pengklasifikasi tradisional (Support Vector Machine) yang digunakan sebagai pembanding terhadap model berbasis transformer.",
+    "definition": "Support Vector Machine, salah satu pengklasifikasi tradisional yang digunakan sebagai pembanding performa.",
     "jumlah_kemunculan": 2,
     "sumber_file": [
       "Topik 5.pdf"
@@ -3137,23 +3015,31 @@
   },
   {
     "term": "systematic articles",
-    "definition": "Artikel sistematis kunci yang memberikan analisis mendalam mengenai kemajuan teknologi untuk navigasi manusia pada tunanetra.",
+    "definition": "Artikel tinjauan sistematis yang memberikan analisis mendalam mengenai kemajuan teknologi untuk navigasi manusia bagi penyandang tunanetra.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
-    "term": "Systematic literature review",
-    "definition": "Metode tinjauan literatur yang dilakukan melalui proses identifikasi dan penyaringan artikel dari berbagai basis data akademik.",
+    "term": "systematic literature review",
+    "definition": "Tinjauan literatur sistematis yang dilakukan menggunakan metodologi tertentu untuk mengidentifikasi dan menyaring artikel yang relevan dari basis data akademik.",
     "jumlah_kemunculan": 3,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
+    "term": "Systematic Review",
+    "definition": "Metode tinjauan literatur yang dilakukan secara sistematis untuk mengkaji kemajuan teknologi dalam navigasi manusia bagi tunanetra.",
+    "jumlah_kemunculan": 1,
+    "sumber_file": [
+      "referensi 9.pdf"
+    ]
+  },
+  {
     "term": "Tactile feedback",
-    "definition": "Umpan balik sentuhan yang digunakan sebagai bagian dari teknologi navigasi.",
+    "definition": "Umpan balik taktil yang digunakan dalam teknologi navigasi.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -3161,7 +3047,7 @@
   },
   {
     "term": "tactile feedback device",
-    "definition": "Perangkat umpan balik taktil di dalam sepatu yang memberikan instruksi haptic berdasarkan posisi GPS.",
+    "definition": "Perangkat umpan balik taktil yang dipasang di sepatu untuk instruksi navigasi haptic.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -3169,7 +3055,7 @@
   },
   {
     "term": "tactile sensors",
-    "definition": "Sensor sentuh yang dikombinasikan dengan sensor RGB-D guna memperbaiki kemampuan persepsi dan keamanan.",
+    "definition": "Sensor taktil yang digabungkan dengan sensor RGB-D guna menghasilkan peningkatan pada aspek persepsi, manipulasi objek, dan keselamatan.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -3177,15 +3063,15 @@
   },
   {
     "term": "Targeted sentiment analysis",
-    "definition": "Analisis sentimen yang memprediksi sentimen terhadap entitas bernama tertentu.",
+    "definition": "Analisis sentimen yang memprediksi sentimen terhadap suatu entitas bernama.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 4.pdf"
     ]
   },
   {
-    "term": "Test Loss",
-    "definition": "Nilai kerugian yang diperoleh saat menguji model menggunakan set uji.",
+    "term": "TestLoss",
+    "definition": "Nilai kerugian pada data uji yang diamati selama proses pelatihan.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 2.pdf"
@@ -3193,23 +3079,23 @@
   },
   {
     "term": "text classification",
-    "definition": "Masalah atau tugas pengklasifikasian teks yang biasanya menggunakan pengklasifikasi berdasarkan probabilitas suatu kejadian tertentu.",
+    "definition": "Masalah atau tugas klasifikasi teks yang umumnya menggunakan pengklasifikasi berbasis probabilitas.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 3.pdf"
     ]
   },
   {
-    "term": "text sequence modeling",
-    "definition": "Pemodelan yang menggunakan teknik deep learning seperti RNN dan CNN karena kalimat dianggap sebagai serangkaian penanda.",
+    "term": "text normalization",
+    "definition": "Proses menstandarisasi bentuk teks sebagai bagian dari tahap prapemrosesan data.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
-      "Topik 2.pdf"
+      "Topik 5.pdf"
     ]
   },
   {
     "term": "Thermal navigation",
-    "definition": "Sistem navigasi yang memanfaatkan sensor inframerah dan gelang getar untuk membantu orientasi orang tunanetra.",
+    "definition": "Sistem navigasi yang memanfaatkan sensor panas untuk membantu orientasi penyandang disabilitas netra.",
     "jumlah_kemunculan": 2,
     "sumber_file": [
       "referensi 9.pdf"
@@ -3217,15 +3103,23 @@
   },
   {
     "term": "three-class model",
-    "definition": "Model klasifikasi sentimen yang mencakup spektrum penuh dengan tiga kategori yaitu Negatif, Netral, dan Positif.",
-    "jumlah_kemunculan": 2,
+    "definition": "Model klasifikasi yang mencakup tiga kategori sentimen, yaitu negatif, netral, dan positif.",
+    "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 4.pdf"
     ]
   },
   {
     "term": "Threshold fine-tuning",
-    "definition": "Proses penyesuaian ambang batas yang dilakukan setelah tahap inferensi model ketika nilai output berada di antara 0 dan 1.",
+    "definition": "Proses penyetelan ambang batas yang dilakukan setelah inferensi model ketika nilai keluaran berada di antara 0 dan 1.",
+    "jumlah_kemunculan": 1,
+    "sumber_file": [
+      "Topik 2.pdf"
+    ]
+  },
+  {
+    "term": "token",
+    "definition": "Satuan unit kata atau bagian kata dalam kalimat yang dipilih secara acak untuk dimodifikasi dalam proses pra-pelatihan BERT.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 2.pdf"
@@ -3233,7 +3127,7 @@
   },
   {
     "term": "Tokenization",
-    "definition": "Metode prapelatihan standar yang digunakan untuk memecah teks menjadi unit-unit kecil seperti kata atau token.",
+    "definition": "Metode pra-pemrosesan standar untuk memecah teks menjadi unit-unit kata atau token.",
     "jumlah_kemunculan": 3,
     "sumber_file": [
       "Topik 3.pdf",
@@ -3241,8 +3135,16 @@
     ]
   },
   {
-    "term": "Tokens",
-    "definition": "Unit data berbasis hitungan yang digunakan untuk mengukur batas ukuran masukan maksimum yang dapat diproses oleh model.",
+    "term": "tokenized",
+    "definition": "Proses transformasi token menjadi representasi vektor menggunakan teknik penyematan (embedding) dalam pemrosesan data.",
+    "jumlah_kemunculan": 1,
+    "sumber_file": [
+      "Topik 5.pdf"
+    ]
+  },
+  {
+    "term": "tokens",
+    "definition": "Unit teks yang dihitung untuk menentukan ukuran masukan maksimum yang dapat diproses oleh model.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 5.pdf"
@@ -3250,23 +3152,7 @@
   },
   {
     "term": "toy data set",
-    "definition": "Kumpulan data skala kecil atau sederhana yang digunakan untuk pengujian dalam konteks penelitian ini.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "Topik 2.pdf"
-    ]
-  },
-  {
-    "term": "Train Loss",
-    "definition": "Nilai kerugian yang diperoleh selama proses pelatihan model pada setiap epoch.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "Topik 2.pdf"
-    ]
-  },
-  {
-    "term": "train/test split",
-    "definition": "Metode pembagian data menjadi set pelatihan dan set pengujian dengan melakukan pengacakan sampel sebelum pembagian dilakukan.",
+    "definition": "Kumpulan data skala kecil atau sederhana yang digunakan untuk pengujian atau perbandingan dalam konteks penelitian ini.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 2.pdf"
@@ -3274,26 +3160,26 @@
   },
   {
     "term": "Training Epochs",
-    "definition": "Jumlah siklus pelatihan penuh dari seluruh dataset yang digunakan untuk memantau proses konvergensi dan kemajuan pembelajaran model.",
+    "definition": "Siklus iterasi pelatihan model yang digunakan untuk mengilustrasikan progres pembelajaran dan konvergensi model.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 5.pdf"
     ]
   },
   {
-    "term": "trajectory prediction",
-    "definition": "Teknik prediksi lintasan yang digunakan dalam sistem navigasi untuk memperkirakan pergerakan di masa mendatang.",
+    "term": "TrainLoss",
+    "definition": "Nilai kerugian yang diamati selama proses pelatihan berlangsung pada setiap epoch.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
-      "referensi 9.pdf"
+      "Topik 2.pdf"
     ]
   },
   {
-    "term": "transfer learning",
-    "definition": "Konsep pembelajaran mesin di mana pengetahuan yang diperoleh dari satu tugas diterapkan untuk memecahkan masalah lain.",
+    "term": "trajectory prediction",
+    "definition": "Metode prediksi lintasan yang digunakan bersama dengan sistem sensor dan navigasi.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
-      "Topik 3.pdf"
+      "referensi 9.pdf"
     ]
   },
   {
@@ -3314,7 +3200,7 @@
   },
   {
     "term": "Transformer encoder",
-    "definition": "Inti dari model BERT yang memungkinkan pra-pelatihan tanpa pengawasan pada korpus besar dan penyetelan halus pada berbagai tugas NLP.",
+    "definition": "Inti dari model BERT yang memungkinkan pra-pelatihan tanpa pengawasan pada korpus besar dan penyetelan halus pada berbagai tugas pemrosesan bahasa alami.",
     "jumlah_kemunculan": 2,
     "sumber_file": [
       "Topik 2.pdf"
@@ -3322,31 +3208,23 @@
   },
   {
     "term": "transformer-based architecture",
-    "definition": "Arsitektur berbasis transformer yang mendasari model BERT.",
+    "definition": "Arsitektur jaringan saraf yang mendasari model BERT yang digunakan dalam pemrosesan tugas analisis sentimen.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 3.pdf"
     ]
   },
   {
-    "term": "Transformer-based models",
-    "definition": "Model berbasis arsitektur transformer seperti IndoBERT yang digunakan untuk analisis sentimen bahasa Indonesia.",
-    "jumlah_kemunculan": 2,
+    "term": "transformer-based models",
+    "definition": "Model yang mendasari arsitektur seperti IndoBERT dengan batasan teknis pada jumlah token maksimum yang dapat diproses dalam satu waktu.",
+    "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 5.pdf"
     ]
   },
   {
-    "term": "transformers",
-    "definition": "Arsitektur model berbasis mekanisme perhatian yang digunakan untuk pemahaman bahasa.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "Topik 3.pdf"
-    ]
-  },
-  {
     "term": "triboelectric nanogenerator",
-    "definition": "Perangkat yang menghasilkan energi listrik berdasarkan efek triboelektrik dan induksi elektrostatik, digunakan untuk sistem bantuan berbasis energi.",
+    "definition": "Perangkat pemanen energi yang mengubah energi mekanik menjadi energi listrik berdasarkan efek triboelektrik dan induksi elektrostatik.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -3369,48 +3247,24 @@
     ]
   },
   {
-    "term": "True Negative (TN)",
-    "definition": "Komponen evaluasi yang menunjukkan data negatif berhasil diklasifikasikan dengan benar.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "Topik 5.pdf"
-    ]
-  },
-  {
-    "term": "True Positive (TP)",
-    "definition": "Komponen evaluasi yang menunjukkan data positif berhasil diidentifikasi dengan benar.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "Topik 5.pdf"
-    ]
-  },
-  {
     "term": "truncation",
-    "definition": "Proses pemotongan teks untuk menyesuaikan panjang maksimum input pada tahap pemrosesan awal.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "Topik 5.pdf"
-    ]
-  },
-  {
-    "term": "Truncation and Padding",
-    "definition": "Proses pemotongan teks yang panjang dan penambahan padding untuk memastikan pemrosesan data yang konsisten.",
-    "jumlah_kemunculan": 1,
+    "definition": "Proses pemotongan panjang teks agar sesuai dengan batas ukuran masukan model.",
+    "jumlah_kemunculan": 2,
     "sumber_file": [
       "Topik 5.pdf"
     ]
   },
   {
     "term": "tweet quantification",
-    "definition": "Tugas yang melibatkan kuantifikasi atau pengukuran terhadap tweet untuk menghitung distribusi sentimen atau kategori tertentu.",
+    "definition": "Tugas untuk melakukan kuantifikasi terhadap tweet, yang juga disertakan bersama tugas klasifikasi tweet pada skala 2-poin dan 5-poin dalam SemEval-2017 Task 4.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 3.pdf"
     ]
   },
   {
-    "term": "Twitter Sentiment Analysis",
-    "definition": "Analisis sentimen pada Twitter yang telah berjalan di SemEval sejak tahun 2013 sebagai bagian dari rangkaian evaluasi analisis sentimen komputasional.",
+    "term": "Twitter Sentiment analysis",
+    "definition": "Analisis sentimen pada Twitter yang telah berjalan di SemEval sejak tahun 2013 sebagai bagian dari evaluasi analisis sentimen komputasional.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 3.pdf"
@@ -3418,23 +3272,31 @@
   },
   {
     "term": "Twitter sentiment classification",
-    "definition": "Tugas klasifikasi yang dilakukan dengan melatih model BERT yang telah dimodifikasi.",
+    "definition": "Tugas klasifikasi yang dilakukan dengan melatih model baru menggunakan BERT untuk menganalisis sentimen pada Twitter.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 3.pdf"
     ]
   },
   {
-    "term": "Ultrasonic Navigation",
-    "definition": "Sistem navigasi berbasis ultrasonik yang digunakan untuk memberikan bantuan kepada penyandang tunanetra.",
+    "term": "ultrasonic detectors",
+    "definition": "Detektor ultrasonik yang digunakan pada modifikasi tongkat putih untuk membantu penyandang tunanetra.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
-    "term": "Ultrasonic range detection",
-    "definition": "Teknologi deteksi jarak ultrasonik yang digunakan dalam alat bantu sentuh untuk navigasi tunanetra.",
+    "term": "ultrasonic methods",
+    "definition": "Metode berbasis teknologi ultrasonik yang diterapkan pada perangkat bantu navigasi untuk penyandang tunanetra.",
+    "jumlah_kemunculan": 1,
+    "sumber_file": [
+      "referensi 9.pdf"
+    ]
+  },
+  {
+    "term": "ultrasonic range detection",
+    "definition": "Teknologi deteksi jarak menggunakan ultrasonik yang diterapkan dalam sistem navigasi untuk penyandang tunanetra.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -3442,31 +3304,31 @@
   },
   {
     "term": "ultrasonic sensor",
-    "definition": "Sensor ultrasonik yang digunakan untuk mendeteksi jarak atau rintangan dalam sistem navigasi.",
-    "jumlah_kemunculan": 2,
-    "sumber_file": [
-      "referensi 9.pdf"
-    ]
-  },
-  {
-    "term": "ultrasonic sensors",
-    "definition": "Sensor ultrasonik yang digunakan dalam teknologi alat bantu navigasi untuk penyandang tunanetra.",
-    "jumlah_kemunculan": 12,
-    "sumber_file": [
-      "referensi 9.pdf"
-    ]
-  },
-  {
-    "term": "Ultrasonic technology",
-    "definition": "Teknologi berbasis sensor ultrasonik yang digunakan untuk navigasi bagi tunanetra, deteksi rintangan, dan lokalisasi objek.",
+    "definition": "Sensor yang memanfaatkan gelombang ultrasonik, digunakan dalam berbagai studi untuk navigasi dan deteksi.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
+    "term": "ultrasonic sensors",
+    "definition": "Sensor yang digunakan untuk deteksi hambatan dan objek dalam sistem bantuan navigasi.",
+    "jumlah_kemunculan": 13,
+    "sumber_file": [
+      "referensi 9.pdf"
+    ]
+  },
+  {
+    "term": "Ultrasonic technology",
+    "definition": "Teknologi berbasis sensor ultrasonik yang digunakan untuk navigasi tunanetra, deteksi rintangan, dan lokalisasi objek.",
+    "jumlah_kemunculan": 2,
+    "sumber_file": [
+      "referensi 9.pdf"
+    ]
+  },
+  {
     "term": "ultrasonic transceivers",
-    "definition": "Pancar-terima ultrasonik yang digunakan untuk bantuan navigasi.",
+    "definition": "Perangkat pemancar dan penerima ultrasonik yang digunakan untuk bantuan navigasi.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -3474,23 +3336,15 @@
   },
   {
     "term": "Unfolding Space Glove",
-    "definition": "Sarung tangan untuk eksplorasi spasial yang menerapkan umpan balik haptik dan substitusi sensorik.",
+    "definition": "Sarung tangan untuk eksplorasi spasial yang memanfaatkan umpan balik haptik dan substitusi sensorik.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
-    "term": "Usability and UX Evaluation",
-    "definition": "Evaluasi kegunaan dan pengalaman pengguna yang diterapkan pada aplikasi seluler untuk navigasi individu dengan kebutaan dan gangguan penglihatan di luar ruangan.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "referensi 9.pdf"
-    ]
-  },
-  {
-    "term": "UTAUT2 TPB dan IS Success model",
-    "definition": "Model integrasi yang digunakan sebagai kerangka riset dalam konteks pendidikan terkait ChatGPT.",
+    "term": "UTAUT2 TPB",
+    "definition": "Model integrasi yang digunakan sebagai kerangka kerja dalam penelitian mengenai penggunaan ChatGPT dalam bidang pendidikan.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 5.pdf"
@@ -3498,15 +3352,23 @@
   },
   {
     "term": "Value",
-    "definition": "Komponen yang dikenai penjumlahan terbobot berdasarkan koefisien bobot yang telah dihitung dari Query dan Key.",
+    "definition": "Komponen yang dikenai penjumlahan berbobot berdasarkan koefisien bobot yang telah dihitung.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 2.pdf"
     ]
   },
   {
-    "term": "vibrotactile and audio feedback",
-    "definition": "Umpan balik berupa getaran dan audio yang digunakan untuk membantu pemetaan spasial kognitif.",
+    "term": "vibration motor",
+    "definition": "Motor getar yang menghasilkan umpan balik vibrotactile untuk pendeteksian hambatan.",
+    "jumlah_kemunculan": 1,
+    "sumber_file": [
+      "referensi 9.pdf"
+    ]
+  },
+  {
+    "term": "vibrotactile",
+    "definition": "Umpan balik berbasis getaran yang digunakan untuk membantu pemetaan spasial dan kesadaran akan hambatan.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -3514,7 +3376,7 @@
   },
   {
     "term": "Vibrotactile and auditory feedback",
-    "definition": "Umpan balik berupa getaran dan suara yang digunakan untuk mendeteksi rintangan dan melokalisasi objek.",
+    "definition": "Sistem umpan balik berupa getaran dan suara yang berfungsi untuk mendeteksi rintangan serta memberikan peringatan bagi pengguna.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -3522,31 +3384,39 @@
   },
   {
     "term": "Vibrotactile belt",
-    "definition": "Sabuk yang menggunakan rangsangan getaran untuk orientasi berbasis utara magnetik guna meningkatkan kesadaran spasial dan kenyamanan emosional.",
-    "jumlah_kemunculan": 2,
+    "definition": "Sabuk yang dilengkapi dengan stimulus vibrotaktil untuk memberikan orientasi berdasarkan utara magnetik, kesadaran spasial, dan kenyamanan emosional.",
+    "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
     "term": "Vibrotactile feedback",
-    "definition": "Umpan balik berupa getaran yang digunakan untuk menyampaikan informasi spasial atau peringatan kepada pengguna.",
+    "definition": "Umpan balik berupa getaran sentuhan yang digunakan untuk membantu navigasi dan penghindaran hambatan.",
     "jumlah_kemunculan": 2,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
+    "term": "Vibrotactile guidance",
+    "definition": "Panduan berbasis getaran yang disampaikan melalui interaksi fisik untuk membantu mobilitas pengguna.",
+    "jumlah_kemunculan": 1,
+    "sumber_file": [
+      "referensi 9.pdf"
+    ]
+  },
+  {
     "term": "Vibrotactile system",
-    "definition": "Sistem berbasis getaran dengan matriks yang dapat diprogram untuk navigasi dan bantuan Braille.",
-    "jumlah_kemunculan": 3,
+    "definition": "Sistem berbasis getaran, termasuk yang menggunakan matriks dapat diprogram untuk navigasi dan bantuan Braille.",
+    "jumlah_kemunculan": 2,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
     "term": "virtual reality",
-    "definition": "Teknologi yang dieksplorasi penerapannya dalam navigasi untuk meningkatkan interaksi pengguna dengan lingkungan sekitar.",
+    "definition": "Teknologi yang dieksplorasi sebagai solusi untuk meningkatkan interaksi pengguna dengan lingkungan mereka dalam konteks navigasi.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -3554,7 +3424,7 @@
   },
   {
     "term": "VIS4ION",
-    "definition": "Sistem berbasis 5G edge computing dan kamera resolusi tinggi untuk deteksi objek pada perangkat sandang.",
+    "definition": "Sistem komputasi tepi 5G untuk deteksi objek pada perangkat wearable.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -3562,7 +3432,7 @@
   },
   {
     "term": "visible light communication",
-    "definition": "Teknologi komunikasi cahaya tampak yang digunakan dalam sistem navigasi untuk mentransmisikan informasi lokasi ruangan.",
+    "definition": "Teknologi komunikasi menggunakan cahaya tampak yang dimanfaatkan dalam sistem navigasi untuk mengirimkan informasi lokasi ruangan melalui pancaran cahaya LED.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -3570,7 +3440,15 @@
   },
   {
     "term": "vision sensors",
-    "definition": "Sensor penglihatan berbasis data RGB dan RGBD yang paling umum digunakan sebagai sumber data untuk merasakan informasi lingkungan dan mendeteksi rintangan.",
+    "definition": "Sensor penglihatan berdasarkan data RGB dan RGBD yang paling umum digunakan untuk menangkap informasi lingkungan dan mendeteksi rintangan.",
+    "jumlah_kemunculan": 1,
+    "sumber_file": [
+      "referensi 9.pdf"
+    ]
+  },
+  {
+    "term": "VISTATM",
+    "definition": "Alat bantu sentuh untuk navigasi tunanetra yang menggunakan deteksi jangkauan ultrasonik dan umpan balik getaran proporsional.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -3578,7 +3456,7 @@
   },
   {
     "term": "visual impairment",
-    "definition": "Kondisi keterbatasan penglihatan yang menjadi tantangan sehari-hari dalam menavigasi lingkungan yang kompleks.",
+    "definition": "Kondisi keterbatasan penglihatan yang membuat seseorang menghadapi tantangan sehari-hari saat bernavigasi di lingkungan yang kompleks.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -3586,7 +3464,7 @@
   },
   {
     "term": "water sensor",
-    "definition": "Sensor air yang digunakan sebagai bagian dari perangkat keras bantuan navigasi.",
+    "definition": "Sensor yang digunakan untuk mendeteksi keberadaan air dalam sistem navigasi.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -3594,7 +3472,7 @@
   },
   {
     "term": "wearable ATSs",
-    "definition": "Sistem teknologi bantu yang dapat dikenakan yang dikembangkan secara efektif untuk membantu meningkatkan mobilitas dan kemandirian.",
+    "definition": "Sistem teknologi bantu yang dapat dikenakan (wearable) untuk membantu mobilitas dan kemandirian penyandang tunanetra.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -3602,7 +3480,7 @@
   },
   {
     "term": "wearable devices",
-    "definition": "Perangkat yang dapat dikenakan oleh individu tunanetra sebagai alat bantu navigasi.",
+    "definition": "Perangkat yang dapat dikenakan yang difokuskan sebagai alat bantu navigasi bagi individu tunanetra.",
     "jumlah_kemunculan": 2,
     "sumber_file": [
       "referensi 9.pdf"
@@ -3610,7 +3488,7 @@
   },
   {
     "term": "Wearable Technology",
-    "definition": "Teknologi sandang yang dapat digunakan pada tubuh, seperti sarung tangan pintar untuk penyandang tunanetra.",
+    "definition": "Teknologi yang dapat dikenakan, digunakan dalam bentuk sarung tangan pintar untuk membantu tunanetra.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -3618,15 +3496,15 @@
   },
   {
     "term": "Web Content Accessibility Guidelines (WCAG) for Eye Tracking Navigation",
-    "definition": "Pedoman aksesibilitas konten web yang dikombinasikan dengan teknologi pelacakan mata untuk navigasi web menggunakan seleksi tujuan berbasis quadtree dan representasi menu hierarkis.",
+    "definition": "Pedoman aksesibilitas yang menggunakan teknologi pelacakan mata dan navigasi web dengan seleksi tujuan berbasis quadtree serta representasi menu hierarkis.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
-    "term": "Web of Science (WoS)",
-    "definition": "Basis data literatur ilmiah yang mencakup spektrum luas penelitian ilmiah dan kompilasi literatur yang komprehensif, termasuk artikel yang diindeks dalam IEEE Explore.",
+    "term": "Web of Science",
+    "definition": "Basis data literatur ilmiah yang mencakup spektrum luas penelitian ilmiah yang relevan dan diakui karena kompilasinya yang ekstensif terhadap literatur ilmiah.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
@@ -3634,31 +3512,15 @@
   },
   {
     "term": "Weight Decay",
-    "definition": "Teknik regularisasi yang digunakan untuk mencegah overfitting dengan nilai 0.01 pada pengaturan model.",
+    "definition": "Teknik regularisasi yang diterapkan dalam pengaturan hyperparameter model dengan nilai sebesar 0,01.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 5.pdf"
     ]
   },
   {
-    "term": "word embedding model",
-    "definition": "Model representasi kata yang diwakili oleh DistilBERT untuk tugas klasifikasi sentimen teks.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "Topik 2.pdf"
-    ]
-  },
-  {
-    "term": "word embeddings",
-    "definition": "Representasi kata yang dilatih sebelumnya menggunakan jutaan tweet tidak berlabel untuk kemudian digunakan dalam model CNN dan LSTM.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "Topik 3.pdf"
-    ]
-  },
-  {
     "term": "Word2Vec",
-    "definition": "Salah satu model vektor kata tradisional yang digunakan sebagai pembanding dalam tugas analisis sentimen.",
+    "definition": "Model vektor kata tradisional yang digunakan sebagai perbandingan dalam tugas analisis sentimen.",
     "jumlah_kemunculan": 5,
     "sumber_file": [
       "Topik 2.pdf",
@@ -3667,7 +3529,23 @@
   },
   {
     "term": "Wordpiece method",
-    "definition": "Metode yang digunakan oleh Google pada prapemrosesan teks bahasa Inggris untuk memecahkan masalah kata yang tidak diketahui.",
+    "definition": "Metode pra-pemrosesan teks dari Google yang digunakan untuk memecah teks bahasa Inggris ke unit terkecil guna mengatasi masalah kata yang tidak diketahui dalam model BERT.",
+    "jumlah_kemunculan": 1,
+    "sumber_file": [
+      "Topik 2.pdf"
+    ]
+  },
+  {
+    "term": "Wvocab",
+    "definition": "Bobot lapisan pemetaan yang diinisialisasi untuk memetakan dimensi tersembunyi ke ukuran vektor kata (vocab_size).",
+    "jumlah_kemunculan": 1,
+    "sumber_file": [
+      "Topik 2.pdf"
+    ]
+  },
+  {
+    "term": "Xhidden",
+    "definition": "Hasil keluaran dari lapisan tersembunyi (hidden layer) model berupa matriks dengan dimensi batch_size, seq_len, dan embedding_dim.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 2.pdf"
@@ -3675,7 +3553,7 @@
   },
   {
     "term": "XLNet",
-    "definition": "Model turunan berbasis BERT yang dikembangkan dengan melakukan optimasi atau inovasi terhadap model aslinya.",
+    "definition": "Salah satu model bahasa yang dikembangkan sebagai peningkatan atau perluasan dari model BERT.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "Topik 2.pdf"
@@ -3683,31 +3561,23 @@
   },
   {
     "term": "YOLO",
-    "definition": "Algoritma deep learning yang diintegrasikan untuk menyediakan deteksi objek secara real-time, mampu mengidentifikasi dan mengklasifikasikan objek secara cepat pada lingkungan dinamis.",
-    "jumlah_kemunculan": 1,
-    "sumber_file": [
-      "referensi 9.pdf"
-    ]
-  },
-  {
-    "term": "YOLO-SLAM",
-    "definition": "Sistem navigasi untuk tunanetra yang menggabungkan teknologi YOLO untuk deteksi objek dan SLAM untuk pemetaan serta lokalisasi simultan.",
+    "definition": "Teknologi yang digunakan untuk deteksi objek dalam sistem navigasi.",
     "jumlah_kemunculan": 2,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
-    "term": "Yolov8",
-    "definition": "Model YOLO versi 8 yang ditingkatkan menggunakan OpenCV untuk pendeteksian objek dan estimasi jarak yang ramah bagi tunanetra.",
-    "jumlah_kemunculan": 1,
+    "term": "YOLO-SLAM",
+    "definition": "Sistem navigasi untuk tunanetra yang menggabungkan YOLO untuk deteksi objek dan SLAM untuk lokalisasi serta pemetaan simultan.",
+    "jumlah_kemunculan": 2,
     "sumber_file": [
       "referensi 9.pdf"
     ]
   },
   {
     "term": "You Only Look Once (YOLO)",
-    "definition": "Teknik visi komputer untuk deteksi objek secara real-time yang didasarkan pada jaringan saraf tiruan konvolusional (CNN) dan terkenal karena kecepatan serta akurasinya.",
+    "definition": "Teknik visi komputer yang digunakan untuk deteksi objek secara real-time berdasarkan jaringan saraf tiruan konvolusional, dikenal karena kecepatan dan akurasinya yang tinggi.",
     "jumlah_kemunculan": 1,
     "sumber_file": [
       "referensi 9.pdf"
